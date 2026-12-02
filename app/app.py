@@ -30,6 +30,7 @@ COULEURS = {"Procedure": "#C8683F", "Personne": "#C9A66B", "Acteur": "#B39A8C", 
 st.markdown("""
 <style>
 #MainMenu, footer, [data-testid="stToolbar"] {visibility: hidden;}
+[data-testid="stSidebarNav"] {display: none;}
 [data-testid="stHeader"] {background: transparent;}
 [data-testid="stSidebar"] {background: #E9E4DA; border-right: 1px solid #DAD3C7;}
 [data-testid="stSidebar"] * {color: #2F2B26;}
@@ -198,6 +199,8 @@ with st.sidebar:
                      type="secondary" if cid == courante else "tertiary"):
             st.session_state["discussion"] = cid
             st.rerun()
+    st.divider()
+    st.page_link("pages/1_Administration.py", label="Administration", icon=":material/admin_panel_settings:")
 
 messages = discussions.get(courante, {}).get("messages", [])
 if not messages:

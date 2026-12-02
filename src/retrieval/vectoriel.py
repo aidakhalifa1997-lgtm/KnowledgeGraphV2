@@ -87,6 +87,7 @@ def chercher(question: str, top_k: int = TOP_K, seuil: float = SEUIL, references
     final = cosinus + POIDS_MOTS * recouvrement
     if references:
         final = np.where([p["reference"] in references for p in passages], final, -1.0)
+        seuil = -1.0          # périmètre explicite (procédure nommée ou ciblée par le graphe) : on garde les meilleurs passages
     ordre = [i for i in np.argsort(-final)[:top_k] if final[i] > -1 and cosinus[i] >= seuil]
     return [{"reference": passages[i]["reference"], "texte": passages[i]["texte"], "score": round(float(cosinus[i]), 3)}
             for i in ordre]

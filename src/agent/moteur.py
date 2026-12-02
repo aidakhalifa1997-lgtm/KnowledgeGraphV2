@@ -26,6 +26,9 @@ from src.retrieval import vectoriel
 load_dotenv()
 
 MODELE = os.getenv("NVIDIA_MODEL", "nvidia/nemotron-3.5-lightning-30b-a3b")
+# Modèle qui RÉDIGE la réponse : peut être plus puissant que celui qui analyse la question (variable NVIDIA_ANSWER_MODEL du .env)
+MODELE_REPONSE = os.getenv("NVIDIA_ANSWER_MODEL", MODELE)
+REFLEXION = os.getenv("NVIDIA_ANSWER_THINKING", "0") == "1"      # mode « réflexion » du modèle de rédaction (plus lent, plus fiable)
 TYPES = ("contenu", "relations", "mixte")
 
 
@@ -44,16 +47,19 @@ class Etat(TypedDict, total=False):
 _client = None
 
 
-def appeler_llm(consigne: str, question: str, max_tokens: int = 200) -> str:
-    """Un appel au LLM, sans mode « réflexion » pour rester rapide."""
+def appeler_llm(consigne: str, question: str, max_tokens: int = 200, modele: str | None = None,
+                reflexion: bool = False) -> str:
+    """Un appel au LLM. Par défaut sans mode « réflexion », pour rester rapide."""
     global _client
     if _client is None:
-        _client = OpenAI(base_url="https://integrate.api.nvidia.com/v1", api_key=os.getenv("NVIDIA_API_KEY"))
+        _client = OpenAI(base_url="https://integrate.api.nvidia.com/v1", api_key=os.getenv("NVIDIA_API_KEY"),
+                         timeout=90, max_retries=1)      # un modèle qui ne répond pas ne doit pas bloquer tout le programme
     r = _client.chat.completions.create(
-        model=MODELE, temperature=0, max_tokens=max_tokens,
+        model=modele or MODELE, temperature=0, max_tokens=max_tokens,
         messages=[{"role": "system", "content": consigne}, {"role": "user", "content": question}],
-        extra_body={"chat_template_kwargs": {"enable_thinking": False}})
-    return r.choices[0].message.content or ""
+        extra_body={"chat_template_kwargs": {"enable_thinking": reflexion}})
+    texte = r.choices[0].message.content or ""
+    return re.sub(r"<think>.*?</think>", "", texte, flags=re.DOTALL).strip()
 
 
 # ------------------------------------------------------------------ nœud 1 : le routeur
@@ -164,7 +170,8 @@ def repondre(etat: Etat) -> Etat:
         contexte += f"\n\nFaits issus du graphe :\n{faits_en_texte(g)}"
     if passages:
         contexte += "\n\nPassages des procédures :\n" + "\n\n".join(f"[{p['reference']}] {p['texte']}" for p in passages)
-    texte = appeler_llm(CONSIGNE_REPONSE, contexte, max_tokens=900)
+    texte = appeler_llm(CONSIGNE_REPONSE, contexte, max_tokens=2500 if REFLEXION else 900,
+                        modele=MODELE_REPONSE, reflexion=REFLEXION)
     texte = re.sub(r"^\s*Non applicable\.?\s*", "", texte, flags=re.IGNORECASE)    # tournure parasite
     disponibles = set(g.get("sources", [])) | {p["reference"] for p in passages}
     citees = [r for r in dict.fromkeys(re.findall(r"\b[A-Z]{2,3}-\d{2}\b", texte)) if r in disponibles]
