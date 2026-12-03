@@ -24,3 +24,4 @@ __pycache__/
 *.pyc
 data/conversations.json
 data/index/vecteurs.npy
+data/corbeille/

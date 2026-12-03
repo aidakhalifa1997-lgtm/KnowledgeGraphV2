@@ -196,6 +196,48 @@ def construire():
 moteur = construire()
 
 
+# ------------------------------------------------------------------ garde-fou : références de procédures
+MOTIF_REFERENCE = re.compile(r"\b([A-Za-z]{2,3})-([0-9Oo]{2})\b")      # IT-02, et aussi IT-O2 (lettre O tapée à la place du zéro)
+
+
+def normaliser_references(question: str) -> tuple[str, list[str]]:
+    """Corrige la lettre O en zéro dans les références (IT-O2 -> IT-02) et retourne la question corrigée
+    et la liste des références citées."""
+    def corriger(m):
+        return f"{m.group(1).upper()}-{m.group(2).upper().replace('O', '0')}"
+    question = MOTIF_REFERENCE.sub(corriger, question)
+    return question, list(dict.fromkeys(re.findall(r"\b[A-Z]{2,3}-\d{2}\b", question)))
+
+
+def references_absentes(references: list[str]) -> list[str]:
+    """Références citées qui ne sont pas dans le graphe. Si Neo4j ne répond pas, on ne bloque rien."""
+    if not references:
+        return []
+    try:
+        from src.admin.neo import requete
+        presentes = {l["r"] for l in requete("MATCH (p:Procedure) WHERE p.reference IN $refs RETURN p.reference AS r",
+                                             refs=references)}
+    except Exception:
+        return []
+    return [r for r in references if r not in presentes]
+
+
 def poser_question(question: str) -> dict:
-    """Point d'entrée utilisé par l'application."""
-    return moteur.invoke({"question": question})
+    """Point d'entrée utilisé par l'application.
+    Avant de répondre, on vérifie que les procédures citées existent : sinon le LLM risque d'attribuer
+    à la procédure demandée le texte d'une procédure voisine."""
+    corrigee, references = normaliser_references(question)
+    absentes = references_absentes(references)
+    if absentes and len(absentes) == len(references):
+        noms = ", ".join(absentes)
+        return {"question": question, "type": "relations", "resultats_graphe": {"noeuds": [], "lignes": [], "sources": [], "intention": ""},
+                "passages": [], "sources": [],
+                "reponse": (f"La procédure {noms} n'est pas présente dans le corpus d'OriziaBot : elle n'a pas été chargée ou elle a été retirée. "
+                            "Vérifie la référence saisie."),
+                "explication": f"Vérification des références : {noms} absente du graphe, aucune recherche lancée"}
+    resultat = moteur.invoke({"question": corrigee})
+    if absentes:                                   # question mixte : une référence existe, l'autre non
+        resultat["reponse"] = f"Note : {', '.join(absentes)} n'est pas dans le corpus.\n\n" + resultat["reponse"]
+    if corrigee != question:
+        resultat["explication"] = resultat.get("explication", "") + f" · question corrigée : « {corrigee} »"
+    return resultat

@@ -9,7 +9,7 @@ import streamlit as st
 
 RACINE = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(RACINE))
-from src.admin import tableau  # noqa: E402
+from src.admin import suppression, tableau  # noqa: E402
 
 st.set_page_config(page_title="Administration · OriziaBot", page_icon=":material/admin_panel_settings:", layout="wide")
 st.markdown("""
@@ -44,7 +44,7 @@ if not etat["Neo4j"]:
     st.error("Neo4j est injoignable. Vérifie que Docker tourne et que le conteneur est démarré.")
     st.stop()
 
-onglet_bord, onglet_corpus = st.tabs(["Tableau de bord", "Corpus"])
+onglet_bord, onglet_corpus, onglet_suppr = st.tabs(["Tableau de bord", "Corpus", "Supprimer une procédure"])
 
 with onglet_bord:
     noeuds = pd.DataFrame(tableau.noeuds_par_type())
@@ -94,3 +94,38 @@ with onglet_corpus:
     st.caption(f"{len(tableau_corpus)} procédure(s) affichée(s) sur {len(lignes)}.")
     if st.button("Actualiser", icon=":material/refresh:"):
         st.rerun()
+
+with onglet_suppr:
+    st.caption("Le document est la source de vérité : supprimer une procédure retire du graphe et de l'index "
+               "tout ce qui venait d'elle seule. Le fichier est déplacé dans la corbeille, pas effacé.")
+    lignes = tableau.liste_des_procedures()
+    options = {f"{l['Référence']} · {l['Titre']}": l["Référence"] for l in lignes}
+    choix = st.selectbox("Procédure à supprimer", list(options), index=None, placeholder="Choisir une procédure")
+
+    if choix:
+        reference = options[choix]
+        info = suppression.apercu(reference)
+        st.subheader(f"Impact de la suppression de {reference}")
+        c1, c2, c3, c4 = st.columns(4)
+        c1.metric("Relations supprimées", info["relations_supprimees"])
+        c2.metric("Relations conservées (partagées)", info["relations_conservees"])
+        c3.metric("Nœuds supprimés", len(info["noeuds_orphelins"]))
+        c4.metric("Passages retirés de l'index", info["passages"])
+        if info["noeuds_orphelins"]:
+            with st.expander("Nœuds qui n'auraient plus aucune relation"):
+                st.dataframe(pd.DataFrame(info["noeuds_orphelins"]), hide_index=True, width="stretch")
+        st.caption(f"Document : {info['fichier'] or 'aucun fichier enregistré'}")
+
+        st.warning("Après suppression, OriziaBot ne pourra plus répondre à partir de cette procédure.")
+        confirme = st.text_input(f"Pour confirmer, tape la référence « {reference} »")
+        if st.button("Supprimer définitivement du graphe et de l'index", type="primary",
+                     disabled=confirme.strip().upper() != reference):
+            try:
+                resultat = suppression.supprimer(reference)
+            except Exception as erreur:  # noqa: BLE001
+                st.error(f"La suppression a échoué : {erreur}")
+            else:
+                st.success(f"{reference} supprimée : {resultat['noeuds_supprimes']} nœud(s) retiré(s), "
+                           f"{resultat['passages_retires']} passage(s) retiré(s) de l'index. "
+                           f"Document déplacé dans : {resultat['fichier_corbeille'] or 'aucun fichier'}.")
+                st.info("Relance l'application (ou clique sur Actualiser) : le chatbot recharge l'index au démarrage.")
