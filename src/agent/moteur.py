@@ -31,16 +31,25 @@ MODELE_REPONSE = os.getenv("NVIDIA_ANSWER_MODEL", MODELE)
 REFLEXION = os.getenv("NVIDIA_ANSWER_THINKING", "0") == "1"      # mode « réflexion » du modèle de rédaction (plus lent, plus fiable)
 TYPES = ("contenu", "relations", "mixte")
 
+# Trois modes de fonctionnement, pour comparer RAG, GraphRAG et le système hybride dans l'évaluation :
+#   hybride : le routeur choisit (comportement normal d'OriziaBot)
+#   rag     : recherche dans le texte uniquement (RAG classique), le graphe n'est jamais utilisé
+#   graphe  : recherche dans Neo4j uniquement (GraphRAG), sans repli vers le texte
+MODES = ("hybride", "rag", "graphe")
+LIBELLE_MODE = {"hybride": "hybride (routeur)", "rag": "RAG seul", "graphe": "graphe seul"}
+
 
 class Etat(TypedDict, total=False):
     """Ce que les nœuds se transmettent."""
     question: str
-    type: str                 # décidé par le routeur
+    mode: str                 # hybride (par défaut), rag ou graphe
+    type: str                 # décidé par le routeur (ou imposé par le mode)
     resultats_graphe: dict    # rempli par le nœud graphe (intention, noeuds, lignes, sources, diagnostic)
     passages: list            # rempli par le nœud vectoriel : [{reference, texte, score}]
     reponse: str
     sources: list             # références de procédures citées
     explication: str          # comment la réponse a été trouvée
+    alerte: str               # panne technique rencontrée en route (lue par l'évaluation, pour ne pas la prendre pour un refus)
 
 
 # ------------------------------------------------------------------ appel du LLM
@@ -84,6 +93,11 @@ def decider_type(reponse_llm: str) -> str:
 
 
 def routeur(etat: Etat) -> Etat:
+    mode = etat.get("mode", "hybride")
+    if mode == "rag":                      # mode imposé : le LLM n'est pas consulté
+        return {"type": "contenu"}
+    if mode == "graphe":
+        return {"type": "relations"}
     return {"type": decider_type(appeler_llm(CONSIGNE_ROUTEUR, etat["question"], max_tokens=10))}
 
 
@@ -93,7 +107,10 @@ def choisir_branche(etat: Etat) -> str:
 
 
 def apres_graphe(etat: Etat) -> str:
-    """Question mixte, ou graphe sans résultat (repli) : on cherche aussi dans le texte."""
+    """Question mixte, ou graphe sans résultat (repli) : on cherche aussi dans le texte.
+    Mode « graphe seul » : jamais de recherche dans le texte, même si le graphe ne trouve rien."""
+    if etat.get("mode") == "graphe":
+        return "repondre"
     g = etat["resultats_graphe"]
     incomplet = not g["lignes"] or bool(g.get("remarque", "").strip())      # rien trouvé, ou information manquante dans le graphe
     return "vectoriel" if etat["type"] == "mixte" or incomplet else "repondre"
@@ -115,8 +132,8 @@ def noeud_vectoriel(etat: Etat) -> Etat:
         else:
             perimetre = None
         return {"passages": vectoriel.chercher(etat["question"], references=perimetre)}
-    except Exception:                       # API d'embeddings indisponible : on continue avec le graphe seul
-        return {"passages": []}
+    except Exception as e:                  # API d'embeddings indisponible : on continue avec le graphe seul
+        return {"passages": [], "alerte": f"recherche dans le texte indisponible ({type(e).__name__})"}
 
 
 CONSIGNE_REPONSE = """Tu es OriziaBot, l'assistant des procédures de la banque Orizia. Tu réponds en français, de façon claire et professionnelle.
@@ -160,6 +177,9 @@ def repondre(etat: Etat) -> Etat:
     g = etat.get("resultats_graphe") or {}
     passages = etat.get("passages") or []
     expl = explication(g, passages, etat["type"])
+    mode = etat.get("mode", "hybride")
+    if mode != "hybride":
+        expl = f"Mode imposé : {LIBELLE_MODE[mode]} · " + expl
     if not g.get("lignes") and not passages:      # rien trouvé nulle part : on ne laisse pas le LLM inventer
         motif = g.get("diagnostic") or "aucun passage pertinent"
         return {"reponse": f"Je n'ai pas trouvé d'élément permettant de répondre ({motif}). "
@@ -222,21 +242,26 @@ def references_absentes(references: list[str]) -> list[str]:
     return [r for r in references if r not in presentes]
 
 
-def poser_question(question: str) -> dict:
+def poser_question(question: str, mode: str = "hybride") -> dict:
     """Point d'entrée utilisé par l'application.
+    mode : "hybride" (par défaut, comportement normal), "rag" (texte seul) ou "graphe" (Neo4j seul).
     Avant de répondre, on vérifie que les procédures citées existent : sinon le LLM risque d'attribuer
-    à la procédure demandée le texte d'une procédure voisine."""
+    à la procédure demandée le texte d'une procédure voisine.
+    En mode "rag", cette vérification (qui interroge Neo4j) est désactivée : le RAG seul n'utilise pas le graphe."""
+    if mode not in MODES:
+        raise ValueError(f"Mode inconnu « {mode} » : choisir parmi {', '.join(MODES)}")
     corrigee, references = normaliser_references(question)
-    absentes = references_absentes(references)
+    absentes = references_absentes(references) if mode != "rag" else []
     if absentes and len(absentes) == len(references):
         noms = ", ".join(absentes)
-        return {"question": question, "type": "relations", "resultats_graphe": {"noeuds": [], "lignes": [], "sources": [], "intention": ""},
+        return {"question": question, "mode": mode, "type": "relations", "resultats_graphe": {"noeuds": [], "lignes": [], "sources": [], "intention": ""},
                 "passages": [], "sources": [],
                 "reponse": (f"La procédure {noms} n'est pas présente dans le corpus d'OriziaBot : elle n'a pas été chargée ou elle a été retirée. "
                             "Vérifie la référence saisie."),
                 "explication": f"Vérification des références : {noms} absente du graphe, aucune recherche lancée"}
-    resultat = moteur.invoke({"question": corrigee})
-    if absentes:                                   # question mixte : une référence existe, l'autre non
+    resultat = moteur.invoke({"question": corrigee, "mode": mode})
+    resultat["mode"] = mode
+    if absentes:                                  # question mixte : une référence existe, l'autre non
         resultat["reponse"] = f"Note : {', '.join(absentes)} n'est pas dans le corpus.\n\n" + resultat["reponse"]
     if corrigee != question:
         resultat["explication"] = resultat.get("explication", "") + f" · question corrigée : « {corrigee} »"

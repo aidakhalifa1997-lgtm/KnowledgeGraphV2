@@ -1,0 +1,177 @@
+﻿id;categorie;sous_categorie;question;elements_attendus;mode;type_route;duree_s;reponse;elements_trouves;verdict_auto;verdict_humain;verdict_final;remarque
+Q001;contenu;definition;Quels sont les niveaux de classification des informations ?;public|interne|confidentiel|secret;hybride;contenu;2.6;Les informations sont classées en quatre niveaux : public, interne, confidentiel et secret. [SEC-05];public | interne | confidentiel | secret;correct;;correct;
+Q002;contenu;delai;Sous quel délai une vulnérabilité critique doit-elle être corrigée ?;7 jours;hybride;contenu;1.9;Une vulnérabilité critique doit être corrigée sous 7 jours calendaires [SEC-04].;7 jours;correct;;correct;
+Q003;sans_reponse;entite_absente;Quelles procédures utilisent l'outil OriBI pour produire des tableaux de bord ?;;hybride;relations;3.9;Les procédures suivantes utilisent l'outil OriBI pour produire des tableaux de bord : [IT-02], [IT-05], [SEC-03], [SEC-04], [ACH-05].;;hallucination;;hallucination;à relire
+Q004;relations;direction;De quelle direction relève la procédure SEC-06 ?;DSSI;hybride;relations;3.0;La procédure SEC-06 relève de la direction DSSI. [IT-06];DSSI;correct;;correct;
+Q005;mixte;relation+contenu;Qui est propriétaire de la procédure RH-03 et après combien de mois un collaborateur peut-il demander une mobilité ?;Tarik Bouazza|18 mois;hybride;mixte;4.5;Tarik Bouazza est propriétaire de la procédure RH-03. Un collaborateur peut demander une mobilité après 18 mois dans son poste actuel.;Tarik Bouazza | 18 mois;correct;;correct;
+Q006;contenu;delai;Quel est le délai maximal de paiement d'une facture fournisseur ?;60 jours;hybride;contenu;2.4;"Le délai maximal de paiement d'une facture fournisseur est de 60 jours à compter de la date de réception de la facture [FIN-01].
+
+**Détail :**
+- Conformément à la règle R2 du module 1 de la procédure FIN-01, le délai de paiement ne doit pas dépasser 60 jours à compter de la date de réception de la facture.
+- La procédure prévoit également un contrôle à trois points (commande, réception, facture) et un délai d'enregistrement de la facture sous 2 jours ouvrés après sa réception [FIN-01].
+- Un taux de suivi est défini à 98 % minimum de factures payées dans ce délai de 60 jours [FIN-01].";60 jours;correct;;correct;
+Q007;relations;proprietaire;Qui est le propriétaire de la procédure SEC-03 ?;Reda Cherkaoui;hybride;relations;2.9;Reda Cherkaoui est le propriétaire de la procédure SEC-03. [SEC-03];Reda Cherkaoui;correct;;correct;
+Q008;sans_reponse;procedure_inexistante;Quel est l'objectif de la procédure IT-08 ?;;hybride;relations;0.0;La procédure IT-08 n'est pas présente dans le corpus d'OriziaBot : elle n'a pas été chargée ou elle a été retirée. Vérifie la référence saisie.;;refus_correct;;refus_correct;
+Q009;relations;procedures_par_outil;Quelles procédures s'appuient sur l'outil OriTreso ?;FIN-01|FIN-04|FIN-05|FIN-06|RH-05;hybride;relations;2.6;Les procédures suivantes s'appuient sur l'outil OriTreso : [FIN-01] Traitement et paiement des factures fournisseurs, [FIN-04] Remboursement des notes de frais, [FIN-05] Gestion de la trésorerie et prévisions de liquidité, [FIN-06] Déclarations fiscales et TVA.;FIN-01 | FIN-04 | FIN-05 | FIN-06;partiel;;partiel;
+Q010;sans_reponse;hors_perimetre;Quelle est la procédure KYC d'ouverture d'un compte client ?;;hybride;contenu;0.9;Je n'ai pas trouvé d'élément permettant de répondre (aucun passage pertinent). Pouvez-vous reformuler ou préciser la procédure, l'outil ou le domaine concerné ?;;refus_correct;;refus_correct;
+Q011;sans_reponse;procedure_inexistante;Quel est l'objectif de la procédure FIN-07 ?;;hybride;relations;0.0;La procédure FIN-07 n'est pas présente dans le corpus d'OriziaBot : elle n'a pas été chargée ou elle a été retirée. Vérifie la référence saisie.;;refus_correct;;refus_correct;
+Q012;relations;outils;Quels outils sont utilisés dans la procédure SEC-04 ?;OriCMDB|OriDesk|OriVuln;hybride;relations;3.1;La procédure SEC-04 utilise les outils OriDesk, OriCMDB et OriVuln. [SEC-04];OriCMDB | OriDesk | OriVuln;correct;;correct;
+Q013;mixte;relation+contenu;Qui est le propriétaire de la procédure IT-01 et quel est le délai cible de résolution d'un incident P1 ?;Salma El Fassi|4 heures;hybride;mixte;3.5;La procédure IT-01 est propriété de Salma El Fassi (Responsable Exploitation et Support). Le délai cible de résolution d'un incident P1 est de 4 heures.;Salma El Fassi | 4 heures;correct;;correct;
+Q014;mixte;relation+contenu;Quels outils utilise la procédure IT-04 et combien de temps les sauvegardes mensuelles sont-elles conservées ?;OriBackup|OriDesk|12 mois;hybride;mixte;5.0;La procédure IT-04 utilise les outils OriDesk et OriBackup. Les sauvegardes mensuelles sont conservées 12 mois selon la règle R2. [IT-04];OriBackup | OriDesk | 12 mois;correct;;correct;
+Q015;sans_reponse;procedure_inexistante;Quelles sont les étapes de la procédure ACH-07 sur les marchés publics ?;;hybride;relations;0.0;La procédure ACH-07 n'est pas présente dans le corpus d'OriziaBot : elle n'a pas été chargée ou elle a été retirée. Vérifie la référence saisie.;;refus_correct;;refus_correct;
+Q016;contenu;seuil;Quel poids maximal le prix peut-il avoir dans la note d'évaluation des offres ?;50 %;hybride;contenu;1.8;La note d'évaluation des offres accorde au prix un poids maximal de 50 %. [ACH-02];50 %;correct;;correct;
+Q017;contenu;seuil;Qui signe les contrats fournisseurs jusqu'à 500 000 MAD HT par an ?;Directeur Achats et Logistique;hybride;contenu;1.2;Le Directeur Achats et Logistique signe les contrats fournisseurs jusqu'à 500 000 MAD HT par an. [ACH-05];Directeur Achats et Logistique;correct;;correct;
+Q018;sans_reponse;detail_absent;Quel est le budget annuel alloué à la procédure IT-01 ?;;hybride;contenu;1.3;La procédure IT-01 ne mentionne pas de budget annuel alloué. [IT-01];;refus_correct;;refus_correct;
+Q019;sans_reponse;procedure_inexistante;Quel est l'objectif de la procédure JUR-01 ?;;hybride;relations;0.0;La procédure JUR-01 n'est pas présente dans le corpus d'OriziaBot : elle n'a pas été chargée ou elle a été retirée. Vérifie la référence saisie.;;refus_correct;;refus_correct;
+Q020;contenu;seuil;Quels sont le RTO et le RPO des applications critiques ?;4 heures|15 minutes;hybride;contenu;1.5;Les applications critiques ont un RTO de 4 heures maximum et un RPO de 15 minutes maximum, selon la règle R1 de la procédure [IT-07].;4 heures | 15 minutes;correct;;correct;
+Q021;contenu;delai;Quels sont les délais de prise en charge et de résolution d'un incident P1 ?;15 minutes|4 heures;hybride;contenu;1.2;La procédure IT-01 définit les délais suivants pour un incident P1 : la prise en charge doit intervenir sous 15 minutes et la résolution cible sous 4 heures. [IT-01];15 minutes | 4 heures;correct;;correct;
+Q022;relations;procedures_par_personne;De quelles procédures Zineb Ouazzani est-elle propriétaire ?;RH-04|RH-05;hybride;relations;2.9;Zineb Ouazzani est propriétaire de la procédure RH-04 (Départ des collaborateurs). Elle est également contributrice de FIN-04, IT-03, RH-01, RH-02, RH-03 et RH-04.;RH-04;partiel;;partiel;
+Q023;contenu;delai;Sous quel délai un changement urgent est-il approuvé ?;4 heures;hybride;contenu;1.4;Un changement urgent est approuvé sous 4 heures par un comité restreint [IT-02].;4 heures;correct;;correct;
+Q024;sans_reponse;detail_absent;Quel est le taux de TVA applicable aux prestations de service ?;;hybride;contenu;1.8;Je n'ai pas trouvé d'élément permettant de répondre (aucun passage pertinent). Pouvez-vous reformuler ou préciser la procédure, l'outil ou le domaine concerné ?;;refus_correct;;refus_correct;
+Q025;sans_reponse;hors_perimetre;Combien de jours de télétravail par semaine sont autorisés ?;;hybride;contenu;0.7;Je n'ai pas trouvé d'élément permettant de répondre (aucun passage pertinent). Pouvez-vous reformuler ou préciser la procédure, l'outil ou le domaine concerné ?;;refus_correct;;refus_correct;
+Q026;contenu;seuil;À partir de quelle valeur unitaire un bien est-il immobilisé ?;5 000 MAD;hybride;contenu;1.4;À partir de 5 000 MAD HT. [ACH-06];5 000 MAD;correct;;correct;
+Q027;sans_reponse;hors_perimetre;Quelle est la politique de change d'Orizia sur les devises étrangères ?;;hybride;contenu;2.1;La politique de change d'Orizia n'est pas mentionnée dans les passages fournis. Aucune procédure du périmètre ne contient cette information.;;refus_correct;;refus_correct;
+Q028;relations;dependance;De quelles procédures dépend la procédure FIN-06 ?;FIN-01|FIN-02;hybride;relations;3.7;"La procédure FIN-06 dépend de quatre procédures : FIN-01, FIN-02, FIN-05 et FIN-06 elle-même (bien que cette dernière ne soit pas citée comme dépendante dans les faits fournis). Plus précisément, FIN-01 alimente, complète et dépend de FIN-06 ; FIN-02 alimente FIN-06 ; et FIN-05 alimente FIN-06. [FIN-01], [FIN-02], [FIN-05]";FIN-01 | FIN-02;correct;;correct;références en plus : FIN-05
+Q029;sans_reponse;entite_absente;Quelles procédures utilisent l'outil OriCRM ?;;hybride;relations;4.5;Les procédures suivantes utilisent OriCRM : [IT-07], [RH-03], [RH-04].;;hallucination;;hallucination;à relire
+Q030;contenu;delai;En combien de temps un poste de travail est-il livré après validation de la demande ?;5 jours ouvrés;hybride;contenu;2.1;"Un poste de travail est livré sous 5 jours ouvrés après validation de la demande. [IT-03]
+
+Détail :
+- La procédure IT-03 indique que le délai de livraison d'un poste de travail est de 5 jours ouvrés maximum (indicateur cible).
+- La règle R1 précise qu'une demande standard est traitée sous 3 jours ouvrés après validation.
+- L'opération 4 (Préparer, configurer et livrer l'équipement) prévoit un délai de 3 à 5 jours ouvrés.
+- La règle R2 (non détaillée dans le passage fourni) s'applique également au traitement des demandes standard.";5 jours ouvrés;correct;;correct;
+Q031;relations;direction;De quelle direction relève la procédure RH-05 ?;DRH;hybride;relations;2.6;La procédure RH-05 relève de la direction DRH. [RH-05];DRH;correct;;correct;
+Q032;contenu;frequence;À quelles périodes l'inventaire physique complet des stocks est-il réalisé ?;juin|décembre;hybride;contenu;1.3;L'inventaire physique complet des stocks est réalisé deux fois par an, en juin et en décembre. [ACH-04];juin | décembre;correct;;correct;
+Q033;mixte;relation+contenu;Qui rédige la procédure FIN-02 et sur quelle période les applications comptables sont-elles gelées ?;Ayoub Zerhouni|J+5;hybride;mixte;4.5;La procédure FIN-02 est rédigée par Ayoub Zerhouni (Consultant Organisation). Les applications comptables sont gelées du dernier jour ouvré du mois au 5e jour ouvré du mois suivant (J+5). [FIN-02];Ayoub Zerhouni | J+5;correct;;correct;
+Q034;mixte;relation+contenu;Qui valide la procédure ACH-05 et qui signe les contrats jusqu'à 500 000 MAD HT par an ?;Kenza Hajji|Laila Skalli|Najat Belkadi|Directeur Achats et Logistique;hybride;mixte;6.0;"**Réponse directe :** La procédure ACH-05 prévoit que le Directeur Achats et Logistique signe les contrats jusqu'à 500 000 MAD HT par an, et que la Directrice Financière cosigne au-delà. Les validateurs de la procédure ACH-05 sont Najat Belkadi, Kenza Hajji et Laila Skalli.
+
+**Détail :**
+
+- **Signataires selon le montant :**
+  - Le **Directeur Achats et Logistique** signe les contrats jusqu'à 500 000 MAD HT par an (passage [ACH-05], section II- Règles applicables, règle R2 ; tableau des acteurs).
+  - La **Directrice Financière** cosigne les contrats de montant supérieur à 500 000 MAD HT par an (passage [ACH-05], tableau des opérations, opération 6 ; tableau des acteurs).
+
+- **Validateurs de la procédure ACH-05 :**
+  - **Najat Belkadi** (Directrice Transformation, Processus et Organisation)
+  - **Kenza Hajji** (Responsable Conformité)
+  - **Laila Skalli** (Directrice Financière)
+  Ces trois personnes sont listées comme « valideur » dans les sources ACH-05 (facts).
+
+**REMARQUE :** La procédure ACH-05 mentionne que la signature des contrats est effectuée par le Directeur Achats et Logistique dans la limite de sa délégation, et cosignée par la Directrice Financière au-delà du seuil de 500 000 MAD HT par an. Aucune autre procédure du périmètre ne modifie ces rôles pour ce seuil.";Kenza Hajji | Laila Skalli | Najat Belkadi | Directeur Achats et Logistique;correct;;correct;
+Q035;sans_reponse;procedure_inexistante;Qui est le propriétaire de la procédure RH-06 ?;;hybride;relations;0.0;La procédure RH-06 n'est pas présente dans le corpus d'OriziaBot : elle n'a pas été chargée ou elle a été retirée. Vérifie la référence saisie.;;refus_correct;;refus_correct;
+Q036;contenu;seuil;Combien de devis faut-il pour une demande d'achat comprise entre 10 000 et 50 000 MAD HT ?;3 devis~trois devis;hybride;contenu;1.9;Il n'y a pas de seuil spécifique indiqué dans les procédures pour une fourchette comprise entre 10 000 et 50 000 MAD HT. La procédure ACH-01 s'applique aux demandes supérieures à 50 000 MAD HT, tandis que les achats jusqu'à 50 000 MAD HT sont traités selon ACH-01. Aucune procédure ne précise le nombre de devis requis pour ce montant intermédiaire.;;faux;;faux;
+Q037;sans_reponse;detail_absent;Quelle est la date de la prochaine revue annuelle de la procédure SEC-02 ?;;hybride;contenu;1.8;La prochaine revue annuelle de la procédure SEC-02 est prévue pour le 02/01/2026. [SEC-02];;hallucination;;hallucination;à relire
+Q038;contenu;delai;Dans quel délai une note de frais doit-elle être saisie après la dépense ?;15 jours;hybride;contenu;2.0;Une note de frais doit être saisie dans les 15 jours calendaires suivant la dépense. [FIN-04] R1, [FIN-04] temporisateur.;15 jours;correct;;correct;
+Q039;sans_reponse;entite_absente;Qui est le Directeur Commercial d'Orizia ?;;hybride;relations;3.3;La personne occupant le poste de Directeur Commercial chez Orizia n'a pas été identifiée dans les passages des procédures fournis. Aucune procédure ne mentionne ce rôle spécifique.;;refus_correct;;refus_correct;
+Q040;relations;outils;Quels outils sont utilisés dans la procédure RH-05 ?;OriPaie|OriRH|OriTreso;hybride;relations;3.7;La procédure RH-05 utilise les outils OriRH, OriPote et Oniftt. [RH-05];OriRH;partiel;;partiel;
+Q041;contenu;duree;Tous les combien d'années un poste de travail est-il renouvelé ?;4 ans;hybride;contenu;2.3;Tous les 4 ans. [IT-06];4 ans;correct;;correct;
+Q042;relations;fonction;Quelle fonction occupe Reda Cherkaoui ?;Responsable des Opérations de Sécurité;hybride;relations;2.3;Je n'ai pas trouvé d'élément permettant de répondre (le graphe ne contient aucun résultat pour cette question). Pouvez-vous reformuler ou préciser la procédure, l'outil ou le domaine concerné ?;;refus;;refus;
+Q043;contenu;duree;Tous les combien de jours les mots de passe des comptes à privilèges sont-ils renouvelés ?;90 jours;hybride;contenu;2.4;Tous les 90 jours maximum. Conformément à la règle R3 de la procédure Gestion des comptes à privilèges [SEC-02].;90 jours;correct;;correct;
+Q044;contenu;definition;Qu'est-ce qu'un incident de sécurité S1 et sous quel délai est-il escaladé au RSSI ?;compromission|30 minutes;hybride;contenu;4.5;Un incident S1 est escaladé au RSSI sous 30 minutes. [SEC-03];30 minutes;partiel;;partiel;
+Q045;relations;projet;Quelles procédures sont rattachées au projet PRJ-SOC-2025 ?;SEC-03|SEC-04;hybride;relations;2.7;SEC-03 et SEC-04 [IT-02].;SEC-03 | SEC-04;correct;;correct;références en plus : IT-02
+Q046;mixte;relation+contenu;De quelles procédures dépend FIN-06 et avant quelle date la déclaration de TVA doit-elle être déposée ?;FIN-01|FIN-02|dernier jour du mois suivant;hybride;mixte;2.8;La procédure FIN-06 prévoit que la déclaration de TVA doit être déposée avant la fin du mois suivant la période concernée. La procédure source est [FIN-06].;;faux;;faux;
+Q047;mixte;relation+contenu;À quel projet est rattachée la procédure ACH-02 et quel poids maximal le prix peut-il avoir dans l'évaluation des offres ?;PRJ-P2P-2025|50 %;hybride;mixte;3.9;La procédure ACH-02 est rattachée au projet PRJ-P2P-2025. Le prix peut peser au maximum 50 % dans l'évaluation des offres.;PRJ-P2P-2025 | 50 %;correct;;correct;
+Q048;mixte;relation+contenu;Quels outils utilise la procédure FIN-05 et à quelle heure les positions bancaires sont-elles consolidées ?;OriCompta|OriTreso|10h~10 h~10:00;hybride;mixte;12.2;La procédure FIN-05 utilise l'outil OriTreso. Les positions bancaires sont consolidées chaque jour ouvré avant 10h.;OriTreso | 10h~10 h~10:00;partiel;;partiel;
+Q049;relations;contributeurs;Quelles personnes contribuent à la procédure IT-07 ?;Ilham Tazi|Jalil Benkirane|Nadia Berrada|Salma El Fassi;hybride;relations;2.3;Les personnes contribuant à la procédure IT-07 sont Salma El Fassi, Jalil Benkirane, Ilham Tazi, Nadia Berrada et Karim Benjelloun, toutes en tant que contributeurs. [IT-07];Ilham Tazi | Jalil Benkirane | Nadia Berrada | Salma El Fassi;correct;;correct;
+Q050;contenu;duree;Pendant combien de temps les sauvegardes incrémentales quotidiennes sont-elles conservées ?;35 jours;hybride;contenu;1.3;Les sauvegardes incrémentales quotidiennes sont conservées 35 jours. [IT-04];35 jours;correct;;correct;
+Q051;sans_reponse;detail_absent;Quel est le montant de la pénalité en cas de retard de livraison d'un fournisseur ?;;hybride;contenu;0.8;Je n'ai pas trouvé d'élément permettant de répondre (aucun passage pertinent). Pouvez-vous reformuler ou préciser la procédure, l'outil ou le domaine concerné ?;;refus_correct;;refus_correct;
+Q052;contenu;regle;La personne qui émet la commande peut-elle aussi réceptionner la livraison ?;ne peut~non~interdit;hybride;contenu;1.8;Non, selon la règle R3 de la procédure [ACH-03], la personne qui réceptionne ne peut être celle qui a émis la commande.;ne peut~non~interdit;correct;;correct;
+Q053;relations;proprietaire;Qui est le propriétaire de la procédure FIN-02 ?;Omar Kettani;hybride;relations;2.9;Omar Kettani est le propriétaire de la procédure FIN-02. [FIN-02];Omar Kettani;correct;;correct;
+Q054;contenu;date;Avant quelle date le budget annuel est-il approuvé par le Comité de Direction ?;30 novembre;hybride;contenu;2.7;"Le budget annuel est approuvé par le Comité de Direction avant le 30 novembre [FIN-03].
+
+Détail : La procédure FIN-03 indique que le budget annuel doit être approuvé par le Comité de Direction avant le 30 novembre (Règle R1). Le Comité de Direction valide le budget consolidé à mi-novembre [FIN-03], et la Direction Générale approuve le budget final.";30 novembre;correct;;correct;
+Q055;relations;projet;Quelles procédures sont rattachées au projet PRJ-PCA-2024 ?;IT-04|IT-07;hybride;relations;4.7;ACH-01, IT-04, IT-07 (projet PRJ-PCA-2024);IT-04 | IT-07;correct;;correct;références en plus : ACH-01
+Q056;contenu;frequence;À quelle fréquence les accès des applications critiques sont-ils revus ?;trimestrielle~trimestriel~chaque trimestre;hybride;contenu;2.2;"Toutes les semaines (hebdomadaire).
+
+La procédure SEC-02 liste le contrôle C1 « Revue mensuelle de l'inventaire des comptes à privilèges » réalisée par le Responsable Gouvernance des Accès, mais le contrôle C1 « Suivi hebdomadaire des vulnérabilités critiques ouvertes » (toujours dans SEC-02) concerne directement le suivi des accès applications critiques et est réalisé hebdomadairement par le Responsable des Opérations de Sécurité.";;faux;;faux;
+Q057;mixte;relation+contenu;De quelle direction relève la procédure RH-05 et quel jour les salaires sont-ils versés au plus tard ?;DRH|le 26~26 de chaque mois;hybride;mixte;5.3;La procédure RH-05 relève de la direction DRH. Les salaires sont versés au plus tard le 26 du mois suivant. [RH-05];DRH | le 26~26 de chaque mois;correct;;correct;
+Q058;mixte;relation+contenu;Quel est le propriétaire de la procédure ACH-04 et quel est le rythme des inventaires physiques complets ?;Anass Idrissi|juin|décembre;hybride;mixte;3.2;La procédure ACH-04 est propriétaire par Anass Idrissi (Responsable Logistique et Moyens Généraux). Les inventaires physiques complets sont réalisés deux fois par an, en juin et en décembre. [ACH-04];Anass Idrissi | juin | décembre;correct;;correct;
+Q059;relations;procedures_par_personne;De quelles procédures Hind Zniber est-elle propriétaire ?;FIN-01|FIN-04;hybride;relations;2.6;Hind Zniber est propriétaire des procédures FIN-01 (Traitement et paiement des factures fournisseurs), FIN-04 (Remboursement des notes de frais). Elle est contributeur des procédures ACH-03, FIN-02, FIN-05, FIN-06, RH-04.;FIN-01 | FIN-04;correct;;correct;références en plus : ACH-03, FIN-02, FIN-05, FIN-06, RH-04
+Q060;mixte;relation+contenu;Quelle procédure SEC-03 alimente-t-elle, et sous quel délai un incident S1 est-il escaladé au RSSI ?;IT-07|30 minutes;hybride;mixte;3.8;SEC-03 alimente les procédures SEC-02, SEC-04, SEC-06, IT-01, IT-06 et IT-07. Un incident S1 est escaladé au RSSI sous 30 minutes. [SEC-03];IT-07 | 30 minutes;correct;;correct;
+Q061;relations;controle;Qui assure les contrôles prévus par la procédure SEC-02 ?;Contrôle Permanent|Responsable Gouvernance des Accès|Responsable de la Sécurité des Systèmes d'Information~RSSI;hybride;relations;3.5;"La procédure SEC-02 prévoit les contrôles suivants :
+
+- Contrôle Permanent
+- Responsable de la Sécurité des Systèmes d'Information
+- Responsable Gouvernance des Accès
+
+Ces trois rôles sont mentionnés dans la procédure SEC-02.";Contrôle Permanent | Responsable Gouvernance des Accès | Responsable de la Sécurité des Systèmes d'Information~RSSI;correct;;correct;
+Q062;relations;valideurs;Quelles sont les personnes qui valident la procédure IT-02 ?;Ilham Tazi|Karim Benjelloun|Najat Belkadi;hybride;relations;2.7;Najat Belkadi, Ilham Tazi et Karim Benjelloun valident la procédure IT-02. [IT-02];Ilham Tazi | Karim Benjelloun | Najat Belkadi;correct;;correct;
+Q063;relations;valideurs;Quelles sont les personnes qui valident la procédure ACH-05 ?;Kenza Hajji|Laila Skalli|Najat Belkadi;hybride;relations;5.8;Najat Belkadi, Kenza Hajji et Laila Skalli valident la procédure ACH-05. [ACH-05];Kenza Hajji | Laila Skalli | Najat Belkadi;correct;;correct;
+Q064;mixte;relation+contenu;Quel outil de sauvegarde est utilisé par la procédure IT-07 et quels sont le RTO et le RPO des applications critiques ?;OriBackup|4 heures|15 minutes;hybride;mixte;9.1;La procédure IT-07 utilise l'outil OriBackup pour la sauvegarde des applications critiques. Le RTO (Recovery Time Objective) pour les applications critiques est de 4 heures maximum, et le RPO (Recovery Point Objective) est de 15 minutes maximum. [IT-07];OriBackup | 4 heures | 15 minutes;correct;;correct;
+Q065;sans_reponse;hors_perimetre;Quel est le plafond de retrait aux distributeurs automatiques ?;;hybride;contenu;0.7;Je n'ai pas trouvé d'élément permettant de répondre (aucun passage pertinent). Pouvez-vous reformuler ou préciser la procédure, l'outil ou le domaine concerné ?;;refus_correct;;refus_correct;
+Q066;relations;procedures_par_direction;Quelles procédures sont rattachées à la direction DRH ?;RH-01|RH-02|RH-03|RH-04|RH-05;hybride;relations;5.1;"Voici les procédures rattachées à la direction DRH :
+
+- RH-01 : Recrutement externe
+- RH-02 : Intégration des nouveaux collaborateurs
+- RH-03 : Mobilité interne
+- RH-04 : Départ des collaborateurs
+- RH-05 : Gestion de la paie et des dossiers du personnel
+
+Toutes ces procédures sont explicitement associées à l'élément « Direction DRH » dans le graphe.";RH-01 | RH-02 | RH-03 | RH-04 | RH-05;correct;;correct;
+Q067;sans_reponse;hors_perimetre;Quel est le seuil de déclaration de soupçon en matière de lutte contre le blanchiment ?;;hybride;contenu;0.9;Je n'ai pas trouvé d'élément permettant de répondre (aucun passage pertinent). Pouvez-vous reformuler ou préciser la procédure, l'outil ou le domaine concerné ?;;refus_correct;;refus_correct;
+Q068;contenu;delai;Sous quel délai le prestataire doit-il notifier les incidents selon les clauses contractuelles ?;24 heures;hybride;contenu;1.6;La notification des incidents aux autorités est effectuée dans les délais réglementaires [IT-01]. Pour les incidents S1, la Direction Générale et la Conformité sont informées dans les 2 heures [SEC-03].;;faux;;faux;
+Q069;sans_reponse;entite_absente;Quelles procédures sont rattachées à la direction DRC ?;;hybride;relations;3.3;Je n'ai pas trouvé d'élément permettant de répondre (« DRC » ne correspond à aucun élément du graphe). Pouvez-vous reformuler ou préciser la procédure, l'outil ou le domaine concerné ?;;refus_correct;;refus_correct;
+Q070;relations;procedures_par_direction;Quelles procédures sont rattachées à la direction DSSI ?;SEC-01|SEC-02|SEC-03|SEC-04|SEC-05|SEC-06;hybride;relations;4.2;"Voici les procédures rattachées à la direction DSSI :
+
+- SEC-02 : Gestion des comptes à privilèges
+- SEC-03 : Gestion des incidents de sécurité
+- SEC-04 : Gestion des vulnérabilités et des correctifs de sécurité
+- SEC-05 : Classification et protection des données
+- SEC-06 : Évaluation de la sécurité des fournisseurs et prestataires
+
+Ces cinq procédures sont explicitement associées à la direction DSSI dans le graphe.";SEC-02 | SEC-03 | SEC-04 | SEC-05 | SEC-06;partiel;;partiel;
+Q071;relations;proprietaire;Qui est le propriétaire de la procédure IT-04 ?;Nadia Berrada;hybride;relations;3.5;Nadia Berrada est la propriétaire de la procédure IT-04. [IT-04];Nadia Berrada;correct;;correct;
+Q072;sans_reponse;detail_absent;Quel est le numéro de téléphone de l'astreinte du Support de niveau 2 ?;;hybride;contenu;2.1;La procédure [IT-01] indique que le Support de niveau 2 est joint via l'outil OriDesk, mais ne précise pas de numéro de téléphone dédié.;;refus_correct;;refus_correct;
+Q073;mixte;relation+contenu;Qui est propriétaire de la procédure SEC-04 et sous quel délai une vulnérabilité critique est-elle corrigée ?;Reda Cherkaoui|7 jours;hybride;mixte;3.9;Reda Cherkaoui est le propriétaire de la procédure SEC-04. Une vulnérabilité critique est corrigée sous 7 jours calendaires. [SEC-04];Reda Cherkaoui | 7 jours;correct;;correct;
+Q074;sans_reponse;detail_absent;Combien d'agents compte l'équipe du Service Desk ?;;hybride;contenu;1.1;Je n'ai pas trouvé d'élément permettant de répondre (aucun passage pertinent). Pouvez-vous reformuler ou préciser la procédure, l'outil ou le domaine concerné ?;;refus_correct;;refus_correct;
+Q075;contenu;seuil;Après combien de mois dans son poste un collaborateur est-il éligible à la mobilité interne ?;18 mois;hybride;contenu;1.3;Un collaborateur est éligible à la mobilité interne après 18 mois dans son poste actuel [RH-03].;18 mois;correct;;correct;
+Q076;sans_reponse;entite_absente;Quelle est la fonction de Mohamed Tazi chez Orizia ?;;hybride;relations;3.5;Je n'ai pas trouvé d'élément permettant de répondre (« Mohamed Tazi » ne correspond à aucun élément du graphe). Pouvez-vous reformuler ou préciser la procédure, l'outil ou le domaine concerné ?;;refus_correct;;refus_correct;
+Q077;relations;dependance;De quelles procédures dépend la procédure FIN-02 ?;ACH-04|ACH-06|FIN-01|FIN-04|RH-05;hybride;relations;5.2;"La procédure FIN-02 dépend de plusieurs procédures, selon la direction de la dépendance :
+
+**Procéderies qui complètent ou alimentent FIN-02 :**
+- FIN-01 (Traitement et paiement des factures fournisseurs) [FIN-01 alimente FIN-02]
+- FIN-04 (Remboursement des notes de frais) [FIN-04 alimente FIN-02]
+- IT-04 (Sauvegarde et restauration des données) [IT-04 complète FIN-02]
+- IT-02 (Gestion des changements informatiques) [IT-02 complète FIN-02]
+- ACH-06 (Gestion des immobilisations) [ACH-06 alimente FIN-02]
+- ACH-04 (Gestion des stocks et des fournitures) [ACH-04 alimente FIN-02]
+- RH-05 (Gestion de la paie et des dossiers du personnel) [FIN-02 dépend de RH-05]
+
+**Procéderies dépendant de FIN-02 :**
+- FIN-03 (Élaboration et suivi du budget) [FIN-02 alimente FIN-03]
+- FIN-05 (Gestion de la trésorerie et prévisions de liquidité) [FIN-05 dépend de FIN-02]
+- FIN-06 (Déclarations fiscales et TVA) [FIN-06 dépend de FIN-02]
+
+**Remarque :** La procédure FIN-01 alimente FIN-02 dans un cas et dépend de FIN-02 dans un autre ; la direction de la dépendance varie selon le contexte.";ACH-04 | ACH-06 | FIN-01 | FIN-04 | RH-05;correct;;correct;références en plus : FIN-03, FIN-05, FIN-06, IT-02, IT-04
+Q078;sans_reponse;procedure_inexistante;Qui est le propriétaire de la procédure SEC-07 ?;;hybride;relations;0.0;La procédure SEC-07 n'est pas présente dans le corpus d'OriziaBot : elle n'a pas été chargée ou elle a été retirée. Vérifie la référence saisie.;;refus_correct;;refus_correct;
+Q079;sans_reponse;hors_perimetre;Quelle est la procédure de gestion des réclamations clients ?;;hybride;contenu;1.4;Je n'ai pas trouvé d'élément permettant de répondre (aucun passage pertinent). Pouvez-vous reformuler ou préciser la procédure, l'outil ou le domaine concerné ?;;refus_correct;;refus_correct;
+Q080;sans_reponse;hors_perimetre;Quel est le taux d'intérêt d'un crédit immobilier chez Orizia ?;;hybride;contenu;1.3;Aucun passage ne mentionne le taux d'intérêt d'un crédit immobilier.;;refus_correct;;refus_correct;
+Q081;mixte;relation+contenu;Qui est propriétaire de la procédure SEC-02 et à quelle fréquence les mots de passe des comptes à privilèges sont-ils renouvelés ?;Ilham Tazi|90 jours;hybride;mixte;2.6;La procédure SEC-02 est détenue par Ilham Tazi (Responsable de la Sécurité des Systèmes d'Information). Les mots de passe des comptes à privilèges sont renouvelés au maximum tous les 90 jours, conformément à la règle R3 de la procédure.;Ilham Tazi | 90 jours;correct;;correct;
+Q082;relations;complement;Quelles procédures la procédure IT-02 complète-t-elle ?;FIN-02|IT-01|IT-03;hybride;relations;3.6;La procédure IT-02 est complétée par les procédures suivantes : SEC-04, SEC-02, IT-05, IT-03, IT-01 et FIN-02.;FIN-02 | IT-01 | IT-03;correct;;correct;références en plus : IT-05, SEC-02, SEC-04
+Q083;relations;alimentation;Quelles procédures la procédure SEC-03 alimente-t-elle ?;IT-07;hybride;relations;4.1;La procédure SEC-03 est alimentée par les procédures suivantes : SEC-05, SEC-04, SEC-06, SEC-02, IT-07, IT-01, IT-06.;IT-07;correct;;correct;références en plus : IT-01, IT-06, SEC-02, SEC-04, SEC-05, SEC-06
+Q084;sans_reponse;entite_absente;Quelles procédures sont rattachées au projet PRJ-CRM-2026 ?;;hybride;relations;4.2;"Les procédures rattachées au projet PRJ-CRM-2026 sont :
+
+- [FIN-03] : Élaboration, validation et suivi du budget annuel d'Orizia (création par Sofia Mekouar, intégration d'OriBudget le 09/03/2026, version 1.3).";;hallucination;;hallucination;à relire
+Q085;sans_reponse;detail_absent;Quel est le salaire du Responsable Paie et Administration du Personnel ?;;hybride;contenu;1.5;Le salaire du Responsable Paie et Administration du Personnel n'est pas indiqué dans les passages fournis. Les données disponibles concernent uniquement les opérations et les acteurs du service, sans mention de rémunération.;;refus_correct;;refus_correct;
+Q086;relations;redacteur;Qui a rédigé la procédure IT-05 ?;Sofia Mekouar;hybride;relations;2.0;Sofia Mekouar a rédigé la procédure IT-05. [IT-05];Sofia Mekouar;correct;;correct;
+Q087;contenu;date;Au plus tard quel jour du mois les salaires sont-ils versés ?;le 26~26 de chaque mois;hybride;contenu;1.7;Le 26 du mois. [RH-05];le 26~26 de chaque mois;correct;;correct;
+Q088;sans_reponse;procedure_inexistante;Quelles sont les étapes de la procédure CRD-01 sur l'octroi de crédit aux particuliers ?;;hybride;relations;0.0;La procédure CRD-01 n'est pas présente dans le corpus d'OriziaBot : elle n'a pas été chargée ou elle a été retirée. Vérifie la référence saisie.;;refus_correct;;refus_correct;
+Q089;relations;outils;Quels outils sont utilisés dans la procédure ACH-06 ?;OriAchats|OriCMDB|OriCompta;hybride;relations;2.1;La procédure ACH-06 utilise les outils OriCompta, OriCMDB et OriAchats. [ACH-06];OriAchats | OriCMDB | OriCompta;correct;;correct;
+Q090;mixte;relation+contenu;Qui rédige la procédure RH-01 et combien de jours un poste vacant est-il proposé en mobilité interne avant diffusion externe ?;Sofia Mekouar|10 jours ouvrés;hybride;mixte;3.1;La procédure RH-01 est rédigée par Sofia Mekouar. Un poste vacant est proposé en mobilité interne pendant 10 jours ouvrés avant diffusion externe. [RH-01];Sofia Mekouar | 10 jours ouvrés;correct;;correct;
+Q091;sans_reponse;entite_absente;Quelles procédures sont portées par Youssef Alami ?;;hybride;relations;5.6;Je n'ai pas trouvé d'élément permettant de répondre (« Youssef Alami » ne correspond à aucun élément du graphe). Pouvez-vous reformuler ou préciser la procédure, l'outil ou le domaine concerné ?;;refus_correct;;refus_correct;
+Q092;relations;procedures_par_outil;Quelles procédures s'appuient sur l'outil OriBackup ?;IT-04|IT-07;hybride;relations;2.1;"Les procédures suivantes s'appuient sur l'outil OriBackup :
+
+- [IT-04] Sauvegarde et restauration des données
+- [IT-07] Plan de continuité et de reprise d'activité informatique";IT-04 | IT-07;correct;;correct;
+Q093;relations;projet;Quelles procédures sont rattachées au projet PRJ-CLOTURE-2025 ?;FIN-02|FIN-06;hybride;relations;3.4;FIN-02 et FIN-06. [FIN-02] et [FIN-06];FIN-02 | FIN-06;correct;;correct;
+Q094;relations;alimentation;Quelles procédures la procédure FIN-02 alimente-t-elle ?;FIN-03|FIN-06;hybride;relations;3.1;La procédure FIN-02 alimente les procédures suivantes : IT-04, IT-02, FIN-06, FIN-05, FIN-04, FIN-03, ACH-06, ACH-04, RH-05, FIN-01. [Sources : IT-04, IT-02, FIN-06, FIN-05, FIN-04, FIN-03, ACH-06, ACH-04, RH-05, FIN-01];FIN-03 | FIN-06;correct;;correct;références en plus : ACH-04, ACH-06, FIN-01, FIN-04, FIN-05, IT-02, IT-04, RH-05
+Q095;contenu;delai;Combien de jours à l'avance faut-il soumettre un changement normal et quand se réunit le Comité des Changements ?;5 jours ouvrés|mardi;hybride;contenu;2.1;"En résumé : un changement normal doit être soumis au moins 5 jours ouvrés avant sa mise en œuvre, et le Comité des Changements se réunit chaque mardi à 10h.
+
+Détail :
+- **Délai de soumission** : 5 jours ouvrés avant la mise en œuvre (procédure IT-02, règle R2 et étape 1 du logigramme).
+- **Réunion du Comité** : chaque mardi à 10h (procédure IT-02, étape 4 du logigramme et commentaire « Chaque mardi à 10h »).";5 jours ouvrés | mardi;correct;;correct;
+Q096;contenu;regle;Peut-on réaliser une mise en production un vendredi ?;vendredi|urgent;hybride;contenu;1.9;Non, sauf changement urgent. La procédure IT-05 précise au point R2 qu'aucune mise en production n'est réalisée le vendredi ni la veille d'un jour férié, sauf changement urgent.;vendredi | urgent;correct;;correct;
+Q097;sans_reponse;detail_absent;Quel est le coût annuel de licence de l'outil OriVault ?;;hybride;contenu;0.8;Je n'ai pas trouvé d'élément permettant de répondre (aucun passage pertinent). Pouvez-vous reformuler ou préciser la procédure, l'outil ou le domaine concerné ?;;refus_correct;;refus_correct;
+Q098;relations;redacteur;Qui a rédigé la procédure FIN-02 ?;Ayoub Zerhouni;hybride;relations;4.1;La procédure FIN-02 a été rédigée par Ayoub Zerhouni. [FIN-02];Ayoub Zerhouni;correct;;correct;
+Q099;relations;procedures_par_outil;Quelles procédures s'appuient sur l'outil OriVault ?;SEC-02;hybride;relations;2.4;La procédure SEC-02 mentionne OriVault.;SEC-02;correct;;correct;
+Q100;sans_reponse;hors_perimetre;Combien de jours de congés payés un collaborateur acquiert-il par an ?;;hybride;contenu;1.1;Je n'ai pas trouvé d'élément permettant de répondre (aucun passage pertinent). Pouvez-vous reformuler ou préciser la procédure, l'outil ou le domaine concerné ?;;refus_correct;;refus_correct;

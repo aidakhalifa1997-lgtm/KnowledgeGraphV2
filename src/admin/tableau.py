@@ -69,12 +69,18 @@ def liste_des_procedures() -> list[dict]:
         dans_le_graphe.add(ref)
         n = relations.get(ref, 0)
         doc = documents.get(ref)
+        # « Chargée » : le document est là et ses relations sont dans le graphe.
+        # Une procédure citée par une autre mais jamais chargée est dans le graphe sans aucune relation propre.
+        if doc and doc.get("fichier_present"):
+            statut = "Chargée" if n > 0 else "Non chargé"
+        else:
+            statut = "Sans document"
+        qualite = "—" if statut == "Non chargé" else (
+            "⚠ À relire" if mediane and n < SEUIL_QUALITE * mediane else "OK")
         lignes.append({
-            "Référence": ref, "Titre": p["titre"] or "", "Direction": p["direction"] or "—", "Domaine": p["domaine"] or "—",
-            "Format": doc["format"] if doc else "—",
-            "Relations": n, "Passages": passages.get(ref, 0),
-            "Qualité": "⚠ À relire" if mediane and n < SEUIL_QUALITE * mediane else "OK",
-            "Statut": "Chargée" if doc else "Sans document",
+            "Référence": ref, "Titre": p["titre"] or (doc or {}).get("titre", ""), "Direction": p["direction"] or "—",
+            "Domaine": p["domaine"] or "—", "Format": doc["format"] if doc else "—",
+            "Relations": n, "Passages": passages.get(ref, 0), "Qualité": qualite, "Statut": statut,
         })
     for ref, doc in documents.items():                     # documents connus mais absents du graphe
         if ref not in dans_le_graphe:

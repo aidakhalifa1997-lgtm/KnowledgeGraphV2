@@ -1,0 +1,18 @@
+﻿indicateur;valeur
+Questions posées;100
+Questions en erreur technique (à relancer);0
+— Sur les 70 questions AVEC réponse —;
+Le bot a répondu;62 / 70 (88.6 %)
+Le bot a refusé à tort;8 / 70 (11.4 %)
+Réponses correctes (tous les éléments);31 (50.0 % des réponses)
+Réponses partielles;17 (27.4 % des réponses)
+Réponses fausses;14 (22.6 % des réponses)
+Correctes + partielles;48 (77.4 % des réponses)
+— Sur les 30 questions SANS réponse —;
+Refus justifié;28 / 30 (93.3 %)
+Hallucination (le bot répond alors qu'il ne devrait pas);2 / 30 (6.7 %)
+— Indicateurs globaux (100 questions) —;
+Accuracy = (correctes + refus justifiés) / 100;59.0 %
+Précision = correctes / réponses données;48.4 %
+Rappel = correctes / 70 questions avec réponse;44.3 %
+F1;46.3 %

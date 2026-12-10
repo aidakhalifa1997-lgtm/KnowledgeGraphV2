@@ -6,7 +6,8 @@ Supprimer une procédure revient donc à retirer de ces deux vues tout ce qui ve
   - Une relation partagée avec d'autres procédures est conservée ; on retire seulement la référence de ses sources.
   - Un nœud (hors procédures) qui n'a plus aucune relation est supprimé.
   - Les passages du document sont retirés de l'index de recherche.
-  - Le fichier n'est pas effacé : il est déplacé dans data/corbeille/.
+  - Le fichier n'est pas effacé : il est déplacé dans data/corbeille/, avec les fichiers calculés à partir de lui
+    (texte lu, résultat d'extraction), pour qu'une reconstruction complète ne le fasse pas revenir.
 """
 import json
 import shutil
@@ -102,6 +103,20 @@ def _mettre_a_la_corbeille(reference: str) -> str:
     return deplace
 
 
+def _mettre_les_derives_a_la_corbeille(reference: str) -> int:
+    """Déplace le texte lu et le JSON d'extraction de la procédure (data/extracted) dans data/corbeille/."""
+    textes = RACINE / "data" / "extracted"
+    candidats = list(textes.glob(f"{reference}_*.txt")) + [
+        textes / f"{reference}.txt", textes / "json" / f"{reference}.json", textes / "json" / f"{reference}_brut.txt"]
+    deplaces = 0
+    for source in candidats:
+        if source.exists():
+            DOSSIER_CORBEILLE.mkdir(parents=True, exist_ok=True)
+            shutil.move(str(source), str(DOSSIER_CORBEILLE / f"{datetime.now():%Y-%m-%d_%H%M%S}_{source.name}"))
+            deplaces += 1
+    return deplaces
+
+
 def supprimer(reference: str) -> dict:
     """Supprime la procédure du graphe, de l'index et du corpus. À appeler après confirmation."""
     orphelins = _noeuds_qui_deviendraient_orphelins(reference)
@@ -119,5 +134,6 @@ def supprimer(reference: str) -> dict:
 
     # 3) Corpus
     fichier = _mettre_a_la_corbeille(reference)
-    return {"reference": reference, "noeuds_supprimes": len(ids),
-            "passages_retires": passages_retires, "fichier_corbeille": fichier}
+    derives = _mettre_les_derives_a_la_corbeille(reference)
+    return {"reference": reference, "noeuds_supprimes": len(ids), "passages_retires": passages_retires,
+            "fichier_corbeille": fichier, "fichiers_derives": derives}

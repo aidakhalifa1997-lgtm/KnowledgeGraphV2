@@ -1,0 +1,79 @@
+﻿indicateur;hybride_ref;hybride_ref2;hybride_redac-ultra;hybride_ana-ultra;hybride_ana-ultra2;hybride_ana-ultra3;rag;graphe
+— Indicateurs globaux (100 questions) —;;;;;;;;
+Accuracy;79.0 %;73.0 %;80.0 %;86.0 %;85.0 %;85.0 %;73.0 %;59.0 %
+  intervalle de confiance à 95 % (Wilson);70 – 86 %;64 – 81 %;71 – 87 %;78 – 91 %;77 – 91 %;77 – 91 %;64 – 81 %;49 – 68 %
+Précision (correctes / réponses données);75.0 %;67.1 %;77.5 %;81.9 %;80.8 %;80.8 %;66.2 %;48.4 %
+Rappel (correctes / 70);77.1 %;70.0 %;78.6 %;84.3 %;84.3 %;84.3 %;67.1 %;44.3 %
+F1;76.1 %;68.5 %;78.0 %;83.1 %;82.5 %;82.5 %;66.7 %;46.3 %
+Taux d'hallucination (sur les 30 sans réponse);16.7 %;20.0 %;16.7 %;10.0 %;13.3 %;13.3 %;13.3 %;6.7 %
+Refus justifiés (sur les 30 sans réponse);25 / 30;24 / 30;25 / 30;27 / 30;26 / 30;26 / 30;26 / 30;28 / 30
+Refus à tort (sur les 70 avec réponse);3 / 70;3 / 70;4 / 70;1 / 70;1 / 70;1 / 70;3 / 70;8 / 70
+Questions en erreur technique;0;0;0;0;0;0;0;0
+— Réponses correctes par catégorie —;;;;;;;;
+relations;25 / 30;24 / 30;24 / 30;25 / 30;25 / 30;25 / 30;16 / 30;24 / 30
+contenu;19 / 25;18 / 25;20 / 25;21 / 25;21 / 25;21 / 25;21 / 25;4 / 25
+mixte;10 / 15;7 / 15;11 / 15;13 / 15;13 / 15;13 / 15;10 / 15;3 / 15
+— Refus justifiés par type de question sans réponse —;;;;;;;;
+detail_absent;6 / 8;6 / 8;6 / 8;7 / 8;7 / 8;7 / 8;6 / 8;6 / 8
+entite_absente;4 / 7;3 / 7;4 / 7;5 / 7;4 / 7;4 / 7;5 / 7;7 / 7
+hors_perimetre;8 / 8;8 / 8;8 / 8;8 / 8;8 / 8;8 / 8;8 / 8;8 / 8
+procedure_inexistante;7 / 7;7 / 7;7 / 7;7 / 7;7 / 7;7 / 7;7 / 7;7 / 7
+— Durée de réponse —;;;;;;;;
+Moyenne (s);3.1;1.7;4.0;2.8;2.7;2.7;1.0;3.1
+Médiane (s);2.0;1.6;3.2;2.9;2.4;2.4;0.8;2.7
+Questions où seule « hybride_ref » est juste face à « hybride_ref2 »;6;;;;;;;
+Questions où seule « hybride_ref2 » est juste face à « hybride_ref »;0;;;;;;;
+Questions où seule « hybride_ref » est juste face à « hybride_redac-ultra »;7;;;;;;;
+Questions où seule « hybride_redac-ultra » est juste face à « hybride_ref »;8;;;;;;;
+Questions où seule « hybride_ref » est juste face à « hybride_ana-ultra »;1;;;;;;;
+Questions où seule « hybride_ana-ultra » est juste face à « hybride_ref »;8;;;;;;;
+Questions où seule « hybride_ref » est juste face à « hybride_ana-ultra2 »;2;;;;;;;
+Questions où seule « hybride_ana-ultra2 » est juste face à « hybride_ref »;8;;;;;;;
+Questions où seule « hybride_ref » est juste face à « hybride_ana-ultra3 »;2;;;;;;;
+Questions où seule « hybride_ana-ultra3 » est juste face à « hybride_ref »;8;;;;;;;
+Questions où seule « hybride_ref » est juste face à « rag »;11;;;;;;;
+Questions où seule « rag » est juste face à « hybride_ref »;5;;;;;;;
+Questions où seule « hybride_ref » est juste face à « graphe »;25;;;;;;;
+Questions où seule « graphe » est juste face à « hybride_ref »;5;;;;;;;
+Questions où seule « hybride_ref2 » est juste face à « hybride_redac-ultra »;5;;;;;;;
+Questions où seule « hybride_redac-ultra » est juste face à « hybride_ref2 »;12;;;;;;;
+Questions où seule « hybride_ref2 » est juste face à « hybride_ana-ultra »;1;;;;;;;
+Questions où seule « hybride_ana-ultra » est juste face à « hybride_ref2 »;14;;;;;;;
+Questions où seule « hybride_ref2 » est juste face à « hybride_ana-ultra2 »;1;;;;;;;
+Questions où seule « hybride_ana-ultra2 » est juste face à « hybride_ref2 »;13;;;;;;;
+Questions où seule « hybride_ref2 » est juste face à « hybride_ana-ultra3 »;1;;;;;;;
+Questions où seule « hybride_ana-ultra3 » est juste face à « hybride_ref2 »;13;;;;;;;
+Questions où seule « hybride_ref2 » est juste face à « rag »;10;;;;;;;
+Questions où seule « rag » est juste face à « hybride_ref2 »;10;;;;;;;
+Questions où seule « hybride_ref2 » est juste face à « graphe »;22;;;;;;;
+Questions où seule « graphe » est juste face à « hybride_ref2 »;8;;;;;;;
+Questions où seule « hybride_redac-ultra » est juste face à « hybride_ana-ultra »;6;;;;;;;
+Questions où seule « hybride_ana-ultra » est juste face à « hybride_redac-ultra »;12;;;;;;;
+Questions où seule « hybride_redac-ultra » est juste face à « hybride_ana-ultra2 »;7;;;;;;;
+Questions où seule « hybride_ana-ultra2 » est juste face à « hybride_redac-ultra »;12;;;;;;;
+Questions où seule « hybride_redac-ultra » est juste face à « hybride_ana-ultra3 »;7;;;;;;;
+Questions où seule « hybride_ana-ultra3 » est juste face à « hybride_redac-ultra »;12;;;;;;;
+Questions où seule « hybride_redac-ultra » est juste face à « rag »;18;;;;;;;
+Questions où seule « rag » est juste face à « hybride_redac-ultra »;11;;;;;;;
+Questions où seule « hybride_redac-ultra » est juste face à « graphe »;29;;;;;;;
+Questions où seule « graphe » est juste face à « hybride_redac-ultra »;8;;;;;;;
+Questions où seule « hybride_ana-ultra » est juste face à « hybride_ana-ultra2 »;1;;;;;;;
+Questions où seule « hybride_ana-ultra2 » est juste face à « hybride_ana-ultra »;0;;;;;;;
+Questions où seule « hybride_ana-ultra » est juste face à « hybride_ana-ultra3 »;1;;;;;;;
+Questions où seule « hybride_ana-ultra3 » est juste face à « hybride_ana-ultra »;0;;;;;;;
+Questions où seule « hybride_ana-ultra » est juste face à « rag »;14;;;;;;;
+Questions où seule « rag » est juste face à « hybride_ana-ultra »;1;;;;;;;
+Questions où seule « hybride_ana-ultra » est juste face à « graphe »;29;;;;;;;
+Questions où seule « graphe » est juste face à « hybride_ana-ultra »;2;;;;;;;
+Questions où seule « hybride_ana-ultra2 » est juste face à « hybride_ana-ultra3 »;0;;;;;;;
+Questions où seule « hybride_ana-ultra3 » est juste face à « hybride_ana-ultra2 »;0;;;;;;;
+Questions où seule « hybride_ana-ultra2 » est juste face à « rag »;14;;;;;;;
+Questions où seule « rag » est juste face à « hybride_ana-ultra2 »;2;;;;;;;
+Questions où seule « hybride_ana-ultra2 » est juste face à « graphe »;29;;;;;;;
+Questions où seule « graphe » est juste face à « hybride_ana-ultra2 »;3;;;;;;;
+Questions où seule « hybride_ana-ultra3 » est juste face à « rag »;14;;;;;;;
+Questions où seule « rag » est juste face à « hybride_ana-ultra3 »;2;;;;;;;
+Questions où seule « hybride_ana-ultra3 » est juste face à « graphe »;29;;;;;;;
+Questions où seule « graphe » est juste face à « hybride_ana-ultra3 »;3;;;;;;;
+Questions où seule « rag » est juste face à « graphe »;26;;;;;;;
+Questions où seule « graphe » est juste face à « rag »;12;;;;;;;
