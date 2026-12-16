@@ -10,6 +10,13 @@ __pycache__/
 # Résultats générés (reproductibles avec les scripts)
 data/extracted/*
 !data/extracted/.gitkeep
+data/index/vecteurs.npy
+data/evaluation/analyse_statistique.txt
+*.tmp
+
+# Données locales de l'application
+data/conversations.json
+data/corbeille/
 
 # Documents réels de l'employeur : ne jamais les versionner
 data/confidentiel/
@@ -17,11 +24,3 @@ data/confidentiel/
 # Divers
 .DS_Store
 .vscode/
-
-.env
-.venv/
-__pycache__/
-*.pyc
-data/conversations.json
-data/index/vecteurs.npy
-data/corbeille/
