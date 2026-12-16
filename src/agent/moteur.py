@@ -6,9 +6,9 @@ Chemin d'une question :
  - routeur    : le LLM classe la question : "contenu", "relations" ou "mixte"
  - graphe     : recherche dans Neo4j (GraphRAG)                [src/agent/graphe.py]
  - vectoriel  : recherche dans le texte des procédures (RAG)    [src/retrieval/vectoriel.py]
- - repondre   : rédaction de la réponse avec les sources       [à écrire ensuite]
+ - repondre   : rédaction de la réponse avec les sources
 
-Ce fichier contient pour l'instant le squelette et le routeur ; les trois autres nœuds sont des emplacements.
+Point d'entrée : poser_question(question, mode), avec mode = hybride, rag ou graphe.
 """
 import json
 import os
@@ -116,7 +116,7 @@ def apres_graphe(etat: Etat) -> str:
     return "vectoriel" if etat["type"] == "mixte" or incomplet else "repondre"
 
 
-# ------------------------------------------------------------------ nœuds à écrire (emplacements)
+# ------------------------------------------------------------------ nœuds de recherche et de rédaction
 def noeud_graphe(etat: Etat) -> Etat:
     return {"resultats_graphe": graphe.chercher(etat["question"], appeler_llm)}
 
