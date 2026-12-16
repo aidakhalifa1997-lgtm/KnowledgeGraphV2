@@ -12,6 +12,16 @@ RACINE = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(RACINE))
 from src.admin import ajout, integration, registre, remplacement, suppression, tableau  # noqa: E402
 
+
+def rafraichir_moteur() -> None:
+    """Après un ajout, un remplacement ou une suppression : le chatbot (même processus Streamlit) relit
+    le graphe et l'index à la question suivante. Sans cela, il garde en mémoire l'ancien catalogue des
+    noms du graphe et l'ancien index jusqu'au redémarrage de Streamlit."""
+    from src.agent import graphe
+    from src.retrieval import vectoriel
+    graphe.catalogue.cache_clear()
+    vectoriel.charger_index.cache_clear()
+
 st.set_page_config(page_title="Administration · OriziaBot", page_icon=":material/admin_panel_settings:", layout="wide")
 st.markdown("""
 <style>
@@ -232,6 +242,7 @@ with onglet_charge:
                         etat_charge.update(label="Le chargement a échoué", state="error")
                         st.error(str(erreur))
                 if reussi:
+                    rafraichir_moteur()
                     st.session_state["message_chargement"] = (
                         f"{cible} chargée : {resultat['relations']} relations, {resultat['noeuds_crees']} nœud(s) "
                         f"créé(s), {resultat['passages']} passages indexés. Statut : Chargée.")
@@ -338,6 +349,7 @@ with onglet_maj:
                             etat_rempl.update(label="Le remplacement a échoué", state="error")
                             st.error(str(erreur))
                     if reussi:
+                        rafraichir_moteur()
                         st.session_state["message_maj"] = (
                             f"{ref} mise à jour : {resultat['relations_avant']} → {resultat['relations_apres']} relations, "
                             f"{resultat['passages']} passages indexés, {resultat['noeuds_crees']} nœud(s) créé(s). "
@@ -374,8 +386,8 @@ with onglet_suppr:
             except Exception as erreur:  # noqa: BLE001
                 st.error(f"La suppression a échoué : {erreur}")
             else:
+                rafraichir_moteur()
                 st.success(f"{reference} supprimée : {resultat['noeuds_supprimes']} nœud(s) retiré(s), "
                            f"{resultat['passages_retires']} passage(s) retiré(s) de l'index. "
                            f"Document déplacé dans : {resultat['fichier_corbeille'] or 'aucun fichier'} "
                            f"({resultat['fichiers_derives']} fichier(s) dérivé(s) déplacé(s) avec lui).")
-                st.info("Relance l'application (ou clique sur Actualiser) : le chatbot recharge l'index au démarrage.")
