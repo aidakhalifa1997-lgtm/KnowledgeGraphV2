@@ -1,3 +1,5 @@
+# Lancement complet : docker compose up -d --build   puis http://localhost:8501
+# Neo4j seul (comme avant) : docker compose up -d neo4j
 services:
   neo4j:
     image: neo4j:5.26-community
@@ -7,8 +9,28 @@ services:
       - "7687:7687"   # connexion de l'application (Bolt)
     environment:
       NEO4J_AUTH: neo4j/${NEO4J_PASSWORD}
+      NEO4J_PASSWORD: ${NEO4J_PASSWORD}
     volumes:
       - neo4j_data:/data
+    healthcheck:
+      test: ["CMD-SHELL", "cypher-shell -u neo4j -p \"$$NEO4J_PASSWORD\" 'RETURN 1' || exit 1"]
+      interval: 10s
+      timeout: 10s
+      retries: 12
+
+  app:
+    build: .
+    container_name: orizia-app
+    env_file: .env
+    environment:
+      NEO4J_URI: bolt://neo4j:7687    # dans Docker, Neo4j se joint par le nom du service
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      neo4j:
+        condition: service_healthy
 
 volumes:
   neo4j_data:
