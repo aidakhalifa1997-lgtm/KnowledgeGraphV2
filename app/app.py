@@ -22,7 +22,7 @@ RACINE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(RACINE))                      # pour importer src.agent
 FICHIER_DISCUSSIONS = RACINE / "data" / "conversations.json"      # discussions récentes (local)
 
-st.set_page_config(page_title="OriziaBot", page_icon=":material/hub:", layout="wide")
+st.set_page_config(page_title="OriziaBot", page_icon=":material/hub:", layout="wide", initial_sidebar_state="expanded")
 
 COULEURS = {"Procedure": "#C8683F", "Personne": "#C9A66B", "Acteur": "#B39A8C", "Direction": "#7F95A3",
             "Domaine": "#A8A08F", "Outil": "#B5838D", "Projet": "#8FA37E"}
@@ -32,6 +32,7 @@ st.markdown("""
 #MainMenu, footer, [data-testid="stToolbar"] {visibility: hidden;}
 [data-testid="stSidebarNav"] {display: none;}
 [data-testid="stHeader"] {background: transparent;}
+[data-testid="stSidebarCollapsedControl"], [data-testid="stExpandSidebarButton"] {visibility: visible !important;}
 [data-testid="stSidebar"] {background: #E9E4DA; border-right: 1px solid #DAD3C7;}
 [data-testid="stSidebar"] * {color: #2F2B26;}
 [data-testid="stSidebar"] .stButton button {border: none; background: transparent; box-shadow: none;
