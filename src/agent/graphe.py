@@ -27,6 +27,7 @@ LIBELLE_ROLE = {"A_POUR_PROPRIETAIRE": "propriétaire", "A_POUR_REDACTEUR": "ré
                 "A_POUR_VALIDEUR": "valideur", "A_POUR_CONTRIBUTEUR": "contributeur"}
 INTENTIONS = ("responsable", "intervenants", "outils", "dependances", "experts", "procedures_de", "similaires",
               "controles", "acteurs", "fiche")
+MAX_LIGNES = {"experts": 10, "responsable": 10, "intervenants": 10, "similaires": 8}
 
 
 # ------------------------------------------------------------------ accès à Neo4j
@@ -205,7 +206,7 @@ def interroger(intention: str, noeud: dict) -> list[dict]:
                                  -[r:{ROLES}]->(x:Personne)
                            RETURN x.nom AS personne, collect(DISTINCT p.reference) AS sources,
                                   collect(DISTINCT type(r)) AS roles
-                           ORDER BY size(sources) DESC LIMIT 10""", cle=cle)
+                           ORDER BY size(sources) DESC, personne""", cle=cle)
 
     if intention == "procedures_de":
         if type_ in LIEN_PROCEDURE:
@@ -224,7 +225,7 @@ def interroger(intention: str, noeud: dict) -> list[dict]:
                           RETURN q.reference AS procedure, q.titre AS titre,
                                  collect(DISTINCT coalesce(x.nom, x.code)) AS en_commun,
                                  [p.reference, q.reference] AS sources
-                          ORDER BY size(en_commun) DESC LIMIT 8""", cle=cle)
+                          ORDER BY size(en_commun) DESC, procedure""", cle=cle)
 
     if intention == "controles" and est_proc:
         return requete("""MATCH (p:Procedure {reference: $cle})-[:PREVOIT_CONTROLE_PAR]->(a:Acteur)
@@ -247,7 +248,7 @@ def chercher(question: str, appeler_llm) -> dict:
     """Retourne {"intention", "noeuds", "lignes", "sources", "diagnostic"} ; lignes vides si rien trouvé."""
     c = comprendre(question, appeler_llm)
     resultat = {"intention": c["intention"], "mention": c["mention"], "noeuds": [], "lignes": [],
-                "sources": [], "diagnostic": "", "remarque": ""}
+                "sources": [], "diagnostic": "", "remarque": "", "troncature": ""}
     if not c["intention"] or not c["mention"]:
         resultat["diagnostic"] = "question non comprise par l'analyse"
         return resultat
@@ -262,6 +263,10 @@ def chercher(question: str, appeler_llm) -> dict:
             resultat["remarque"] += remarque + " "
         else:
             lignes = interroger(c["intention"], noeud)
+            limite = MAX_LIGNES.get(c["intention"])
+            if limite and len(lignes) > limite:
+                resultat["troncature"] += f"{limite} premiers résultats sur {len(lignes)}. "
+                lignes = lignes[:limite]
         for ligne in lignes:
             ligne["element"] = f"{noeud['type']} {noeud['cle']}"      # pour distinguer les cas ambigus
             resultat["lignes"].append(ligne)

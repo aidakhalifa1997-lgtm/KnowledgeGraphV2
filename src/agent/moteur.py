@@ -145,20 +145,58 @@ Règles :
 - Si une REMARQUE est fournie, signale-la en premier avec tes mots, sans écrire « Non applicable », puis présente quand même les autres faits. N'affirme jamais qu'un rôle existe si la remarque dit le contraire.
 - Quand les faits contiennent des personnes (« personne ») et des équipes (« equipe »), présente d'abord les personnes avec leur rôle, puis les équipes. Ne supprime aucune personne.
 - Si les faits concernent plusieurs éléments (colonne « element »), signale que la question est ambiguë et présente chaque cas séparément.
-- N'écris jamais de noms techniques (A_POUR_..., relation, nœud). Ne commente pas la formulation de la question.
+- N'écris jamais de noms techniques (A_POUR_..., relation, nœud, colonne, graphe de données). Ne commente pas la formulation de la question.
 - Si la REMARQUE dit qu'une information manque dans le graphe, cherche-la dans les passages : si elle y figure, donne-la en citant la procédure ; sinon dis qu'elle n'a pas été trouvée.
 - Quand on te demande quelles procédures « mentionnent » ou « prévoient » quelque chose, ne cite que celles dont un passage contient explicitement cette information. Si aucun passage ne la contient, réponds qu'aucune procédure du périmètre ne la mentionne. N'invente jamais.
 - Réponds précisément à la question posée : ne confonds pas deux délais, deux seuils ou deux étapes différents. Si les passages ne donnent pas exactement l'information demandée, dis-le.
 - Cite la procédure entre crochets à chaque information chiffrée.
-- Pour des procédures « proches » ou « similaires », indique ce qu'elles ont en commun (colonne « en_commun »).
+- Pour des procédures « proches » ou « similaires », présente une liste numérotée, une procédure par ligne, avec les éléments communs indiqués pour elle, sans généraliser d'une procédure à l'autre. Explique en une phrase que la ressemblance vient de ces éléments partagés. Ne dis rien sur l'existence ou l'absence de liens directs entre les procédures.
+- Pour une liste de personnes ou d'experts, donne pour chacune ses rôles et ses procédures exactement comme dans les faits, sans en ajouter ni en retirer.
+- N'ajoute aucune remarque ni aucun commentaire sur ce qui ne figure pas dans les faits : ne signale une information manquante que si une ligne REMARQUE est fournie.
 - Réponse courte (liste seulement s'il y a plusieurs éléments)."""
 
 MAX_FAITS = 40
 
 
+def faits_experts(g: dict) -> str:
+    """Une ligne par personne, avec son nombre de procédures, ses procédures et ses rôles."""
+    elements = ", ".join(dict.fromkeys(l["element"] for l in g["lignes"]))
+    lignes = [f"Personnes liées aux procédures de : {elements} (classées par nombre de procédures)"]
+    for l in g["lignes"][:MAX_FAITS]:
+        roles = ", ".join(sorted(graphe.LIBELLE_ROLE.get(r, r) for r in l["roles"]))
+        procedures = ", ".join(sorted(l["sources"]))
+        lignes.append(f"- {l['personne']} : {len(l['sources'])} procédure(s) ({procedures}) ; rôles : {roles}")
+    return "\n".join(lignes)
+
+
+def faits_similaires(g: dict) -> str:
+    """Une ligne par procédure similaire, avec les éléments qu'elle a en commun avec la procédure de départ."""
+    depart = ", ".join(n["cle"] for n in g["noeuds"])
+    lignes = [f"Procédures similaires à {depart} (classées par nombre d'éléments communs avec {depart})"]
+    for l in g["lignes"][:MAX_FAITS]:
+        communs = ", ".join(l["en_commun"])
+        lignes.append(f"- {l['procedure']} ({l['titre']}) : {len(l['en_commun'])} élément(s) commun(s) : {communs}")
+    return "\n".join(lignes)
+
+
 def faits_en_texte(g: dict) -> str:
     entete = f"REMARQUE : {g['remarque'].strip()}\n" if g.get("remarque", "").strip() else ""
+    lignes = g["lignes"]
+    if g.get("intention") == "experts" and all("personne" in l and "roles" in l for l in lignes):
+        return entete + faits_experts(g)
+    if g.get("intention") == "similaires" and all("procedure" in l and "en_commun" in l for l in lignes):
+        return entete + faits_similaires(g)
     return entete + "\n".join(json.dumps(l, ensure_ascii=False) for l in g["lignes"][:MAX_FAITS])
+
+
+def elements_attendus(g: dict) -> list:
+    """Noms (experts) ou références (similaires) que le texte doit citer ; liste vide pour les autres questions."""
+    lignes = g.get("lignes", [])[:MAX_FAITS]
+    if g.get("intention") == "experts" and all("personne" in l and "roles" in l for l in lignes):
+        return [l["personne"] for l in lignes]
+    if g.get("intention") == "similaires" and all("procedure" in l and "en_commun" in l for l in lignes):
+        return [l["procedure"] for l in lignes]
+    return []
 
 
 def explication(g: dict, passages: list, type_question: str) -> str:
@@ -193,9 +231,19 @@ def repondre(etat: Etat) -> Etat:
     texte = appeler_llm(CONSIGNE_REPONSE, contexte, max_tokens=2500 if REFLEXION else 900,
                         modele=MODELE_REPONSE, reflexion=REFLEXION)
     texte = re.sub(r"^\s*Non applicable\.?\s*", "", texte, flags=re.IGNORECASE)    # tournure parasite
+    attendus = elements_attendus(g)
+    if attendus and not all(a in texte for a in attendus):    # le LLM a oublié quelqu'un : on affiche la liste du graphe
+        texte = faits_experts(g) if g["intention"] == "experts" else faits_similaires(g)
+        expl += " · texte reconstruit à partir du graphe (réponse du LLM incomplète)"
+    if g.get("troncature", "").strip():                       # liste coupée : on le dit nous-mêmes, sans passer par le LLM
+        texte = texte.rstrip() + f"\n\nListe limitée : {g['troncature'].strip()}"
     disponibles = set(g.get("sources", [])) | {p["reference"] for p in passages}
     citees = [r for r in dict.fromkeys(re.findall(r"\b[A-Z]{2,3}-\d{2}\b", texte)) if r in disponibles]
-    return {"reponse": texte.strip(), "sources": citees or sorted(disponibles)[:8], "explication": expl}
+    if g.get("intention") in ("experts", "similaires") and g.get("lignes"):
+        sources = sorted(disponibles)       # toutes les procédures des lignes affichées, pas seulement celles que le LLM a citées
+    else:
+        sources = citees or sorted(disponibles)[:8]
+    return {"reponse": texte.strip(), "sources": sources, "explication": expl}
 
 
 # ------------------------------------------------------------------ assemblage du graphe LangGraph
