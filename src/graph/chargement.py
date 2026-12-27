@@ -216,6 +216,42 @@ def regrouper_acteurs(corpus: dict) -> dict:
     return canon
 
 
+def corriger_par_fonction(corpus: dict, annuaire: list) -> list:
+    """Corrige, procédure par procédure, les noms de personnes déformés par l'OCR.
+
+    Dans une procédure, un nom est lu avec sa fonction (relation OCCUPE_FONCTION). Si cette fonction
+    appartient à UNE seule personne de l'annuaire et que le nom lu n'est pas le sien, le nom est
+    remplacé par celui de l'annuaire. Les fichiers JSON ne sont pas modifiés : seule la copie en
+    mémoire l'est. Retourne la liste des remplacements, pour le bilan."""
+    journal = []
+    if not annuaire:
+        return journal
+    for ref, d in corpus.items():
+        fonctions = defaultdict(set)                    # nom lu (normalisé) -> fonctions lues dans CETTE procédure
+        for r in d["relations"]:
+            if r["relation"] == "OCCUPE_FONCTION":
+                fonctions[normaliser(r["sujet"])].add(normaliser(r["objet"]))
+        remplacements = {}                              # nom lu (normalisé) -> personne de l'annuaire
+        for cle, lues in fonctions.items():
+            if len(lues) != 1:                          # plusieurs fonctions pour un même nom : ambigu
+                continue
+            f = next(iter(lues))
+            candidats = [p for p in annuaire if p["fonction"] == f or p["fonction"].startswith(f + " ")]
+            if len(candidats) == 1 and candidats[0]["cle"] != cle:
+                remplacements[cle] = candidats[0]
+        if not remplacements:
+            continue
+        for r in d["relations"]:
+            if r["relation"] not in TYPES_RELATIONS:
+                continue
+            for cote, t in zip(("sujet", "objet"), TYPES_RELATIONS[r["relation"]]):
+                if t == "Personne" and normaliser(r[cote]) in remplacements:
+                    cand = remplacements[normaliser(r[cote])]
+                    journal.append((ref, str(r[cote]).strip(), cand["nom"]))
+                    r[cote] = cand["nom"]
+    return journal
+
+
 def preparer() -> dict:
     """Lit tous les JSON et retourne les nœuds et relations prêts à être écrits."""
     fichiers = sorted(p for p in DOSSIER_JSON.glob("*.json") if not p.stem.endswith("_brut"))
@@ -224,6 +260,7 @@ def preparer() -> dict:
     res = Resolveur(alias, references)
     corpus = {p.stem: json.loads(p.read_text(encoding="utf-8")) for p in fichiers}
     res.canon_acteur = regrouper_acteurs(corpus)
+    par_fonction = corriger_par_fonction(corpus, charger_annuaire(alias))
 
     # Passe 1 : ce que le corpus dit des personnes (qui cite qui, avec quelle fonction)
     mentions, contexte, noms_acteurs, noms_personnes = {}, {}, set(), set()
@@ -297,7 +334,7 @@ def preparer() -> dict:
                               "t_objet": t_objet, "objet": fin["objet"], "source": ref})
     return {"noeuds": noeuds, "relations": relations, "natures": natures, "ecartees": ecartees,
             "variantes": variantes, "libelles": charger_libelles(), "quarantaine": quarantaine,
-            "taille_annuaire": len(annuaire)}
+            "taille_annuaire": len(annuaire), "par_fonction": par_fonction}
 
 
 def bilan(p: dict) -> None:
@@ -313,6 +350,10 @@ def bilan(p: dict) -> None:
     print(f"\nRapprochements détectés ({len(p['variantes'])} entités avec des écritures différentes) :")
     for (t, nom), v in sorted(p["variantes"].items()):
         print(f"  [{t}] {nom}  <=  {', '.join(sorted(v))}")
+    pf = Counter(p["par_fonction"])
+    print(f"\nNoms corrigés d'après la fonction de l'annuaire ({len(pf)} remplacements distincts, {sum(pf.values())} relations) :")
+    for (ref, lu, nom), n in sorted(pf.items()):
+        print(f"  {ref} : {lu}  ->  {nom}  (x{n})")
     q = p["quarantaine"]
     groupes = Counter((x["personne"], x["raison"]) for x in q)
     print(f"\nRelations NON chargées : {len(q)} (personnes à valider : {len(groupes)})")
