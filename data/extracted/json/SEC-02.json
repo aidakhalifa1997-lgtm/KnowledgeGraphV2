@@ -1,0 +1,234 @@
+{
+  "reference": "SEC-02",
+  "modele": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "relations": [
+    {
+      "sujet": "SEC-02",
+      "relation": "A_POUR_PROPRIETAIRE",
+      "objet": "Ilham Tazi"
+    },
+    {
+      "sujet": "SEC-02",
+      "relation": "A_POUR_REDACTEUR",
+      "objet": "Sofia Mekouar"
+    },
+    {
+      "sujet": "SEC-02",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Ilham Tazi"
+    },
+    {
+      "sujet": "SEC-02",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Meryem Alaoui"
+    },
+    {
+      "sujet": "SEC-02",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Reda Cherkaoui"
+    },
+    {
+      "sujet": "SEC-02",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Nadia Berrada"
+    },
+    {
+      "sujet": "SEC-02",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Karim Benjelloun"
+    },
+    {
+      "sujet": "SEC-02",
+      "relation": "RATTACHEE_A_DIRECTION",
+      "objet": "DSI"
+    },
+    {
+      "sujet": "SEC-02",
+      "relation": "RATTACHEE_A_DIRECTION",
+      "objet": "DSSI"
+    },
+    {
+      "sujet": "SEC-02",
+      "relation": "RATTACHEE_A_DIRECTION",
+      "objet": "DTPO"
+    },
+    {
+      "sujet": "SEC-02",
+      "relation": "APPARTIENT_AU_DOMAINE",
+      "objet": "SEC"
+    },
+    {
+      "sujet": "SEC-02",
+      "relation": "RATTACHEE_AU_PROJET",
+      "objet": "PRJ-IAM-2025"
+    },
+    {
+      "sujet": "SEC-02",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriIAM"
+    },
+    {
+      "sujet": "SEC-02",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriVault"
+    },
+    {
+      "sujet": "SEC-02",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable de la Sécurité des Systèmes d'Information"
+    },
+    {
+      "sujet": "SEC-02",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Gouvernance des Accès"
+    },
+    {
+      "sujet": "SEC-02",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable des Opérations de Sécurité"
+    },
+    {
+      "sujet": "SEC-02",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Titulaire du compte à privilèges"
+    },
+    {
+      "sujet": "SEC-02",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Infrastructures et Cloud"
+    },
+    {
+      "sujet": "SEC-02",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable Gouvernance des Accès"
+    },
+    {
+      "sujet": "SEC-02",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable de la Sécurité des Systèmes d'Information"
+    },
+    {
+      "sujet": "SEC-02",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Contrôle Permanent"
+    },
+    {
+      "sujet": "SEC-02",
+      "relation": "ALIMENTE",
+      "objet": "SEC-03"
+    },
+    {
+      "sujet": "SEC-02",
+      "relation": "DEPEND_DE",
+      "objet": "SEC-01"
+    },
+    {
+      "sujet": "SEC-02",
+      "relation": "COMPLETE",
+      "objet": "IT-02"
+    },
+    {
+      "sujet": "Ilham Tazi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable de la Sécurité des Systèmes d'Information"
+    },
+    {
+      "sujet": "Sofia Mekouar",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Consultante Organisation"
+    },
+    {
+      "sujet": "Meryem Alaoui",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Gouvernance des Accès"
+    },
+    {
+      "sujet": "Reda Cherkaoui",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable des Opérations de Sécurité"
+    },
+    {
+      "sujet": "Nadia Berrada",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Infrastructures et Cloud"
+    },
+    {
+      "sujet": "Karim Benjelloun",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directeur des Systèmes d'Information"
+    },
+    {
+      "sujet": "Fouad Sebti",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Contrôle Permanent"
+    },
+    {
+      "sujet": "Najat Belkadi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directrice Transformation, Processus et Organisation"
+    },
+    {
+      "sujet": "Ilham Tazi",
+      "relation": "MEMBRE_DE",
+      "objet": "DSSI"
+    },
+    {
+      "sujet": "Sofia Mekouar",
+      "relation": "MEMBRE_DE",
+      "objet": "DTPO"
+    },
+    {
+      "sujet": "Meryem Alaoui",
+      "relation": "MEMBRE_DE",
+      "objet": "DSSI"
+    },
+    {
+      "sujet": "Reda Cherkaoui",
+      "relation": "MEMBRE_DE",
+      "objet": "DSSI"
+    },
+    {
+      "sujet": "Nadia Berrada",
+      "relation": "MEMBRE_DE",
+      "objet": "DSI"
+    },
+    {
+      "sujet": "Karim Benjelloun",
+      "relation": "MEMBRE_DE",
+      "objet": "DSI"
+    },
+    {
+      "sujet": "Fouad Sebti",
+      "relation": "MEMBRE_DE",
+      "objet": "CP"
+    },
+    {
+      "sujet": "Najat Belkadi",
+      "relation": "MEMBRE_DE",
+      "objet": "DTPO"
+    }
+  ],
+  "acteurs": [
+    {
+      "nom": "Responsable de la Sécurité des Systèmes d'Information",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Gouvernance des Accès",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable des Opérations de Sécurité",
+      "nature": "poste"
+    },
+    {
+      "nom": "Titulaire du compte à privilèges",
+      "nature": "profil"
+    },
+    {
+      "nom": "Responsable Infrastructures et Cloud",
+      "nature": "poste"
+    }
+  ],
+  "rejetees": []
+}

@@ -1,0 +1,212 @@
+{
+  "reference": "IT-04",
+  "modele": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "relations": [
+    {
+      "sujet": "IT-04",
+      "relation": "A_POUR_PROPRIETAIRE",
+      "objet": "Nadia Berrada"
+    },
+    {
+      "sujet": "IT-04",
+      "relation": "A_POUR_REDACTEUR",
+      "objet": "Ayoub Zerhouni"
+    },
+    {
+      "sujet": "IT-04",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Nadia Berrada"
+    },
+    {
+      "sujet": "IT-04",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Salma El Fassi"
+    },
+    {
+      "sujet": "IT-04",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Omar Kettani"
+    },
+    {
+      "sujet": "IT-04",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Oussama Tazi"
+    },
+    {
+      "sujet": "IT-04",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Karim Benjelloun"
+    },
+    {
+      "sujet": "IT-04",
+      "relation": "RATTACHEE_A_DIRECTION",
+      "objet": "DSI"
+    },
+    {
+      "sujet": "IT-04",
+      "relation": "APPARTIENT_AU_DOMAINE",
+      "objet": "IT"
+    },
+    {
+      "sujet": "IT-04",
+      "relation": "RATTACHEE_AU_PROJET",
+      "objet": "PRJ-PCA-2024"
+    },
+    {
+      "sujet": "IT-04",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriBackup"
+    },
+    {
+      "sujet": "IT-04",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriDesk"
+    },
+    {
+      "sujet": "IT-04",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable infrastructures et Cloud"
+    },
+    {
+      "sujet": "IT-04",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Administrateur de sauvegarde"
+    },
+    {
+      "sujet": "IT-04",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Propriétaire de la donnée"
+    },
+    {
+      "sujet": "IT-04",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable de la Sécurité des Systèmes d'Information"
+    },
+    {
+      "sujet": "IT-04",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Exploitation et Support"
+    },
+    {
+      "sujet": "Nadia Berrada",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Infrastructures et Cloud"
+    },
+    {
+      "sujet": "Ayoub Zerhouni",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Consultant Organisation"
+    },
+    {
+      "sujet": "Salma El Fassi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Exploitation et Support"
+    },
+    {
+      "sujet": "Omar Kettani",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Comptabilité Générale"
+    },
+    {
+      "sujet": "Oussama Tazi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable de la Sécurité des Systèmes d'Information"
+    },
+    {
+      "sujet": "Karim Benjelloun",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directeur des Systèmes d'information"
+    },
+    {
+      "sujet": "Jalil Benkirane",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Risques Opérationnels"
+    },
+    {
+      "sujet": "Nadia Berrada",
+      "relation": "MEMBRE_DE",
+      "objet": "DSI"
+    },
+    {
+      "sujet": "Ayoub Zerhouni",
+      "relation": "MEMBRE_DE",
+      "objet": "DSI"
+    },
+    {
+      "sujet": "IT-04",
+      "relation": "ALIMENTE",
+      "objet": "IT-01"
+    },
+    {
+      "sujet": "IT-04",
+      "relation": "DEPEND_DE",
+      "objet": "IT-07"
+    },
+    {
+      "sujet": "IT-04",
+      "relation": "COMPLETE",
+      "objet": "FIN-02"
+    },
+    {
+      "sujet": "IT-04",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable Infrastructures et Cloud"
+    },
+    {
+      "sujet": "IT-04",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable de la Sécurité des Systèmes d'Information"
+    }
+  ],
+  "acteurs": [
+    {
+      "nom": "Nadia Berrada",
+      "nature": "profil"
+    },
+    {
+      "nom": "Ayoub Zerhouni",
+      "nature": "profil"
+    },
+    {
+      "nom": "Salma El Fassi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Omar Kettani",
+      "nature": "profil"
+    },
+    {
+      "nom": "Oussama Tazi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Karim Benjelloun",
+      "nature": "poste"
+    },
+    {
+      "nom": "Jalil Benkirane",
+      "nature": "profil"
+    },
+    {
+      "nom": "Responsable infrastructures et Cloud",
+      "nature": "poste"
+    },
+    {
+      "nom": "Administrateur de sauvegarde",
+      "nature": "poste"
+    },
+    {
+      "nom": "Propriétaire de la donnée",
+      "nature": "profil"
+    },
+    {
+      "nom": "Responsable de la Sécurité des Systèmes d'Information",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Exploitation et Support",
+      "nature": "poste"
+    }
+  ],
+  "rejetees": []
+}

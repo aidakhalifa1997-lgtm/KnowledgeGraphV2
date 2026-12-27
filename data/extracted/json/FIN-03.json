@@ -1,0 +1,208 @@
+{
+  "reference": "FIN-03",
+  "modele": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "relations": [
+    {
+      "sujet": "FIN-03",
+      "relation": "A_POUR_PROPRIETAIRE",
+      "objet": "Rachid Mernissi"
+    },
+    {
+      "sujet": "FIN-03",
+      "relation": "A_POUR_REDACTEUR",
+      "objet": "Sofia Mekouar"
+    },
+    {
+      "sujet": "FIN-03",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Rachid Mernissi"
+    },
+    {
+      "sujet": "FIN-03",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Laila Skalli"
+    },
+    {
+      "sujet": "FIN-03",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Najat Belkadi"
+    },
+    {
+      "sujet": "FIN-03",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Omar Kettani"
+    },
+    {
+      "sujet": "FIN-03",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Laila Skalli"
+    },
+    {
+      "sujet": "FIN-03",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Najat Belkadi"
+    },
+    {
+      "sujet": "FIN-03",
+      "relation": "RATTACHEE_A_DIRECTION",
+      "objet": "DF"
+    },
+    {
+      "sujet": "FIN-03",
+      "relation": "APPARTIENT_AU_DOMAINE",
+      "objet": "FIN"
+    },
+    {
+      "sujet": "FIN-03",
+      "relation": "RATTACHEE_AU_PROJET",
+      "objet": "PRJ-PILOTAGE-2026"
+    },
+    {
+      "sujet": "FIN-03",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriBudget"
+    },
+    {
+      "sujet": "FIN-03",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Contrôle de Gestion"
+    },
+    {
+      "sujet": "FIN-03",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable budgétaire de direction"
+    },
+    {
+      "sujet": "FIN-03",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Directrice Financière"
+    },
+    {
+      "sujet": "FIN-03",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Comité de Direction (CODIR)"
+    },
+    {
+      "sujet": "FIN-03",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Direction Générale"
+    },
+    {
+      "sujet": "FIN-03",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable Contrôle de Gestion"
+    },
+    {
+      "sujet": "FIN-03",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Contrôle Permanent"
+    },
+    {
+      "sujet": "FIN-03",
+      "relation": "ALIMENTE",
+      "objet": "ACH-01"
+    },
+    {
+      "sujet": "FIN-03",
+      "relation": "DEPEND_DE",
+      "objet": "FIN-02"
+    },
+    {
+      "sujet": "FIN-03",
+      "relation": "COMPLETE",
+      "objet": "FIN-05"
+    },
+    {
+      "sujet": "Rachid Mernissi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Contrôle de Gestion"
+    },
+    {
+      "sujet": "Laila Skalli",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directrice Financière"
+    },
+    {
+      "sujet": "Najat Belkadi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directrice Transformation, Processus et Organisation"
+    },
+    {
+      "sujet": "Omar Kettani",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Comptabilité Générale"
+    },
+    {
+      "sujet": "Sofia Mekouar",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Consultante Organisation"
+    },
+    {
+      "sujet": "Rachid Mernissi",
+      "relation": "MEMBRE_DE",
+      "objet": "DF"
+    },
+    {
+      "sujet": "Laila Skalli",
+      "relation": "MEMBRE_DE",
+      "objet": "DF"
+    },
+    {
+      "sujet": "Najat Belkadi",
+      "relation": "MEMBRE_DE",
+      "objet": "DTPO"
+    },
+    {
+      "sujet": "Omar Kettani",
+      "relation": "MEMBRE_DE",
+      "objet": "DF"
+    }
+  ],
+  "acteurs": [
+    {
+      "nom": "Responsable Contrôle de Gestion",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable budgétaire de direction",
+      "nature": "poste"
+    },
+    {
+      "nom": "Directrice Financière",
+      "nature": "poste"
+    },
+    {
+      "nom": "Comité de Direction (CODIR)",
+      "nature": "comité"
+    },
+    {
+      "nom": "Direction Générale",
+      "nature": "équipe"
+    },
+    {
+      "nom": "Contrôle Permanent",
+      "nature": "équipe"
+    },
+    {
+      "nom": "Rachid Mernissi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Sofia Mekouar",
+      "nature": "profil"
+    },
+    {
+      "nom": "Laila Skalli",
+      "nature": "profil"
+    },
+    {
+      "nom": "Najat Belkadi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Omar Kettani",
+      "nature": "profil"
+    }
+  ],
+  "rejetees": []
+}

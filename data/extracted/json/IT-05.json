@@ -1,0 +1,242 @@
+{
+  "reference": "IT-05",
+  "modele": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "relations": [
+    {
+      "sujet": "IT-05",
+      "relation": "A_POUR_PROPRIETAIRE",
+      "objet": "Youssef Amrani"
+    },
+    {
+      "sujet": "IT-05",
+      "relation": "A_POUR_REDACTEUR",
+      "objet": "Sofia Mekouar"
+    },
+    {
+      "sujet": "IT-05",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Youssef Amrani"
+    },
+    {
+      "sujet": "IT-05",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Nadia Berrada"
+    },
+    {
+      "sujet": "IT-05",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Ilham Tazi"
+    },
+    {
+      "sujet": "IT-05",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Salma El Fassi"
+    },
+    {
+      "sujet": "IT-05",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Karim Benjelloun"
+    },
+    {
+      "sujet": "IT-05",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Ilham Tazi"
+    },
+    {
+      "sujet": "IT-05",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Najat Belkadi"
+    },
+    {
+      "sujet": "IT-05",
+      "relation": "RATTACHEE_A_DIRECTION",
+      "objet": "DSI"
+    },
+    {
+      "sujet": "IT-05",
+      "relation": "APPARTIENT_AU_DOMAINE",
+      "objet": "IT"
+    },
+    {
+      "sujet": "IT-05",
+      "relation": "RATTACHEE_AU_PROJET",
+      "objet": "PRJ-DEVOPS-2025"
+    },
+    {
+      "sujet": "IT-05",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriForge"
+    },
+    {
+      "sujet": "IT-05",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriDesk"
+    },
+    {
+      "sujet": "IT-05",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Chef de projet applicatif"
+    },
+    {
+      "sujet": "IT-05",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Représentant du métier"
+    },
+    {
+      "sujet": "IT-05",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Études et Développement"
+    },
+    {
+      "sujet": "IT-05",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Équipe d'exploitation"
+    },
+    {
+      "sujet": "IT-05",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable de la Sécurité des Systèmes d'Information"
+    },
+    {
+      "sujet": "IT-05",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable Études et Développement"
+    },
+    {
+      "sujet": "IT-05",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Contrôle Permanent"
+    },
+    {
+      "sujet": "IT-05",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Risques Opérationnels"
+    },
+    {
+      "sujet": "IT-05",
+      "relation": "ALIMENTE",
+      "objet": "IT-01"
+    },
+    {
+      "sujet": "IT-05",
+      "relation": "DEPEND_DE",
+      "objet": "IT-02"
+    },
+    {
+      "sujet": "IT-05",
+      "relation": "COMPLETE",
+      "objet": "SEC-04"
+    },
+    {
+      "sujet": "Youssef Amrani",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Études et Développement"
+    },
+    {
+      "sujet": "Sofia Mekouar",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Consultante Organisation"
+    },
+    {
+      "sujet": "Nadia Berrada",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Infrastructures et Cloud"
+    },
+    {
+      "sujet": "Ilham Tazi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable de la Sécurité des Systèmes d'Information"
+    },
+    {
+      "sujet": "Salma El Fassi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Exploitation et Support"
+    },
+    {
+      "sujet": "Karim Benjelloun",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directeur des Systèmes d'Information"
+    },
+    {
+      "sujet": "Najat Belkadi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directrice Transformation, Processus et Organisation"
+    },
+    {
+      "sujet": "Chef de projet applicatif",
+      "relation": "MEMBRE_DE",
+      "objet": "DSI"
+    },
+    {
+      "sujet": "Représentant du métier",
+      "relation": "MEMBRE_DE",
+      "objet": "Directions métiers"
+    },
+    {
+      "sujet": "Responsable Études et Développement",
+      "relation": "MEMBRE_DE",
+      "objet": "DSI"
+    },
+    {
+      "sujet": "Équipe d'exploitation",
+      "relation": "MEMBRE_DE",
+      "objet": "DSI"
+    },
+    {
+      "sujet": "Responsable de la Sécurité des Systèmes d'Information",
+      "relation": "MEMBRE_DE",
+      "objet": "DSSI"
+    }
+  ],
+  "acteurs": [
+    {
+      "nom": "Sofia Mekouar",
+      "nature": "profil"
+    },
+    {
+      "nom": "Youssef Amrani",
+      "nature": "profil"
+    },
+    {
+      "nom": "Nadia Berrada",
+      "nature": "profil"
+    },
+    {
+      "nom": "Ilham Tazi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Salma El Fassi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Karim Benjelloun",
+      "nature": "profil"
+    },
+    {
+      "nom": "Najat Belkadi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Chef de projet applicatif",
+      "nature": "poste"
+    },
+    {
+      "nom": "Représentant du métier",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Études et Développement",
+      "nature": "poste"
+    },
+    {
+      "nom": "Équipe d'exploitation",
+      "nature": "équipe"
+    },
+    {
+      "nom": "Responsable de la Sécurité des Systèmes d'Information",
+      "nature": "poste"
+    }
+  ],
+  "rejetees": []
+}

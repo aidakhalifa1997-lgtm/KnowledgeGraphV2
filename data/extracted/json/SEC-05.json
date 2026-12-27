@@ -1,0 +1,231 @@
+{
+  "reference": "SEC-05",
+  "modele": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "relations": [
+    {
+      "sujet": "SEC-05",
+      "relation": "A_POUR_PROPRIETAIRE",
+      "objet": "Ilham Tazi"
+    },
+    {
+      "sujet": "SEC-05",
+      "relation": "A_POUR_REDACTEUR",
+      "objet": "Sofia Mekouar"
+    },
+    {
+      "sujet": "SEC-05",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Ilham Tazi"
+    },
+    {
+      "sujet": "SEC-05",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Kenza Hajji"
+    },
+    {
+      "sujet": "SEC-05",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Yasmine Tahiri"
+    },
+    {
+      "sujet": "SEC-05",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Meryem Alaoui"
+    },
+    {
+      "sujet": "SEC-05",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Fouad Sebti"
+    },
+    {
+      "sujet": "SEC-05",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Kenza Hajji"
+    },
+    {
+      "sujet": "SEC-05",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Karim Benjelloun"
+    },
+    {
+      "sujet": "SEC-05",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Najat Belkadi"
+    },
+    {
+      "sujet": "SEC-05",
+      "relation": "APPARTIENT_AU_DOMAINE",
+      "objet": "SEC"
+    },
+    {
+      "sujet": "SEC-05",
+      "relation": "RATTACHEE_A_DIRECTION",
+      "objet": "DSSI"
+    },
+    {
+      "sujet": "SEC-05",
+      "relation": "RATTACHEE_AU_PROJET",
+      "objet": "PRJ-REFPROC-2024"
+    },
+    {
+      "sujet": "SEC-05",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriDoc"
+    },
+    {
+      "sujet": "SEC-05",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriIAM"
+    },
+    {
+      "sujet": "SEC-05",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Propriétaire de l'information"
+    },
+    {
+      "sujet": "SEC-05",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable de la Sécurité des Systèmes d'Information"
+    },
+    {
+      "sujet": "SEC-05",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Conformité"
+    },
+    {
+      "sujet": "SEC-05",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Juridique Contrats"
+    },
+    {
+      "sujet": "SEC-05",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Collaborateur"
+    },
+    {
+      "sujet": "SEC-05",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable Conformité"
+    },
+    {
+      "sujet": "SEC-05",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable de la Sécurité des Systèmes d'Information"
+    },
+    {
+      "sujet": "Ilham Tazi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "RSSI"
+    },
+    {
+      "sujet": "Sofia Mekouar",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Consultante Organisation"
+    },
+    {
+      "sujet": "Ilham Tazi",
+      "relation": "MEMBRE_DE",
+      "objet": "DSSI"
+    },
+    {
+      "sujet": "Kenza Hajji",
+      "relation": "MEMBRE_DE",
+      "objet": "CONF"
+    },
+    {
+      "sujet": "Yasmine Tahiri",
+      "relation": "MEMBRE_DE",
+      "objet": "DJ"
+    },
+    {
+      "sujet": "Meryem Alaoui",
+      "relation": "MEMBRE_DE",
+      "objet": "DSSI"
+    },
+    {
+      "sujet": "Fouad Sebti",
+      "relation": "MEMBRE_DE",
+      "objet": "CP"
+    },
+    {
+      "sujet": "Karim Benjelloun",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directeur des Systèmes d'Information"
+    },
+    {
+      "sujet": "Najat Belkadi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directrice Transformation, Processus et Organisation"
+    },
+    {
+      "sujet": "SEC-05",
+      "relation": "ALIMENTE",
+      "objet": "SEC-03"
+    },
+    {
+      "sujet": "SEC-05",
+      "relation": "DEPEND_DE",
+      "objet": "IT-04"
+    },
+    {
+      "sujet": "SEC-05",
+      "relation": "COMPLETE",
+      "objet": "RH-05"
+    }
+  ],
+  "acteurs": [
+    {
+      "nom": "Ilham Tazi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Sofia Mekouar",
+      "nature": "profil"
+    },
+    {
+      "nom": "Kenza Hajji",
+      "nature": "profil"
+    },
+    {
+      "nom": "Yasmine Tahiri",
+      "nature": "profil"
+    },
+    {
+      "nom": "Meryem Alaoui",
+      "nature": "profil"
+    },
+    {
+      "nom": "Fouad Sebti",
+      "nature": "profil"
+    },
+    {
+      "nom": "Karim Benjelloun",
+      "nature": "poste"
+    },
+    {
+      "nom": "Najat Belkadi",
+      "nature": "poste"
+    },
+    {
+      "nom": "Propriétaire de l'information",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable de la Sécurité des Systèmes d'Information",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Conformité",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Juridique Contrats",
+      "nature": "poste"
+    },
+    {
+      "nom": "Collaborateur",
+      "nature": "profil"
+    }
+  ],
+  "rejetees": []
+}

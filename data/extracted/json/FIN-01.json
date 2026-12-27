@@ -1,0 +1,300 @@
+{
+  "reference": "FIN-01",
+  "modele": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "relations": [
+    {
+      "sujet": "FIN-01",
+      "relation": "A_POUR_PROPRIETAIRE",
+      "objet": "Hind Zniber"
+    },
+    {
+      "sujet": "FIN-01",
+      "relation": "A_POUR_REDACTEUR",
+      "objet": "Sofia Mekouar"
+    },
+    {
+      "sujet": "FIN-01",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Hind Zniber"
+    },
+    {
+      "sujet": "FIN-01",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Laila Skalli"
+    },
+    {
+      "sujet": "FIN-01",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Soukaina Bennani"
+    },
+    {
+      "sujet": "FIN-01",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "HS Omar Kettani"
+    },
+    {
+      "sujet": "FIN-01",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Fouad Sebti"
+    },
+    {
+      "sujet": "FIN-01",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Laila Skalli"
+    },
+    {
+      "sujet": "FIN-01",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Mehdi Guessous"
+    },
+    {
+      "sujet": "FIN-01",
+      "relation": "RATTACHEE_A_DIRECTION",
+      "objet": "DF"
+    },
+    {
+      "sujet": "FIN-01",
+      "relation": "APPARTIENT_AU_DOMAINE",
+      "objet": "FIN"
+    },
+    {
+      "sujet": "FIN-01",
+      "relation": "RATTACHEE_AU_PROJET",
+      "objet": "PRJ-P2P-2025"
+    },
+    {
+      "sujet": "FIN-01",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriAchats"
+    },
+    {
+      "sujet": "FIN-01",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriCompta"
+    },
+    {
+      "sujet": "FIN-01",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriTreso"
+    },
+    {
+      "sujet": "FIN-01",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Comptabilité Fournisseurs"
+    },
+    {
+      "sujet": "FIN-01",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Comptabilité Fournisseurs"
+    },
+    {
+      "sujet": "FIN-01",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Comptabilité"
+    },
+    {
+      "sujet": "FIN-01",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Directrice Financière"
+    },
+    {
+      "sujet": "FIN-01",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Trésorerie"
+    },
+    {
+      "sujet": "FIN-01",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Réceptionnaire"
+    },
+    {
+      "sujet": "FIN-01",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Direction Générale"
+    },
+    {
+      "sujet": "FIN-01",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Comptabilité Fournisseurs"
+    },
+    {
+      "sujet": "FIN-01",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable Comptabilité Fournisseurs"
+    },
+    {
+      "sujet": "FIN-01",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable Comptabilité"
+    },
+    {
+      "sujet": "FIN-01",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Trésorerie"
+    },
+    {
+      "sujet": "FIN-01",
+      "relation": "COMPLETE",
+      "objet": "FIN-05"
+    },
+    {
+      "sujet": "FIN-01",
+      "relation": "COMPLETE",
+      "objet": "FIN-02"
+    },
+    {
+      "sujet": "FIN-01",
+      "relation": "COMPLETE",
+      "objet": "FIN-06"
+    },
+    {
+      "sujet": "FIN-01",
+      "relation": "COMPLETE",
+      "objet": "RH-05"
+    },
+    {
+      "sujet": "FIN-01",
+      "relation": "DEPEND_DE",
+      "objet": "ACH-03"
+    },
+    {
+      "sujet": "FIN-01",
+      "relation": "DEPEND_DE",
+      "objet": "ACH-05"
+    },
+    {
+      "sujet": "FIN-01",
+      "relation": "ALIMENTE",
+      "objet": "FIN-05"
+    },
+    {
+      "sujet": "FIN-01",
+      "relation": "ALIMENTE",
+      "objet": "FIN-02"
+    },
+    {
+      "sujet": "FIN-01",
+      "relation": "ALIMENTE",
+      "objet": "FIN-06"
+    },
+    {
+      "sujet": "Hind Zniber",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Comptabilité Fournisseurs"
+    },
+    {
+      "sujet": "Sofia Mekouar",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Consultante Organisation"
+    },
+    {
+      "sujet": "Laila Skalli",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directrice Financière"
+    },
+    {
+      "sujet": "Soukaina Bennani",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Achats"
+    },
+    {
+      "sujet": "HS Omar Kettani",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Comptabilité Générale"
+    },
+    {
+      "sujet": "Fouad Sebti",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Contrôle Permanent"
+    },
+    {
+      "sujet": "Najat Belkadi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directrice Transformation, Processus et Organisation"
+    },
+    {
+      "sujet": "Hind Zniber",
+      "relation": "MEMBRE_DE",
+      "objet": "DF"
+    },
+    {
+      "sujet": "Soukaina Bennani",
+      "relation": "MEMBRE_DE",
+      "objet": "DAL"
+    },
+    {
+      "sujet": "HS Omar Kettani",
+      "relation": "MEMBRE_DE",
+      "objet": "DF"
+    },
+    {
+      "sujet": "Fouad Sebti",
+      "relation": "MEMBRE_DE",
+      "objet": "CP"
+    },
+    {
+      "sujet": "Najat Belkadi",
+      "relation": "MEMBRE_DE",
+      "objet": "DTPO"
+    }
+  ],
+  "acteurs": [
+    {
+      "nom": "Hind Zniber",
+      "nature": "profil"
+    },
+    {
+      "nom": "Sofia Mekouar",
+      "nature": "profil"
+    },
+    {
+      "nom": "Laila Skalli",
+      "nature": "profil"
+    },
+    {
+      "nom": "Soukaina Bennani",
+      "nature": "profil"
+    },
+    {
+      "nom": "HS Omar Kettani",
+      "nature": "profil"
+    },
+    {
+      "nom": "Fouad Sebti",
+      "nature": "profil"
+    },
+    {
+      "nom": "Najat Belkadi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Comptabilité Fournisseurs",
+      "nature": "équipe"
+    },
+    {
+      "nom": "Responsable Comptabilité Fournisseurs",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Comptabilité",
+      "nature": "poste"
+    },
+    {
+      "nom": "Directrice Financière",
+      "nature": "poste"
+    },
+    {
+      "nom": "Trésorerie",
+      "nature": "poste"
+    },
+    {
+      "nom": "Réceptionnaire",
+      "nature": "poste"
+    },
+    {
+      "nom": "Direction Générale",
+      "nature": "comité"
+    }
+  ],
+  "rejetees": []
+}

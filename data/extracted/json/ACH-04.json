@@ -1,0 +1,207 @@
+{
+  "reference": "ACH-04",
+  "modele": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "relations": [
+    {
+      "sujet": "ACH-04",
+      "relation": "A_POUR_PROPRIETAIRE",
+      "objet": "Anass Idrissi"
+    },
+    {
+      "sujet": "ACH-04",
+      "relation": "A_POUR_REDACTEUR",
+      "objet": "Ayoub Zerhouni"
+    },
+    {
+      "sujet": "ACH-04",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Anass Idrissi"
+    },
+    {
+      "sujet": "ACH-04",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Soukaina Bennani"
+    },
+    {
+      "sujet": "ACH-04",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Omar Kettani"
+    },
+    {
+      "sujet": "ACH-04",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Fouad Sebti"
+    },
+    {
+      "sujet": "ACH-04",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Mehdi Guessous"
+    },
+    {
+      "sujet": "ACH-04",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Najat Belkadi"
+    },
+    {
+      "sujet": "ACH-04",
+      "relation": "RATTACHEE_A_DIRECTION",
+      "objet": "DAL"
+    },
+    {
+      "sujet": "ACH-04",
+      "relation": "APPARTIENT_AU_DOMAINE",
+      "objet": "ACH"
+    },
+    {
+      "sujet": "ACH-04",
+      "relation": "RATTACHEE_AU_PROJET",
+      "objet": "PRJ-P2P-2025"
+    },
+    {
+      "sujet": "ACH-04",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriStock"
+    },
+    {
+      "sujet": "ACH-04",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriAchats"
+    },
+    {
+      "sujet": "ACH-04",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriCompta"
+    },
+    {
+      "sujet": "ACH-04",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Logistique et Moyens Généraux"
+    },
+    {
+      "sujet": "ACH-04",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Magasinier"
+    },
+    {
+      "sujet": "ACH-04",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Demandeur"
+    },
+    {
+      "sujet": "ACH-04",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Comptabilité Générale"
+    },
+    {
+      "sujet": "ACH-04",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Contrôle Permanent"
+    },
+    {
+      "sujet": "Anass Idrissi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Logistique et Moyens Généraux"
+    },
+    {
+      "sujet": "Ayoub Zerhouni",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Consultant Organisation"
+    },
+    {
+      "sujet": "Soukaina Bennani",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Achats"
+    },
+    {
+      "sujet": "Omar Kettani",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Comptabilité Générale"
+    },
+    {
+      "sujet": "Fouad Sebti",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Contrôle Permanent"
+    },
+    {
+      "sujet": "Mehdi Guessous",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directeur Achats et Logistique"
+    },
+    {
+      "sujet": "Najat Belkadi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directrice Transformation, Processus et Organisation"
+    },
+    {
+      "sujet": "ACH-04",
+      "relation": "DEPEND_DE",
+      "objet": "ACH-03"
+    },
+    {
+      "sujet": "ACH-04",
+      "relation": "ALIMENTE",
+      "objet": "FIN-02"
+    },
+    {
+      "sujet": "ACH-04",
+      "relation": "COMPLETE",
+      "objet": "ACH-06"
+    },
+    {
+      "sujet": "ACH-04",
+      "relation": "COMPLETE",
+      "objet": "IT-06"
+    }
+  ],
+  "acteurs": [
+    {
+      "nom": "Anass Idrissi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Ayoub Zerhouni",
+      "nature": "profil"
+    },
+    {
+      "nom": "Soukaina Bennani",
+      "nature": "profil"
+    },
+    {
+      "nom": "Omar Kettani",
+      "nature": "profil"
+    },
+    {
+      "nom": "Fouad Sebti",
+      "nature": "profil"
+    },
+    {
+      "nom": "Mehdi Guessous",
+      "nature": "poste"
+    },
+    {
+      "nom": "Najat Belkadi",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Logistique et Moyens Généraux",
+      "nature": "poste"
+    },
+    {
+      "nom": "Magasinier",
+      "nature": "poste"
+    },
+    {
+      "nom": "Demandeur",
+      "nature": "profil"
+    },
+    {
+      "nom": "Responsable Comptabilité Générale",
+      "nature": "poste"
+    },
+    {
+      "nom": "Contrôle Permanent",
+      "nature": "poste"
+    }
+  ],
+  "rejetees": []
+}

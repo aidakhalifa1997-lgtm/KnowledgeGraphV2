@@ -1,0 +1,15 @@
+# Secrets : jamais dans une image
+.env
+
+# Données : montées depuis le dossier du projet au lancement (volume), pas copiées dans l'image
+data
+
+# Fichiers inutiles dans l'image
+.git
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+*.bak
+diagnostic.py
+diag_embeddings.py

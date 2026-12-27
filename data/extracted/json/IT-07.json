@@ -1,0 +1,312 @@
+{
+  "reference": "IT-07",
+  "modele": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "relations": [
+    {
+      "sujet": "IT-07",
+      "relation": "A_POUR_PROPRIETAIRE",
+      "objet": "Karim Benjelloun"
+    },
+    {
+      "sujet": "IT-07",
+      "relation": "A_POUR_REDACTEUR",
+      "objet": "Sofia Mekouar"
+    },
+    {
+      "sujet": "IT-07",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Karim Benjelloun"
+    },
+    {
+      "sujet": "IT-07",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Nadia Berrada"
+    },
+    {
+      "sujet": "IT-07",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Ilham Tazi"
+    },
+    {
+      "sujet": "IT-07",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Jalil Benkirane"
+    },
+    {
+      "sujet": "IT-07",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Salma El Fassi"
+    },
+    {
+      "sujet": "IT-07",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Jalil Benkirane"
+    },
+    {
+      "sujet": "IT-07",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Kenza Hajji"
+    },
+    {
+      "sujet": "IT-07",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Najat Belkadi"
+    },
+    {
+      "sujet": "IT-07",
+      "relation": "RATTACHEE_A_DIRECTION",
+      "objet": "DSI"
+    },
+    {
+      "sujet": "IT-07",
+      "relation": "APPARTIENT_AU_DOMAINE",
+      "objet": "IT"
+    },
+    {
+      "sujet": "IT-07",
+      "relation": "RATTACHEE_AU_PROJET",
+      "objet": "PRJ-PCA-2024"
+    },
+    {
+      "sujet": "IT-07",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriDesk"
+    },
+    {
+      "sujet": "IT-07",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriBackup"
+    },
+    {
+      "sujet": "IT-07",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Directeur des Systèmes d'Information"
+    },
+    {
+      "sujet": "IT-07",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Cellule de crise"
+    },
+    {
+      "sujet": "IT-07",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Infrastructures et Cloud"
+    },
+    {
+      "sujet": "IT-07",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Risques Opérationnels"
+    },
+    {
+      "sujet": "IT-07",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable de la Sécurité des Systèmes d'Information"
+    },
+    {
+      "sujet": "IT-07",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable Risques Opérationnels"
+    },
+    {
+      "sujet": "IT-07",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable Exploitation et Support"
+    },
+    {
+      "sujet": "IT-07",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Contrôle Permanent"
+    },
+    {
+      "sujet": "IT-07",
+      "relation": "ALIMENTE",
+      "objet": "IT-04"
+    },
+    {
+      "sujet": "IT-07",
+      "relation": "DEPEND_DE",
+      "objet": "IT-01"
+    },
+    {
+      "sujet": "IT-07",
+      "relation": "COMPLETE",
+      "objet": "SEC-03"
+    },
+    {
+      "sujet": "Karim Benjelloun",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directeur des Systèmes d'Information"
+    },
+    {
+      "sujet": "Sofia Mekouar",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Consultante Organisation"
+    },
+    {
+      "sujet": "Nadia Berrada",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Infrastructures et Cloud"
+    },
+    {
+      "sujet": "Ilham Tazi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable de la Sécurité des Systèmes d'Information"
+    },
+    {
+      "sujet": "Jalil Benkirane",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Risques Opérationnels"
+    },
+    {
+      "sujet": "Salma El Fassi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Exploitation et Support"
+    },
+    {
+      "sujet": "Kenza Hajji",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Conformité"
+    },
+    {
+      "sujet": "Najat Belkadi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directrice Transformation, Processus et Organisation"
+    },
+    {
+      "sujet": "Karim Benjelloun",
+      "relation": "MEMBRE_DE",
+      "objet": "DSI"
+    },
+    {
+      "sujet": "Nadia Berrada",
+      "relation": "MEMBRE_DE",
+      "objet": "DSI"
+    },
+    {
+      "sujet": "Ilham Tazi",
+      "relation": "MEMBRE_DE",
+      "objet": "DSSI"
+    },
+    {
+      "sujet": "Jalil Benkirane",
+      "relation": "MEMBRE_DE",
+      "objet": "DR"
+    },
+    {
+      "sujet": "Salma El Fassi",
+      "relation": "MEMBRE_DE",
+      "objet": "DSI"
+    }
+  ],
+  "acteurs": [
+    {
+      "nom": "Karim Benjelloun",
+      "nature": "poste"
+    },
+    {
+      "nom": "Sofia Mekouar",
+      "nature": "profil"
+    },
+    {
+      "nom": "Nadia Berrada",
+      "nature": "poste"
+    },
+    {
+      "nom": "Ilham Tazi",
+      "nature": "poste"
+    },
+    {
+      "nom": "Jalil Benkirane",
+      "nature": "poste"
+    },
+    {
+      "nom": "Salma El Fassi",
+      "nature": "poste"
+    },
+    {
+      "nom": "Kenza Hajji",
+      "nature": "poste"
+    },
+    {
+      "nom": "Najat Belkadi",
+      "nature": "poste"
+    },
+    {
+      "nom": "Cellule de crise",
+      "nature": "équipe"
+    },
+    {
+      "nom": "Directeur des Systèmes d'Information",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Infrastructures et Cloud",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Risques Opérationnels",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable de la Sécurité des Systèmes d'Information",
+      "nature": "poste"
+    }
+  ],
+  "rejetees": [
+    {
+      "sujet": "Cellule de crise",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "équipe"
+    },
+    {
+      "sujet": "Directeur des Systèmes d'Information",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "poste"
+    },
+    {
+      "sujet": "Responsable Infrastructures et Cloud",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "poste"
+    },
+    {
+      "sujet": "Responsable Risques Opérationnels",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "poste"
+    },
+    {
+      "sujet": "Responsable de la Sécurité des Systèmes d'Information",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "poste"
+    },
+    {
+      "sujet": "Responsable Risques Opérationnels",
+      "relation": "nature",
+      "objet": "poste"
+    },
+    {
+      "sujet": "Cellule de crise",
+      "relation": "nature",
+      "objet": "équipe"
+    },
+    {
+      "sujet": "Directeur des Systèmes d'Information",
+      "relation": "nature",
+      "objet": "poste"
+    },
+    {
+      "sujet": "Responsable Infrastructures et Cloud",
+      "relation": "nature",
+      "objet": "poste"
+    },
+    {
+      "sujet": "Responsable Risques Opérationnels",
+      "relation": "nature",
+      "objet": "poste"
+    },
+    {
+      "sujet": "Responsable de la Sécurité des Systèmes d'Information",
+      "relation": "nature",
+      "objet": "poste"
+    }
+  ]
+}

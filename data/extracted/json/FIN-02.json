@@ -1,0 +1,289 @@
+{
+  "reference": "FIN-02",
+  "modele": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "relations": [
+    {
+      "sujet": "FIN-02",
+      "relation": "A_POUR_PROPRIETAIRE",
+      "objet": "Omar Kettani"
+    },
+    {
+      "sujet": "FIN-02",
+      "relation": "A_POUR_REDACTEUR",
+      "objet": "Ayoub Zerhouni"
+    },
+    {
+      "sujet": "FIN-02",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Omar Kettani"
+    },
+    {
+      "sujet": "FIN-02",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Laila Skalli"
+    },
+    {
+      "sujet": "FIN-02",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Rachid Mernissi"
+    },
+    {
+      "sujet": "FIN-02",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Hind Zniber"
+    },
+    {
+      "sujet": "FIN-02",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Sanaa Filali"
+    },
+    {
+      "sujet": "FIN-02",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Nadia Berrada"
+    },
+    {
+      "sujet": "FIN-02",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Laila Skalli"
+    },
+    {
+      "sujet": "FIN-02",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Karim Benjelloun"
+    },
+    {
+      "sujet": "FIN-02",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Najat Belkadi"
+    },
+    {
+      "sujet": "FIN-02",
+      "relation": "RATTACHEE_A_DIRECTION",
+      "objet": "DF"
+    },
+    {
+      "sujet": "FIN-02",
+      "relation": "APPARTIENT_AU_DOMAINE",
+      "objet": "FIN"
+    },
+    {
+      "sujet": "FIN-02",
+      "relation": "RATTACHEE_AU_PROJET",
+      "objet": "PRJ-CLOTURE-2025"
+    },
+    {
+      "sujet": "FIN-02",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriCompta"
+    },
+    {
+      "sujet": "FIN-02",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriPaie"
+    },
+    {
+      "sujet": "FIN-02",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriBudget"
+    },
+    {
+      "sujet": "FIN-02",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Comptabilité Générale"
+    },
+    {
+      "sujet": "FIN-02",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Comptabilité Fournisseurs"
+    },
+    {
+      "sujet": "FIN-02",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Contrôle de Gestion"
+    },
+    {
+      "sujet": "FIN-02",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Fiscalité"
+    },
+    {
+      "sujet": "FIN-02",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Paie et Administration du Personnel"
+    },
+    {
+      "sujet": "FIN-02",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Directrice Financière"
+    },
+    {
+      "sujet": "FIN-02",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable Comptabilité Générale"
+    },
+    {
+      "sujet": "FIN-02",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Contrôle Permanent"
+    },
+    {
+      "sujet": "FIN-02",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable Contrôle de Gestion"
+    },
+    {
+      "sujet": "FIN-02",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Directrice Financière"
+    },
+    {
+      "sujet": "FIN-02",
+      "relation": "ALIMENTE",
+      "objet": "FIN-03"
+    },
+    {
+      "sujet": "FIN-02",
+      "relation": "ALIMENTE",
+      "objet": "FIN-06"
+    },
+    {
+      "sujet": "FIN-02",
+      "relation": "DEPEND_DE",
+      "objet": "FIN-01"
+    },
+    {
+      "sujet": "FIN-02",
+      "relation": "DEPEND_DE",
+      "objet": "FIN-04"
+    },
+    {
+      "sujet": "FIN-02",
+      "relation": "DEPEND_DE",
+      "objet": "RH-05"
+    },
+    {
+      "sujet": "FIN-02",
+      "relation": "DEPEND_DE",
+      "objet": "ACH-04"
+    },
+    {
+      "sujet": "FIN-02",
+      "relation": "DEPEND_DE",
+      "objet": "ACH-06"
+    },
+    {
+      "sujet": "FIN-02",
+      "relation": "COMPLETE",
+      "objet": "IT-02"
+    },
+    {
+      "sujet": "FIN-02",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Comptabilité Générale"
+    },
+    {
+      "sujet": "Omar Kettani",
+      "relation": "MEMBRE_DE",
+      "objet": "DF"
+    },
+    {
+      "sujet": "Laila Skalli",
+      "relation": "MEMBRE_DE",
+      "objet": "DF"
+    },
+    {
+      "sujet": "Rachid Mernissi",
+      "relation": "MEMBRE_DE",
+      "objet": "DF"
+    },
+    {
+      "sujet": "Hind Zniber",
+      "relation": "MEMBRE_DE",
+      "objet": "DF"
+    },
+    {
+      "sujet": "Sanaa Filali",
+      "relation": "MEMBRE_DE",
+      "objet": "DF"
+    },
+    {
+      "sujet": "Nadia Berrada",
+      "relation": "MEMBRE_DE",
+      "objet": "DSI"
+    },
+    {
+      "sujet": "Karim Benjelloun",
+      "relation": "MEMBRE_DE",
+      "objet": "DSI"
+    },
+    {
+      "sujet": "Najat Belkadi",
+      "relation": "MEMBRE_DE",
+      "objet": "DTPO"
+    }
+  ],
+  "acteurs": [
+    {
+      "nom": "Ayoub Zerhouni",
+      "nature": "rédacteur"
+    },
+    {
+      "nom": "Omar Kettani",
+      "nature": "propriétaire"
+    },
+    {
+      "nom": "Laila Skalli",
+      "nature": "approbateur"
+    },
+    {
+      "nom": "Rachid Mernissi",
+      "nature": "contributeur"
+    },
+    {
+      "nom": "Hind Zniber",
+      "nature": "contributeur"
+    },
+    {
+      "nom": "Sanaa Filali",
+      "nature": "contributeur"
+    },
+    {
+      "nom": "Nadia Berrada",
+      "nature": "contributeur"
+    },
+    {
+      "nom": "Karim Benjelloun",
+      "nature": "approbateur"
+    },
+    {
+      "nom": "Najat Belkadi",
+      "nature": "approbateur"
+    },
+    {
+      "nom": "Responsable Comptabilité Générale",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Comptabilité Fournisseurs",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Contrôle de Gestion",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Fiscalité",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Paie et Administration du Personnel",
+      "nature": "poste"
+    },
+    {
+      "nom": "Directrice Financière",
+      "nature": "poste"
+    }
+  ],
+  "rejetees": []
+}

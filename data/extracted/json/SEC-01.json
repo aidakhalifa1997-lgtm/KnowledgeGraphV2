@@ -1,0 +1,229 @@
+{
+  "reference": "SEC-01",
+  "modele": "nvidia/nemotron-3-ultra-550b-a55b",
+  "relations": [
+    {
+      "sujet": "SEC-01",
+      "relation": "A_POUR_PROPRIETAIRE",
+      "objet": "Meryem Abou"
+    },
+    {
+      "sujet": "SEC-01",
+      "relation": "A_POUR_REDACTEUR",
+      "objet": "Ayoub Zernount"
+    },
+    {
+      "sujet": "SEC-01",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Ayoub Desponsatie"
+    },
+    {
+      "sujet": "SEC-01",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Nadia Berrada"
+    },
+    {
+      "sujet": "SEC-01",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Fouad Seut"
+    },
+    {
+      "sujet": "SEC-01",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Bohra"
+    },
+    {
+      "sujet": "SEC-01",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Ayoub Desponsatie"
+    },
+    {
+      "sujet": "SEC-01",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Nadia Berrada"
+    },
+    {
+      "sujet": "SEC-01",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Fouad Seut"
+    },
+    {
+      "sujet": "SEC-01",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Bohra"
+    },
+    {
+      "sujet": "SEC-01",
+      "relation": "RATTACHEE_A_DIRECTION",
+      "objet": "DTPO"
+    },
+    {
+      "sujet": "SEC-01",
+      "relation": "RATTACHEE_A_DIRECTION",
+      "objet": "DSSI"
+    },
+    {
+      "sujet": "SEC-01",
+      "relation": "RATTACHEE_A_DIRECTION",
+      "objet": "DAL"
+    },
+    {
+      "sujet": "SEC-01",
+      "relation": "RATTACHEE_A_DIRECTION",
+      "objet": "DRH"
+    },
+    {
+      "sujet": "SEC-01",
+      "relation": "APPARTIENT_AU_DOMAINE",
+      "objet": "SEC"
+    },
+    {
+      "sujet": "SEC-01",
+      "relation": "RATTACHEE_AU_PROJET",
+      "objet": "PRJ-IAM-2025"
+    },
+    {
+      "sujet": "SEC-01",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriIAM"
+    },
+    {
+      "sujet": "SEC-01",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriDesk"
+    },
+    {
+      "sujet": "SEC-01",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Demandeur"
+    },
+    {
+      "sujet": "SEC-01",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Propriétaire de l'application"
+    },
+    {
+      "sujet": "SEC-01",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Gouvernance des Accès"
+    },
+    {
+      "sujet": "SEC-01",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Administrateur des habilitations"
+    },
+    {
+      "sujet": "SEC-01",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable Gouvernance des Accès"
+    },
+    {
+      "sujet": "SEC-01",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Contrôle Permanent"
+    },
+    {
+      "sujet": "SEC-01",
+      "relation": "DEPEND_DE",
+      "objet": "RH-02"
+    },
+    {
+      "sujet": "SEC-01",
+      "relation": "DEPEND_DE",
+      "objet": "RH-04"
+    },
+    {
+      "sujet": "SEC-01",
+      "relation": "COMPLETE",
+      "objet": "SEC-02"
+    },
+    {
+      "sujet": "SEC-01",
+      "relation": "COMPLETE",
+      "objet": "IT-03"
+    },
+    {
+      "sujet": "Ayoub Zernount",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Concepteur Organisation"
+    },
+    {
+      "sujet": "Ayoub Zernount",
+      "relation": "MEMBRE_DE",
+      "objet": "DTPO"
+    },
+    {
+      "sujet": "Ayoub Desponsatie",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Gouvernance des Accès"
+    },
+    {
+      "sujet": "Ayoub Desponsatie",
+      "relation": "MEMBRE_DE",
+      "objet": "DSSI"
+    },
+    {
+      "sujet": "Nadia Berrada",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Exploitation et Support"
+    },
+    {
+      "sujet": "Nadia Berrada",
+      "relation": "MEMBRE_DE",
+      "objet": "DSSI"
+    },
+    {
+      "sujet": "Fouad Seut",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Contrôle Permanent"
+    },
+    {
+      "sujet": "Fouad Seut",
+      "relation": "MEMBRE_DE",
+      "objet": "DAL"
+    },
+    {
+      "sujet": "Bohra",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Transformation, Processus et Organisation"
+    },
+    {
+      "sujet": "Bohra",
+      "relation": "MEMBRE_DE",
+      "objet": "DTPO"
+    },
+    {
+      "sujet": "Meryem Abou",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Gouvernance des Accès"
+    },
+    {
+      "sujet": "Meryem Abou",
+      "relation": "MEMBRE_DE",
+      "objet": "DSSI"
+    }
+  ],
+  "acteurs": [
+    {
+      "nom": "Demandeur",
+      "nature": "profil"
+    },
+    {
+      "nom": "Propriétaire de l'application",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Gouvernance des Accès",
+      "nature": "poste"
+    },
+    {
+      "nom": "Administrateur des habilitations",
+      "nature": "poste"
+    },
+    {
+      "nom": "Contrôle Permanent",
+      "nature": "équipe"
+    }
+  ],
+  "rejetees": []
+}

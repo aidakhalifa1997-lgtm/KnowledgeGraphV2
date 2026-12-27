@@ -1,0 +1,227 @@
+{
+  "reference": "FIN-04",
+  "modele": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "relations": [
+    {
+      "sujet": "FIN-04",
+      "relation": "A_POUR_PROPRIETAIRE",
+      "objet": "Hind Zniber"
+    },
+    {
+      "sujet": "FIN-04",
+      "relation": "A_POUR_REDACTEUR",
+      "objet": "Ayoub Zerhouni"
+    },
+    {
+      "sujet": "FIN-04",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Hind Zniber"
+    },
+    {
+      "sujet": "FIN-04",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Zineb Ouazzani"
+    },
+    {
+      "sujet": "FIN-04",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Laila Skalli"
+    },
+    {
+      "sujet": "FIN-04",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Rachid Mernissi"
+    },
+    {
+      "sujet": "FIN-04",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Laila Skalli"
+    },
+    {
+      "sujet": "FIN-04",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Amina Chraibi"
+    },
+    {
+      "sujet": "FIN-04",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Najat Belkadi"
+    },
+    {
+      "sujet": "FIN-04",
+      "relation": "RATTACHEE_A_DIRECTION",
+      "objet": "DF"
+    },
+    {
+      "sujet": "FIN-04",
+      "relation": "APPARTIENT_AU_DOMAINE",
+      "objet": "FIN"
+    },
+    {
+      "sujet": "FIN-04",
+      "relation": "RATTACHEE_AU_PROJET",
+      "objet": "PRJ-SIRH-2024"
+    },
+    {
+      "sujet": "FIN-04",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriRH"
+    },
+    {
+      "sujet": "FIN-04",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriCompta"
+    },
+    {
+      "sujet": "FIN-04",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriTreso"
+    },
+    {
+      "sujet": "FIN-04",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Collaborateur"
+    },
+    {
+      "sujet": "FIN-04",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable hiérarchique"
+    },
+    {
+      "sujet": "FIN-04",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Comptabilité Fournisseurs"
+    },
+    {
+      "sujet": "FIN-04",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Comptabilité Fournisseurs"
+    },
+    {
+      "sujet": "FIN-04",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Trésorerie"
+    },
+    {
+      "sujet": "FIN-04",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Contrôle Permanent"
+    },
+    {
+      "sujet": "FIN-04",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable Comptabilité Fournisseurs"
+    },
+    {
+      "sujet": "FIN-04",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable Comptabilité Fournisseurs"
+    },
+    {
+      "sujet": "FIN-04",
+      "relation": "COMPLETE",
+      "objet": "RH-05"
+    },
+    {
+      "sujet": "FIN-04",
+      "relation": "ALIMENTE",
+      "objet": "FIN-02"
+    },
+    {
+      "sujet": "FIN-04",
+      "relation": "ALIMENTE",
+      "objet": "FIN-05"
+    },
+    {
+      "sujet": "FIN-04",
+      "relation": "DEPEND_DE",
+      "objet": "ACH-01"
+    },
+    {
+      "sujet": "Hind Zniber",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Comptabilité Fournisseurs"
+    },
+    {
+      "sujet": "Ayoub Zerhouni",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Consultant Organisation"
+    },
+    {
+      "sujet": "Hind Zniber",
+      "relation": "MEMBRE_DE",
+      "objet": "DF"
+    },
+    {
+      "sujet": "Laila Skalli",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directrice Financière"
+    },
+    {
+      "sujet": "Amina Chraibi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directrice des Ressources Humaines"
+    },
+    {
+      "sujet": "Najat Belkadi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directrice Transformation, Processus et Organisation"
+    },
+    {
+      "sujet": "Zineb Ouazzani",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Paie et Administration du Personnel"
+    }
+  ],
+  "acteurs": [
+    {
+      "nom": "Hind Zniber",
+      "nature": "profil"
+    },
+    {
+      "nom": "Ayoub Zerhouni",
+      "nature": "profil"
+    },
+    {
+      "nom": "Zineb Ouazzani",
+      "nature": "profil"
+    },
+    {
+      "nom": "Laila Skalli",
+      "nature": "profil"
+    },
+    {
+      "nom": "Rachid Mernissi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Amina Chraibi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Najat Belkadi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Collaborateur",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable hiérarchique",
+      "nature": "poste"
+    },
+    {
+      "nom": "Comptabilité Fournisseurs",
+      "nature": "équipe"
+    },
+    {
+      "nom": "Responsable Comptabilité Fournisseurs",
+      "nature": "poste"
+    },
+    {
+      "nom": "Trésorerie",
+      "nature": "équipe"
+    }
+  ],
+  "rejetees": []
+}

@@ -1,3 +1,5 @@
+# OriziaBot : Neo4j, application Streamlit et API FastAPI.
+# Lancement : docker compose up -d --build        (voir le README pour le chargement du graphe)
 services:
   neo4j:
     image: neo4j:5.26-community
@@ -9,6 +11,42 @@ services:
       NEO4J_AUTH: neo4j/${NEO4J_PASSWORD}
     volumes:
       - neo4j_data:/data
+    healthcheck:       # l'application et l'API attendent que Neo4j réponde vraiment
+      test: ["CMD-SHELL", "cypher-shell -u neo4j -p ${NEO4J_PASSWORD} 'RETURN 1' || exit 1"]
+      interval: 10s
+      timeout: 10s
+      retries: 12
+      start_period: 30s
+
+  app:
+    build: .
+    container_name: orizia-app
+    command: streamlit run app/app.py --server.address=0.0.0.0 --server.port=8501 --server.headless=true
+    ports:
+      - "8501:8501"
+    env_file: .env
+    environment:
+      NEO4J_URI: bolt://neo4j:7687     # dans Docker, Neo4j s'appelle « neo4j », pas « localhost »
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      neo4j:
+        condition: service_healthy
+
+  api:
+    build: .
+    container_name: orizia-api
+    command: uvicorn src.api.main:app --host 0.0.0.0 --port 8000
+    ports:
+      - "8000:8000"
+    env_file: .env
+    environment:
+      NEO4J_URI: bolt://neo4j:7687
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      neo4j:
+        condition: service_healthy
 
 volumes:
   neo4j_data:

@@ -1,0 +1,247 @@
+{
+  "reference": "ACH-03",
+  "modele": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "relations": [
+    {
+      "sujet": "ACH-03",
+      "relation": "A_POUR_PROPRIETAIRE",
+      "objet": "Soukaina Bennani"
+    },
+    {
+      "sujet": "ACH-03",
+      "relation": "A_POUR_REDACTEUR",
+      "objet": "Sofia Mekouar"
+    },
+    {
+      "sujet": "ACH-03",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Soukaina Bennani"
+    },
+    {
+      "sujet": "ACH-03",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Anass ldrissi"
+    },
+    {
+      "sujet": "ACH-03",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Hind Zniber"
+    },
+    {
+      "sujet": "ACH-03",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Mehdi Guessous"
+    },
+    {
+      "sujet": "ACH-03",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Mehdi Guessous"
+    },
+    {
+      "sujet": "ACH-03",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Laila Skalli"
+    },
+    {
+      "sujet": "ACH-03",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Najat Belkadi"
+    },
+    {
+      "sujet": "ACH-03",
+      "relation": "RATTACHEE_A_DIRECTION",
+      "objet": "DAL"
+    },
+    {
+      "sujet": "ACH-03",
+      "relation": "APPARTIENT_AU_DOMAINE",
+      "objet": "ACH"
+    },
+    {
+      "sujet": "ACH-03",
+      "relation": "RATTACHEE_AU_PROJET",
+      "objet": "PRJ-P2P-2025"
+    },
+    {
+      "sujet": "ACH-03",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriAchats"
+    },
+    {
+      "sujet": "ACH-03",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriStock"
+    },
+    {
+      "sujet": "ACH-03",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Acheteur"
+    },
+    {
+      "sujet": "ACH-03",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Réceptionnaire"
+    },
+    {
+      "sujet": "ACH-03",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Logistique et Moyens Généraux"
+    },
+    {
+      "sujet": "ACH-03",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Achats"
+    },
+    {
+      "sujet": "ACH-03",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Comptabilité Fournisseurs"
+    },
+    {
+      "sujet": "ACH-03",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable Achats"
+    },
+    {
+      "sujet": "ACH-03",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable Comptabilité Fournisseurs"
+    },
+    {
+      "sujet": "ACH-03",
+      "relation": "COMPLETE",
+      "objet": "ACH-01"
+    },
+    {
+      "sujet": "ACH-03",
+      "relation": "COMPLETE",
+      "objet": "ACH-02"
+    },
+    {
+      "sujet": "ACH-03",
+      "relation": "ALIMENTE",
+      "objet": "ACH-04"
+    },
+    {
+      "sujet": "ACH-03",
+      "relation": "ALIMENTE",
+      "objet": "FIN-01"
+    },
+    {
+      "sujet": "ACH-03",
+      "relation": "ALIMENTE",
+      "objet": "ACH-06"
+    },
+    {
+      "sujet": "Soukaina Bennani",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Achats"
+    },
+    {
+      "sujet": "Sofia Mekouar",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Consultante Organisation"
+    },
+    {
+      "sujet": "Anass ldrissi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Logistique et Moyens Généraux"
+    },
+    {
+      "sujet": "Hind Zniber",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Comptabilité Fournisseurs"
+    },
+    {
+      "sujet": "Mehdi Guessous",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directeur Achats et Logistique"
+    },
+    {
+      "sujet": "Laila Skalli",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directrice Financière"
+    },
+    {
+      "sujet": "Najat Belkadi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directrice Transformation, Processus et Organisation"
+    },
+    {
+      "sujet": "Acheteur",
+      "relation": "MEMBRE_DE",
+      "objet": "DAL"
+    },
+    {
+      "sujet": "Réceptionnaire",
+      "relation": "MEMBRE_DE",
+      "objet": "Directions métiers"
+    },
+    {
+      "sujet": "Responsable Logistique et Moyens Généraux",
+      "relation": "MEMBRE_DE",
+      "objet": "DAL"
+    },
+    {
+      "sujet": "Responsable Achats",
+      "relation": "MEMBRE_DE",
+      "objet": "DAL"
+    },
+    {
+      "sujet": "Responsable Comptabilité Fournisseurs",
+      "relation": "MEMBRE_DE",
+      "objet": "DF"
+    }
+  ],
+  "acteurs": [
+    {
+      "nom": "Soukaina Bennani",
+      "nature": "profil"
+    },
+    {
+      "nom": "Sofia Mekouar",
+      "nature": "profil"
+    },
+    {
+      "nom": "Anass ldrissi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Hind Zniber",
+      "nature": "profil"
+    },
+    {
+      "nom": "Mehdi Guessous",
+      "nature": "profil"
+    },
+    {
+      "nom": "Laila Skalli",
+      "nature": "profil"
+    },
+    {
+      "nom": "Najat Belkadi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Acheteur",
+      "nature": "poste"
+    },
+    {
+      "nom": "Réceptionnaire",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Logistique et Moyens Généraux",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Achats",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Comptabilité Fournisseurs",
+      "nature": "poste"
+    }
+  ],
+  "rejetees": []
+}

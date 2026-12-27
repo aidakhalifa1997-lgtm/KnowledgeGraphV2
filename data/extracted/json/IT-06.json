@@ -1,0 +1,222 @@
+{
+  "reference": "IT-06",
+  "modele": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "relations": [
+    {
+      "sujet": "IT-06",
+      "relation": "A_POUR_PROPRIETAIRE",
+      "objet": "Hamza Lahlou"
+    },
+    {
+      "sujet": "IT-06",
+      "relation": "A_POUR_REDACTEUR",
+      "objet": "Ayoub Zerhouni"
+    },
+    {
+      "sujet": "IT-06",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Hamza Lahlou"
+    },
+    {
+      "sujet": "IT-06",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Anass Idrissi"
+    },
+    {
+      "sujet": "IT-06",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Reda Cherkaoui"
+    },
+    {
+      "sujet": "IT-06",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Omar Kettani"
+    },
+    {
+      "sujet": "IT-06",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Karim Benjelloun"
+    },
+    {
+      "sujet": "IT-06",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Najat Belkadi"
+    },
+    {
+      "sujet": "IT-06",
+      "relation": "RATTACHEE_A_DIRECTION",
+      "objet": "DSI"
+    },
+    {
+      "sujet": "IT-06",
+      "relation": "APPARTIENT_AU_DOMAINE",
+      "objet": "IT"
+    },
+    {
+      "sujet": "IT-06",
+      "relation": "RATTACHEE_AU_PROJET",
+      "objet": "PRJ-ITSM-2025"
+    },
+    {
+      "sujet": "IT-06",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriCMDB"
+    },
+    {
+      "sujet": "IT-06",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriDesk"
+    },
+    {
+      "sujet": "IT-06",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Chef de service Parc et Poste de travail"
+    },
+    {
+      "sujet": "IT-06",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Détenteur de l'équipement"
+    },
+    {
+      "sujet": "IT-06",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Logistique et Moyens Généraux"
+    },
+    {
+      "sujet": "IT-06",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable des Opérations de Sécurité"
+    },
+    {
+      "sujet": "IT-06",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Comptabilité Générale"
+    },
+    {
+      "sujet": "IT-06",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Chef de service Parc et Poste de travail"
+    },
+    {
+      "sujet": "IT-06",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable des Opérations de Sécurité"
+    },
+    {
+      "sujet": "IT-06",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Contrôle Permanent"
+    },
+    {
+      "sujet": "IT-06",
+      "relation": "COMPLETE",
+      "objet": "ACH-06"
+    },
+    {
+      "sujet": "IT-06",
+      "relation": "DEPEND_DE",
+      "objet": "RH-04"
+    },
+    {
+      "sujet": "IT-06",
+      "relation": "ALIMENTE",
+      "objet": "ACH-01"
+    },
+    {
+      "sujet": "IT-06",
+      "relation": "ALIMENTE",
+      "objet": "SEC-03"
+    },
+    {
+      "sujet": "Hamza Lahlou",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Chef de service Parc et Poste de travail"
+    },
+    {
+      "sujet": "Anass Idrissi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Logistique et Moyens Généraux"
+    },
+    {
+      "sujet": "Reda Cherkaoui",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable des Opérations de Sécurité"
+    },
+    {
+      "sujet": "Omar Kettani",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Comptabilité Générale"
+    },
+    {
+      "sujet": "Hamza Lahlou",
+      "relation": "MEMBRE_DE",
+      "objet": "DSI"
+    },
+    {
+      "sujet": "Anass Idrissi",
+      "relation": "MEMBRE_DE",
+      "objet": "DAL"
+    },
+    {
+      "sujet": "Reda Cherkaoui",
+      "relation": "MEMBRE_DE",
+      "objet": "DSSI"
+    },
+    {
+      "sujet": "Omar Kettani",
+      "relation": "MEMBRE_DE",
+      "objet": "DF"
+    }
+  ],
+  "acteurs": [
+    {
+      "nom": "Ayoub Zerhouni",
+      "nature": "rédacteur"
+    },
+    {
+      "nom": "Hamza Lahlou",
+      "nature": "poste"
+    },
+    {
+      "nom": "Anass Idrissi",
+      "nature": "poste"
+    },
+    {
+      "nom": "Reda Cherkaoui",
+      "nature": "poste"
+    },
+    {
+      "nom": "Omar Kettani",
+      "nature": "poste"
+    },
+    {
+      "nom": "Karim Benjelloun",
+      "nature": "poste"
+    },
+    {
+      "nom": "Najat Belkadi",
+      "nature": "poste"
+    },
+    {
+      "nom": "Chef de service Parc et Poste de travail",
+      "nature": "poste"
+    },
+    {
+      "nom": "Détenteur de l'équipement",
+      "nature": "profil"
+    },
+    {
+      "nom": "Responsable Logistique et Moyens Généraux",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable des Opérations de Sécurité",
+      "nature": "poste"
+    },
+    {
+      "nom": "Comptabilité Générale",
+      "nature": "équipe"
+    }
+  ],
+  "rejetees": []
+}

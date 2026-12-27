@@ -1,0 +1,254 @@
+{
+  "reference": "FIN-06",
+  "modele": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "relations": [
+    {
+      "sujet": "FIN-06",
+      "relation": "A_POUR_PROPRIETAIRE",
+      "objet": "Sanaa Filali"
+    },
+    {
+      "sujet": "FIN-06",
+      "relation": "A_POUR_REDACTEUR",
+      "objet": "Ayoub Zerhouni"
+    },
+    {
+      "sujet": "FIN-06",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Sanaa Filali"
+    },
+    {
+      "sujet": "FIN-06",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Omar Kettani"
+    },
+    {
+      "sujet": "FIN-06",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Hind Zniber"
+    },
+    {
+      "sujet": "FIN-06",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Yasmine Tahiri"
+    },
+    {
+      "sujet": "FIN-06",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Laila Skalli"
+    },
+    {
+      "sujet": "FIN-06",
+      "relation": "RATTACHEE_A_DIRECTION",
+      "objet": "DF"
+    },
+    {
+      "sujet": "FIN-06",
+      "relation": "APPARTIENT_AU_DOMAINE",
+      "objet": "FIN"
+    },
+    {
+      "sujet": "FIN-06",
+      "relation": "RATTACHEE_AU_PROJET",
+      "objet": "PRJ-CLOTURE-2025"
+    },
+    {
+      "sujet": "FIN-06",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriCompta"
+    },
+    {
+      "sujet": "FIN-06",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriTreso"
+    },
+    {
+      "sujet": "FIN-06",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Fiscalité"
+    },
+    {
+      "sujet": "FIN-06",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Comptabilité Générale"
+    },
+    {
+      "sujet": "FIN-06",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Directrice Financière"
+    },
+    {
+      "sujet": "FIN-06",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Trésorerie"
+    },
+    {
+      "sujet": "FIN-06",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Juridique Contrats"
+    },
+    {
+      "sujet": "FIN-06",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable Fiscalité"
+    },
+    {
+      "sujet": "FIN-06",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable Conformité"
+    },
+    {
+      "sujet": "FIN-06",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Contrôle Permanent"
+    },
+    {
+      "sujet": "FIN-06",
+      "relation": "DEPEND_DE",
+      "objet": "FIN-02"
+    },
+    {
+      "sujet": "FIN-06",
+      "relation": "DEPEND_DE",
+      "objet": "FIN-01"
+    },
+    {
+      "sujet": "FIN-06",
+      "relation": "ALIMENTE",
+      "objet": "FIN-05"
+    },
+    {
+      "sujet": "Sanaa Filali",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Fiscalité"
+    },
+    {
+      "sujet": "Ayoub Zerhouni",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Consultant Organisation"
+    },
+    {
+      "sujet": "Omar Kettani",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Comptabilité Générale"
+    },
+    {
+      "sujet": "Hind Zniber",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Comptabilité Fournisseurs"
+    },
+    {
+      "sujet": "Yasmine Tahiri",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Juridique Contrats"
+    },
+    {
+      "sujet": "Laila Skalli",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directrice Financière"
+    },
+    {
+      "sujet": "Sanaa Filali",
+      "relation": "MEMBRE_DE",
+      "objet": "DF"
+    },
+    {
+      "sujet": "Ayoub Zerhouni",
+      "relation": "MEMBRE_DE",
+      "objet": "DTPO"
+    },
+    {
+      "sujet": "Omar Kettani",
+      "relation": "MEMBRE_DE",
+      "objet": "DF"
+    },
+    {
+      "sujet": "Hind Zniber",
+      "relation": "MEMBRE_DE",
+      "objet": "DF"
+    },
+    {
+      "sujet": "Yasmine Tahiri",
+      "relation": "MEMBRE_DE",
+      "objet": "DJ"
+    },
+    {
+      "sujet": "Laila Skalli",
+      "relation": "MEMBRE_DE",
+      "objet": "DF"
+    },
+    {
+      "sujet": "Kenza Hajji",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Conformité"
+    },
+    {
+      "sujet": "Najat Belkadi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directrice Transformation, Processus et Organisation"
+    }
+  ],
+  "acteurs": [
+    {
+      "nom": "Sanaa Filali",
+      "nature": "profil"
+    },
+    {
+      "nom": "Ayoub Zerhouni",
+      "nature": "profil"
+    },
+    {
+      "nom": "Omar Kettani",
+      "nature": "profil"
+    },
+    {
+      "nom": "Hind Zniber",
+      "nature": "profil"
+    },
+    {
+      "nom": "Yasmine Tahiri",
+      "nature": "profil"
+    },
+    {
+      "nom": "Laila Skalli",
+      "nature": "profil"
+    },
+    {
+      "nom": "Kenza Hajji",
+      "nature": "profil"
+    },
+    {
+      "nom": "Najat Belkadi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Responsable Fiscalité",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Comptabilité Générale",
+      "nature": "poste"
+    },
+    {
+      "nom": "Directrice Financière",
+      "nature": "poste"
+    },
+    {
+      "nom": "Trésorerie",
+      "nature": "équipe"
+    },
+    {
+      "nom": "Responsable Juridique Contrats",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Conformité",
+      "nature": "poste"
+    },
+    {
+      "nom": "Contrôle Permanent",
+      "nature": "comité"
+    }
+  ],
+  "rejetees": []
+}

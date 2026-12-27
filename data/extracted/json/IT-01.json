@@ -1,0 +1,221 @@
+{
+  "reference": "IT-01",
+  "modele": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "relations": [
+    {
+      "sujet": "IT-01",
+      "relation": "A_POUR_PROPRIETAIRE",
+      "objet": "Salma El Fassi"
+    },
+    {
+      "sujet": "IT-01",
+      "relation": "A_POUR_REDACTEUR",
+      "objet": "Sofia Mekouar"
+    },
+    {
+      "sujet": "IT-01",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Salma El Fassi"
+    },
+    {
+      "sujet": "IT-01",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Hamza Lahlou"
+    },
+    {
+      "sujet": "IT-01",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Reda Cherkaoui"
+    },
+    {
+      "sujet": "IT-01",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Jalil Benkirane"
+    },
+    {
+      "sujet": "IT-01",
+      "relation": "RATTACHEE_A_DIRECTION",
+      "objet": "DSI"
+    },
+    {
+      "sujet": "IT-01",
+      "relation": "APPARTIENT_AU_DOMAINE",
+      "objet": "IT"
+    },
+    {
+      "sujet": "IT-01",
+      "relation": "RATTACHEE_AU_PROJET",
+      "objet": "PRJ-ITSM-2025"
+    },
+    {
+      "sujet": "IT-01",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriDesk"
+    },
+    {
+      "sujet": "IT-01",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriCMDB"
+    },
+    {
+      "sujet": "IT-01",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Utilisateur"
+    },
+    {
+      "sujet": "IT-01",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Service Desk"
+    },
+    {
+      "sujet": "IT-01",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Support de niveau 2"
+    },
+    {
+      "sujet": "IT-01",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Exploitation et Support"
+    },
+    {
+      "sujet": "IT-01",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Directeur des Systèmes d'Information"
+    },
+    {
+      "sujet": "IT-01",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable des Opérations de Sécurité"
+    },
+    {
+      "sujet": "IT-01",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable Exploitation et Support"
+    },
+    {
+      "sujet": "IT-01",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Risques Opérationnels"
+    },
+    {
+      "sujet": "IT-01",
+      "relation": "ALIMENTE",
+      "objet": "IT-07"
+    },
+    {
+      "sujet": "IT-01",
+      "relation": "DEPEND_DE",
+      "objet": "SEC-03"
+    },
+    {
+      "sujet": "IT-01",
+      "relation": "COMPLETE",
+      "objet": "IT-02"
+    },
+    {
+      "sujet": "IT-01",
+      "relation": "COMPLETE",
+      "objet": "IT-03"
+    },
+    {
+      "sujet": "Salma El Fassi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Exploitation et Support"
+    },
+    {
+      "sujet": "Sofia Mekouar",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Consultante Organisation"
+    },
+    {
+      "sujet": "Salma El Fassi",
+      "relation": "MEMBRE_DE",
+      "objet": "DSI"
+    },
+    {
+      "sujet": "Karim Benjelloun",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directeur des Systèmes d'Information"
+    },
+    {
+      "sujet": "Najat Belkadi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "DTPO"
+    },
+    {
+      "sujet": "Salma El Fassi",
+      "relation": "MEMBRE_DE",
+      "objet": "DSI"
+    },
+    {
+      "sujet": "Hamza Lahlou",
+      "relation": "MEMBRE_DE",
+      "objet": "DSI"
+    },
+    {
+      "sujet": "Reda Cherkaoui",
+      "relation": "MEMBRE_DE",
+      "objet": "DRH"
+    },
+    {
+      "sujet": "Jalil Benkirane",
+      "relation": "MEMBRE_DE",
+      "objet": "DR"
+    }
+  ],
+  "acteurs": [
+    {
+      "nom": "Salma El Fassi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Sofia Mekouar",
+      "nature": "profil"
+    },
+    {
+      "nom": "Hamza Lahlou",
+      "nature": "profil"
+    },
+    {
+      "nom": "Reda Cherkaoui",
+      "nature": "profil"
+    },
+    {
+      "nom": "Jalil Benkirane",
+      "nature": "profil"
+    },
+    {
+      "nom": "Karim Benjelloun",
+      "nature": "poste"
+    },
+    {
+      "nom": "Najat Belkadi",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Exploitation et Support",
+      "nature": "poste"
+    },
+    {
+      "nom": "Service Desk",
+      "nature": "équipe"
+    },
+    {
+      "nom": "Support de niveau 2",
+      "nature": "équipe"
+    },
+    {
+      "nom": "Utilisateur",
+      "nature": "profil"
+    },
+    {
+      "nom": "Directeur des Systèmes d'Information",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable des Opérations de Sécurité",
+      "nature": "profil"
+    }
+  ],
+  "rejetees": []
+}

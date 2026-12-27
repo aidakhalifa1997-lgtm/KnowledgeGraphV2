@@ -1,0 +1,243 @@
+{
+  "reference": "SEC-03",
+  "modele": "nvidia/nemotron-3-ultra-550b-a55b",
+  "relations": [
+    {
+      "sujet": "SEC-03",
+      "relation": "A_POUR_REDACTEUR",
+      "objet": "Sofia Mekouar"
+    },
+    {
+      "sujet": "SEC-03",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Reda Cherkaoui"
+    },
+    {
+      "sujet": "SEC-03",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Ilham Tazi"
+    },
+    {
+      "sujet": "SEC-03",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Salma El Fassi"
+    },
+    {
+      "sujet": "SEC-03",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Kenza Haijji"
+    },
+    {
+      "sujet": "SEC-03",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Jalil Benkirane"
+    },
+    {
+      "sujet": "SEC-03",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Ilham Tazi"
+    },
+    {
+      "sujet": "SEC-03",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Kenza Hajji"
+    },
+    {
+      "sujet": "SEC-03",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Najat Belkadi"
+    },
+    {
+      "sujet": "SEC-03",
+      "relation": "A_POUR_PROPRIETAIRE",
+      "objet": "Reda Cherkaoui"
+    },
+    {
+      "sujet": "SEC-03",
+      "relation": "RATTACHEE_A_DIRECTION",
+      "objet": "DSSI"
+    },
+    {
+      "sujet": "SEC-03",
+      "relation": "APPARTIENT_AU_DOMAINE",
+      "objet": "SEC"
+    },
+    {
+      "sujet": "SEC-03",
+      "relation": "RATTACHEE_AU_PROJET",
+      "objet": "PRJ-SOC-2025"
+    },
+    {
+      "sujet": "SEC-03",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriSOC"
+    },
+    {
+      "sujet": "SEC-03",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriDesk"
+    },
+    {
+      "sujet": "SEC-03",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Collaborateur"
+    },
+    {
+      "sujet": "SEC-03",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Analyste SOC"
+    },
+    {
+      "sujet": "SEC-03",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable des Opérations de Sécurité"
+    },
+    {
+      "sujet": "SEC-03",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable de la Sécurité des Systèmes d'Information"
+    },
+    {
+      "sujet": "SEC-03",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Conformité"
+    },
+    {
+      "sujet": "SEC-03",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Directeur des Systèmes d'Information"
+    },
+    {
+      "sujet": "SEC-03",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable de la Sécurité des Systèmes d'Information"
+    },
+    {
+      "sujet": "SEC-03",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable des Opérations de Sécurité"
+    },
+    {
+      "sujet": "SEC-03",
+      "relation": "DEPEND_DE",
+      "objet": "IT-01"
+    },
+    {
+      "sujet": "SEC-03",
+      "relation": "DEPEND_DE",
+      "objet": "SEC-02"
+    },
+    {
+      "sujet": "SEC-03",
+      "relation": "ALIMENTE",
+      "objet": "IT-07"
+    },
+    {
+      "sujet": "SEC-03",
+      "relation": "COMPLETE",
+      "objet": "SEC-04"
+    },
+    {
+      "sujet": "SEC-03",
+      "relation": "COMPLETE",
+      "objet": "SEC-06"
+    },
+    {
+      "sujet": "Sofia Mekouar",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Consultante Organisation"
+    },
+    {
+      "sujet": "Reda Cherkaoui",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable des Opérations de Sécurité"
+    },
+    {
+      "sujet": "Ilham Tazi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable de la Sécurité des Systèmes d'Information"
+    },
+    {
+      "sujet": "Salma El Fassi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Exploitation et Support"
+    },
+    {
+      "sujet": "Kenza Haijji",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Conformité"
+    },
+    {
+      "sujet": "Jalil Benkirane",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Risques Opérationnels"
+    },
+    {
+      "sujet": "Najat Belkadi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directrice Transformation, Processus et Organisation"
+    },
+    {
+      "sujet": "Sofia Mekouar",
+      "relation": "MEMBRE_DE",
+      "objet": "DTPO"
+    },
+    {
+      "sujet": "Reda Cherkaoui",
+      "relation": "MEMBRE_DE",
+      "objet": "DSSI"
+    },
+    {
+      "sujet": "Ilham Tazi",
+      "relation": "MEMBRE_DE",
+      "objet": "DSSI"
+    },
+    {
+      "sujet": "Salma El Fassi",
+      "relation": "MEMBRE_DE",
+      "objet": "DSI"
+    },
+    {
+      "sujet": "Kenza Haijji",
+      "relation": "MEMBRE_DE",
+      "objet": "CONF"
+    },
+    {
+      "sujet": "Jalil Benkirane",
+      "relation": "MEMBRE_DE",
+      "objet": "DR"
+    },
+    {
+      "sujet": "Najat Belkadi",
+      "relation": "MEMBRE_DE",
+      "objet": "DTPO"
+    }
+  ],
+  "acteurs": [
+    {
+      "nom": "Collaborateur",
+      "nature": "profil"
+    },
+    {
+      "nom": "Analyste SOC",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable des Opérations de Sécurité",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable de la Sécurité des Systèmes d'Information",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Conformité",
+      "nature": "poste"
+    },
+    {
+      "nom": "Directeur des Systèmes d'Information",
+      "nature": "poste"
+    }
+  ],
+  "rejetees": []
+}

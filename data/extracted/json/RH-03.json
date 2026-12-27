@@ -1,0 +1,256 @@
+{
+  "reference": "RH-03",
+  "modele": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "relations": [
+    {
+      "sujet": "RH-03",
+      "relation": "A_POUR_PROPRIETAIRE",
+      "objet": "Tarik Bouazza"
+    },
+    {
+      "sujet": "RH-03",
+      "relation": "A_POUR_REDACTEUR",
+      "objet": "Sofia Mekouar"
+    },
+    {
+      "sujet": "RH-03",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Tarik Bouazza"
+    },
+    {
+      "sujet": "RH-03",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Amina Chraibi"
+    },
+    {
+      "sujet": "RH-03",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Driss Lamrani"
+    },
+    {
+      "sujet": "RH-03",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Meryem Alaoui"
+    },
+    {
+      "sujet": "RH-03",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Zineb Ouazzani"
+    },
+    {
+      "sujet": "RH-03",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Amina Chraibi"
+    },
+    {
+      "sujet": "RH-03",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Najat Belkadi"
+    },
+    {
+      "sujet": "RH-03",
+      "relation": "APPARTIENT_AU_DOMAINE",
+      "objet": "RH"
+    },
+    {
+      "sujet": "RH-03",
+      "relation": "RATTACHEE_A_DIRECTION",
+      "objet": "DRH"
+    },
+    {
+      "sujet": "RH-03",
+      "relation": "RATTACHEE_AU_PROJET",
+      "objet": "PRJ-SIRH-2024"
+    },
+    {
+      "sujet": "RH-03",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriRH"
+    },
+    {
+      "sujet": "RH-03",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriIAM"
+    },
+    {
+      "sujet": "RH-03",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Collaborateur candidat"
+    },
+    {
+      "sujet": "RH-03",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Manager actuel"
+    },
+    {
+      "sujet": "RH-03",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Manager d'accueil"
+    },
+    {
+      "sujet": "RH-03",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Recrutement et Mobilité"
+    },
+    {
+      "sujet": "RH-03",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Comité Mobilité (COMOB)"
+    },
+    {
+      "sujet": "RH-03",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Gouvernance des Accès"
+    },
+    {
+      "sujet": "RH-03",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable Recrutement et Mobilité"
+    },
+    {
+      "sujet": "RH-03",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable Gouvernance des Accès"
+    },
+    {
+      "sujet": "Tarik Bouazza",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Recrutement et Mobilité"
+    },
+    {
+      "sujet": "Amina Chraibi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directrice des Ressources Humaines"
+    },
+    {
+      "sujet": "Driss Lamrani",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Formation et Développement"
+    },
+    {
+      "sujet": "Meryem Alaoui",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Gouvernance des Accès"
+    },
+    {
+      "sujet": "Zineb Ouazzani",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Paie et Administration du Personnel"
+    },
+    {
+      "sujet": "Najat Belkadi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directrice Transformation, Processus et Organisation"
+    },
+    {
+      "sujet": "Sofia Mekouar",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Consultante Organisation"
+    },
+    {
+      "sujet": "Tarik Bouazza",
+      "relation": "MEMBRE_DE",
+      "objet": "DRH"
+    },
+    {
+      "sujet": "Amina Chraibi",
+      "relation": "MEMBRE_DE",
+      "objet": "DRH"
+    },
+    {
+      "sujet": "Driss Lamrani",
+      "relation": "MEMBRE_DE",
+      "objet": "DRH"
+    },
+    {
+      "sujet": "Meryem Alaoui",
+      "relation": "MEMBRE_DE",
+      "objet": "DSSI"
+    },
+    {
+      "sujet": "Zineb Ouazzani",
+      "relation": "MEMBRE_DE",
+      "objet": "DRH"
+    },
+    {
+      "sujet": "Najat Belkadi",
+      "relation": "MEMBRE_DE",
+      "objet": "DTPO"
+    },
+    {
+      "sujet": "RH-03",
+      "relation": "ALIMENTE",
+      "objet": "RH-05"
+    },
+    {
+      "sujet": "RH-03",
+      "relation": "ALIMENTE",
+      "objet": "SEC-01"
+    },
+    {
+      "sujet": "RH-03",
+      "relation": "DEPEND_DE",
+      "objet": "RH-01"
+    },
+    {
+      "sujet": "RH-03",
+      "relation": "COMPLETE",
+      "objet": "RH-01"
+    }
+  ],
+  "acteurs": [
+    {
+      "nom": "Tarik Bouazza",
+      "nature": "profil"
+    },
+    {
+      "nom": "Amina Chraibi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Driss Lamrani",
+      "nature": "profil"
+    },
+    {
+      "nom": "Meryem Alaoui",
+      "nature": "profil"
+    },
+    {
+      "nom": "Zineb Ouazzani",
+      "nature": "profil"
+    },
+    {
+      "nom": "Najat Belkadi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Sofia Mekouar",
+      "nature": "profil"
+    },
+    {
+      "nom": "Collaborateur candidat",
+      "nature": "poste"
+    },
+    {
+      "nom": "Manager actuel",
+      "nature": "poste"
+    },
+    {
+      "nom": "Manager d'accueil",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Recrutement et Mobilité",
+      "nature": "poste"
+    },
+    {
+      "nom": "Comité Mobilité (COMOB)",
+      "nature": "comité"
+    },
+    {
+      "nom": "Responsable Gouvernance des Accès",
+      "nature": "poste"
+    }
+  ],
+  "rejetees": []
+}

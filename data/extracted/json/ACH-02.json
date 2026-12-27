@@ -1,0 +1,240 @@
+{
+  "reference": "ACH-02",
+  "modele": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "relations": [
+    {
+      "sujet": "ACH-02",
+      "relation": "A_POUR_PROPRIETAIRE",
+      "objet": "Soukaina Bennani"
+    },
+    {
+      "sujet": "ACH-02",
+      "relation": "A_POUR_REDACTEUR",
+      "objet": "Ayoub Zerhouni"
+    },
+    {
+      "sujet": "ACH-02",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Soukaina Bennani"
+    },
+    {
+      "sujet": "ACH-02",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Mehdi Guessous"
+    },
+    {
+      "sujet": "ACH-02",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Yasmine Tahiri"
+    },
+    {
+      "sujet": "ACH-02",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Ilham Tazi"
+    },
+    {
+      "sujet": "ACH-02",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Rachid Mernissi"
+    },
+    {
+      "sujet": "ACH-02",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Mehdi Guessous"
+    },
+    {
+      "sujet": "ACH-02",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Kenza Hajji"
+    },
+    {
+      "sujet": "ACH-02",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Najat Belkadi"
+    },
+    {
+      "sujet": "ACH-02",
+      "relation": "RATTACHEE_A_DIRECTION",
+      "objet": "DAL"
+    },
+    {
+      "sujet": "ACH-02",
+      "relation": "APPARTIENT_AU_DOMAINE",
+      "objet": "ACH"
+    },
+    {
+      "sujet": "ACH-02",
+      "relation": "RATTACHEE_AU_PROJET",
+      "objet": "PRJ-P2P-2025"
+    },
+    {
+      "sujet": "ACH-02",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriAchats"
+    },
+    {
+      "sujet": "ACH-02",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Achats"
+    },
+    {
+      "sujet": "ACH-02",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Commission d'analyse"
+    },
+    {
+      "sujet": "ACH-02",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Comité des Achats (COMACH)"
+    },
+    {
+      "sujet": "ACH-02",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Juridique Contrats"
+    },
+    {
+      "sujet": "ACH-02",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable de la Sécurité des Systèmes d'Information"
+    },
+    {
+      "sujet": "ACH-02",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Conformité"
+    },
+    {
+      "sujet": "ACH-02",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Contrôle Permanent"
+    },
+    {
+      "sujet": "ACH-02",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable Conformité"
+    },
+    {
+      "sujet": "ACH-02",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable Conformité"
+    },
+    {
+      "sujet": "Soukaina Bennani",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Achats"
+    },
+    {
+      "sujet": "Ayoub Zerhouni",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Consultant Organisation"
+    },
+    {
+      "sujet": "Mehdi Guessous",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directeur Achats et Logistique"
+    },
+    {
+      "sujet": "Yasmine Tahiri",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Juridique Contrats"
+    },
+    {
+      "sujet": "Ilham Tazi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "RSSI"
+    },
+    {
+      "sujet": "Rachid Mernissi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Contrôle de Gestion"
+    },
+    {
+      "sujet": "Kenza Hajji",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Conformité"
+    },
+    {
+      "sujet": "Najat Belkadi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directrice Transformation, Processus et Organisation"
+    },
+    {
+      "sujet": "ACH-02",
+      "relation": "DEPEND_DE",
+      "objet": "ACH-01"
+    },
+    {
+      "sujet": "ACH-02",
+      "relation": "ALIMENTE",
+      "objet": "ACH-03"
+    },
+    {
+      "sujet": "ACH-02",
+      "relation": "ALIMENTE",
+      "objet": "ACH-05"
+    },
+    {
+      "sujet": "ACH-02",
+      "relation": "COMPLETE",
+      "objet": "SEC-06"
+    }
+  ],
+  "acteurs": [
+    {
+      "nom": "Soukaina Bennani",
+      "nature": "profil"
+    },
+    {
+      "nom": "Ayoub Zerhouni",
+      "nature": "profil"
+    },
+    {
+      "nom": "Mehdi Guessous",
+      "nature": "profil"
+    },
+    {
+      "nom": "Yasmine Tahiri",
+      "nature": "profil"
+    },
+    {
+      "nom": "Ilham Tazi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Rachid Mernissi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Kenza Hajji",
+      "nature": "profil"
+    },
+    {
+      "nom": "Najat Belkadi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Responsable Achats",
+      "nature": "poste"
+    },
+    {
+      "nom": "Commission d'analyse",
+      "nature": "équipe"
+    },
+    {
+      "nom": "Comité des Achats (COMACH)",
+      "nature": "comité"
+    },
+    {
+      "nom": "Responsable Juridique Contrats",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable de la Sécurité des Systèmes d'Information",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Conformité",
+      "nature": "poste"
+    }
+  ],
+  "rejetees": []
+}

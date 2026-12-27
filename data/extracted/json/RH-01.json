@@ -1,0 +1,260 @@
+{
+  "reference": "RH-01",
+  "modele": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "relations": [
+    {
+      "sujet": "RH-01",
+      "relation": "A_POUR_PROPRIETAIRE",
+      "objet": "Tarik Bouazza"
+    },
+    {
+      "sujet": "RH-01",
+      "relation": "A_POUR_REDACTEUR",
+      "objet": "Sofia Mekouar"
+    },
+    {
+      "sujet": "RH-01",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Tarik Bouazza"
+    },
+    {
+      "sujet": "RH-01",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Amina Chraibi"
+    },
+    {
+      "sujet": "RH-01",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Zineb Ouazzani"
+    },
+    {
+      "sujet": "RH-01",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Kenza Hajji"
+    },
+    {
+      "sujet": "RH-01",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Rachid Mernissi"
+    },
+    {
+      "sujet": "RH-01",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Amina Chraibi"
+    },
+    {
+      "sujet": "RH-01",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Laila Skalli"
+    },
+    {
+      "sujet": "RH-01",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Najat Belkadi"
+    },
+    {
+      "sujet": "RH-01",
+      "relation": "RATTACHEE_A_DIRECTION",
+      "objet": "DRH"
+    },
+    {
+      "sujet": "RH-01",
+      "relation": "APPARTIENT_AU_DOMAINE",
+      "objet": "RH"
+    },
+    {
+      "sujet": "RH-01",
+      "relation": "RATTACHEE_AU_PROJET",
+      "objet": "PRJ-SIRH-2024"
+    },
+    {
+      "sujet": "RH-01",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriRH"
+    },
+    {
+      "sujet": "RH-01",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriBudget"
+    },
+    {
+      "sujet": "RH-01",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Manager demandeur"
+    },
+    {
+      "sujet": "RH-01",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Recrutement et Mobilité"
+    },
+    {
+      "sujet": "RH-01",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Contrôle de Gestion"
+    },
+    {
+      "sujet": "RH-01",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Directrice des Ressources Humaines"
+    },
+    {
+      "sujet": "RH-01",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Conformité"
+    },
+    {
+      "sujet": "RH-01",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Paie et Administration du Personnel"
+    },
+    {
+      "sujet": "RH-01",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable Contrôle de Gestion"
+    },
+    {
+      "sujet": "RH-01",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable Conformité"
+    },
+    {
+      "sujet": "RH-01",
+      "relation": "COMPLETE",
+      "objet": "RH-02"
+    },
+    {
+      "sujet": "RH-01",
+      "relation": "DEPEND_DE",
+      "objet": "FIN-03"
+    },
+    {
+      "sujet": "RH-01",
+      "relation": "ALIMENTE",
+      "objet": "RH-02"
+    },
+    {
+      "sujet": "Tarik Bouazza",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Recrutement et Mobilité"
+    },
+    {
+      "sujet": "Amina Chraibi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directrice des Ressources Humaines"
+    },
+    {
+      "sujet": "Zineb Ouazzani",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Paie et Administration du Personnel"
+    },
+    {
+      "sujet": "Kenza Hajji",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Conformité"
+    },
+    {
+      "sujet": "Rachid Mernissi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Contrôle de Gestion"
+    },
+    {
+      "sujet": "Tarik Bouazza",
+      "relation": "MEMBRE_DE",
+      "objet": "DRH"
+    },
+    {
+      "sujet": "Amina Chraibi",
+      "relation": "MEMBRE_DE",
+      "objet": "DRH"
+    },
+    {
+      "sujet": "Zineb Ouazzani",
+      "relation": "MEMBRE_DE",
+      "objet": "DRH"
+    },
+    {
+      "sujet": "Kenza Hajji",
+      "relation": "MEMBRE_DE",
+      "objet": "CONF"
+    },
+    {
+      "sujet": "Rachid Mernissi",
+      "relation": "MEMBRE_DE",
+      "objet": "DF"
+    },
+    {
+      "sujet": "Laila Skalli",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directrice Financière"
+    },
+    {
+      "sujet": "Najat Belkadi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directrice Transformation, Processus et Organisation"
+    },
+    {
+      "sujet": "Sofia Mekouar",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Consultante Organisation"
+    }
+  ],
+  "acteurs": [
+    {
+      "nom": "Tarik Bouazza",
+      "nature": "profil"
+    },
+    {
+      "nom": "Sofia Mekouar",
+      "nature": "profil"
+    },
+    {
+      "nom": "Amina Chraibi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Zineb Ouazzani",
+      "nature": "profil"
+    },
+    {
+      "nom": "Kenza Hajji",
+      "nature": "profil"
+    },
+    {
+      "nom": "Rachid Mernissi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Laila Skalli",
+      "nature": "profil"
+    },
+    {
+      "nom": "Najat Belkadi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Manager demandeur",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Recrutement et Mobilité",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Contrôle de Gestion",
+      "nature": "poste"
+    },
+    {
+      "nom": "Directrice des Ressources Humaines",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Conformité",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Paie et Administration du Personnel",
+      "nature": "poste"
+    }
+  ],
+  "rejetees": []
+}

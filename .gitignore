@@ -10,6 +10,8 @@ __pycache__/
 # Résultats générés (reproductibles avec les scripts)
 data/extracted/*
 !data/extracted/.gitkeep
+!data/extracted/json/
+data/extracted/json/*_brut.txt
 
 # Documents réels de l'employeur : ne jamais les versionner
 data/confidentiel/

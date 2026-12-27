@@ -1,0 +1,252 @@
+{
+  "reference": "IT-03",
+  "modele": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "relations": [
+    {
+      "sujet": "IT-03",
+      "relation": "A_POUR_PROPRIETAIRE",
+      "objet": "Salma El Fassi"
+    },
+    {
+      "sujet": "IT-03",
+      "relation": "A_POUR_REDACTEUR",
+      "objet": "Ayoub Zerhouni"
+    },
+    {
+      "sujet": "IT-03",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Salma El Fassi"
+    },
+    {
+      "sujet": "IT-03",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Hamza Lahlou"
+    },
+    {
+      "sujet": "IT-03",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Zineb Ouazzani"
+    },
+    {
+      "sujet": "IT-03",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Meryem Alaoui"
+    },
+    {
+      "sujet": "IT-03",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Karim Benjelloun"
+    },
+    {
+      "sujet": "IT-03",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Najat Belkadi"
+    },
+    {
+      "sujet": "IT-03",
+      "relation": "RATTACHEE_A_DIRECTION",
+      "objet": "DSI"
+    },
+    {
+      "sujet": "IT-03",
+      "relation": "APPARTIENT_AU_DOMAINE",
+      "objet": "IT"
+    },
+    {
+      "sujet": "IT-03",
+      "relation": "RATTACHEE_AU_PROJET",
+      "objet": "PRJ-ITSM-2025"
+    },
+    {
+      "sujet": "IT-03",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriDesk"
+    },
+    {
+      "sujet": "IT-03",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriCMDB"
+    },
+    {
+      "sujet": "IT-03",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Demandeur"
+    },
+    {
+      "sujet": "IT-03",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable hiérarchique du demandeur"
+    },
+    {
+      "sujet": "IT-03",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Service Desk"
+    },
+    {
+      "sujet": "IT-03",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Chef de service Parc et Poste de travail"
+    },
+    {
+      "sujet": "IT-03",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Exploitation et Support"
+    },
+    {
+      "sujet": "IT-03",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable Exploitation et Support"
+    },
+    {
+      "sujet": "IT-03",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Chef de service Parc et Poste de travail"
+    },
+    {
+      "sujet": "IT-03",
+      "relation": "ALIMENTE",
+      "objet": "SEC-01"
+    },
+    {
+      "sujet": "IT-03",
+      "relation": "ALIMENTE",
+      "objet": "IT-06"
+    },
+    {
+      "sujet": "IT-03",
+      "relation": "ALIMENTE",
+      "objet": "ACH-01"
+    },
+    {
+      "sujet": "IT-03",
+      "relation": "DEPEND_DE",
+      "objet": "RH-02"
+    },
+    {
+      "sujet": "IT-03",
+      "relation": "COMPLETE",
+      "objet": "IT-01"
+    },
+    {
+      "sujet": "Salma El Fassi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Exploitation et Support"
+    },
+    {
+      "sujet": "Ayoub Zerhouni",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Consultant Organisation"
+    },
+    {
+      "sujet": "Hamza Lahlou",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Chef de service Parc et Poste de travail"
+    },
+    {
+      "sujet": "Zineb Ouazzani",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Paie et Administration du Personnel"
+    },
+    {
+      "sujet": "Meryem Alaoui",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Gouvernance des Accès"
+    },
+    {
+      "sujet": "Karim Benjelloun",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directeur des Systèmes d'Information"
+    },
+    {
+      "sujet": "Najat Belkadi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directrice Transformation, Processus et Organisation"
+    },
+    {
+      "sujet": "Salma El Fassi",
+      "relation": "MEMBRE_DE",
+      "objet": "DSI"
+    },
+    {
+      "sujet": "Ayoub Zerhouni",
+      "relation": "MEMBRE_DE",
+      "objet": "DTPO"
+    },
+    {
+      "sujet": "Hamza Lahlou",
+      "relation": "MEMBRE_DE",
+      "objet": "DSI"
+    },
+    {
+      "sujet": "Zineb Ouazzani",
+      "relation": "MEMBRE_DE",
+      "objet": "DRH"
+    },
+    {
+      "sujet": "Meryem Alaoui",
+      "relation": "MEMBRE_DE",
+      "objet": "DSSI"
+    },
+    {
+      "sujet": "Karim Benjelloun",
+      "relation": "MEMBRE_DE",
+      "objet": "DSI"
+    },
+    {
+      "sujet": "Najat Belkadi",
+      "relation": "MEMBRE_DE",
+      "objet": "DTPO"
+    }
+  ],
+  "acteurs": [
+    {
+      "nom": "Demandeur",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable hiérarchique du demandeur",
+      "nature": "poste"
+    },
+    {
+      "nom": "Service Desk",
+      "nature": "équipe"
+    },
+    {
+      "nom": "Chef de service Parc et Poste de travail",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Exploitation et Support",
+      "nature": "poste"
+    },
+    {
+      "nom": "Ayoub Zerhouni",
+      "nature": "profil"
+    },
+    {
+      "nom": "Salma El Fassi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Hamza Lahlou",
+      "nature": "profil"
+    },
+    {
+      "nom": "Zineb Ouazzani",
+      "nature": "profil"
+    },
+    {
+      "nom": "Meryem Alaoui",
+      "nature": "profil"
+    },
+    {
+      "nom": "Karim Benjelloun",
+      "nature": "profil"
+    },
+    {
+      "nom": "Najat Belkadi",
+      "nature": "profil"
+    }
+  ],
+  "rejetees": []
+}

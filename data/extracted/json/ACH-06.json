@@ -1,0 +1,256 @@
+{
+  "reference": "ACH-06",
+  "modele": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "relations": [
+    {
+      "sujet": "ACH-06",
+      "relation": "A_POUR_PROPRIETAIRE",
+      "objet": "Anass Idrissi"
+    },
+    {
+      "sujet": "ACH-06",
+      "relation": "A_POUR_REDACTEUR",
+      "objet": "Ayoub Zerhouni"
+    },
+    {
+      "sujet": "ACH-06",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Anass Idrissi"
+    },
+    {
+      "sujet": "ACH-06",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Omar Kettani"
+    },
+    {
+      "sujet": "ACH-06",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Hamza Lahlou"
+    },
+    {
+      "sujet": "ACH-06",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Laila Skalli"
+    },
+    {
+      "sujet": "ACH-06",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Mehdi Guessous"
+    },
+    {
+      "sujet": "ACH-06",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Laila Skalli"
+    },
+    {
+      "sujet": "ACH-06",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Najat Belkadi"
+    },
+    {
+      "sujet": "ACH-06",
+      "relation": "RATTACHEE_A_DIRECTION",
+      "objet": "DAL"
+    },
+    {
+      "sujet": "ACH-06",
+      "relation": "APPARTIENT_AU_DOMAINE",
+      "objet": "ACH"
+    },
+    {
+      "sujet": "ACH-06",
+      "relation": "RATTACHEE_AU_PROJET",
+      "objet": "PRJ-P2P-2025"
+    },
+    {
+      "sujet": "ACH-06",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriAchats"
+    },
+    {
+      "sujet": "ACH-06",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriCMDB"
+    },
+    {
+      "sujet": "ACH-06",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriCompta"
+    },
+    {
+      "sujet": "ACH-06",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Logistique et Moyens Généraux"
+    },
+    {
+      "sujet": "ACH-06",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Comptabilité Générale"
+    },
+    {
+      "sujet": "ACH-06",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Détenteur du bien"
+    },
+    {
+      "sujet": "ACH-06",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Chef de service Parc et Poste de travail"
+    },
+    {
+      "sujet": "ACH-06",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Directrice Financière"
+    },
+    {
+      "sujet": "ACH-06",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable Comptabilité Générale"
+    },
+    {
+      "sujet": "ACH-06",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable Logistique et Moyens Généraux"
+    },
+    {
+      "sujet": "ACH-06",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Contrôle Permanent"
+    },
+    {
+      "sujet": "ACH-06",
+      "relation": "DEPEND_DE",
+      "objet": "ACH-03"
+    },
+    {
+      "sujet": "ACH-06",
+      "relation": "ALIMENTE",
+      "objet": "FIN-02"
+    },
+    {
+      "sujet": "Anass Idrissi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Logistique et Moyens Généraux"
+    },
+    {
+      "sujet": "Ayoub Zerhouni",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Consultant Organisation"
+    },
+    {
+      "sujet": "Omar Kettani",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Comptabilité Générale"
+    },
+    {
+      "sujet": "Hamza Lahlou",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Chef de service Parc et Poste de travail"
+    },
+    {
+      "sujet": "Laila Skalli",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directrice Financière"
+    },
+    {
+      "sujet": "Mehdi Guessous",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directeur Achats et Logistique"
+    },
+    {
+      "sujet": "Najat Belkadi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directrice Transformation, Processus et Organisation"
+    },
+    {
+      "sujet": "Anass Idrissi",
+      "relation": "MEMBRE_DE",
+      "objet": "DAL"
+    },
+    {
+      "sujet": "Ayoub Zerhouni",
+      "relation": "MEMBRE_DE",
+      "objet": "DTPO"
+    },
+    {
+      "sujet": "Omar Kettani",
+      "relation": "MEMBRE_DE",
+      "objet": "DF"
+    },
+    {
+      "sujet": "Hamza Lahlou",
+      "relation": "MEMBRE_DE",
+      "objet": "DSI"
+    },
+    {
+      "sujet": "Laila Skalli",
+      "relation": "MEMBRE_DE",
+      "objet": "DF"
+    },
+    {
+      "sujet": "Mehdi Guessous",
+      "relation": "MEMBRE_DE",
+      "objet": "DAL"
+    },
+    {
+      "sujet": "Najat Belkadi",
+      "relation": "MEMBRE_DE",
+      "objet": "DTPO"
+    }
+  ],
+  "acteurs": [
+    {
+      "nom": "Anass Idrissi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Ayoub Zerhouni",
+      "nature": "profil"
+    },
+    {
+      "nom": "Omar Kettani",
+      "nature": "profil"
+    },
+    {
+      "nom": "Hamza Lahlou",
+      "nature": "profil"
+    },
+    {
+      "nom": "Laila Skalli",
+      "nature": "profil"
+    },
+    {
+      "nom": "Mehdi Guessous",
+      "nature": "profil"
+    },
+    {
+      "nom": "Najat Belkadi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Responsable Logistique et Moyens Généraux",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Comptabilité Générale",
+      "nature": "poste"
+    },
+    {
+      "nom": "Détenteur du bien",
+      "nature": "profil"
+    },
+    {
+      "nom": "Chef de service Parc et Poste de travail",
+      "nature": "poste"
+    },
+    {
+      "nom": "Directrice Financière",
+      "nature": "poste"
+    },
+    {
+      "nom": "Contrôle Permanent",
+      "nature": "équipe"
+    }
+  ],
+  "rejetees": []
+}

@@ -1,0 +1,229 @@
+{
+  "reference": "ACH-05",
+  "modele": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "relations": [
+    {
+      "sujet": "ACH-05",
+      "relation": "A_POUR_PROPRIETAIRE",
+      "objet": "Mehdi Guessous"
+    },
+    {
+      "sujet": "ACH-05",
+      "relation": "A_POUR_REDACTEUR",
+      "objet": "Sofia Mekouar"
+    },
+    {
+      "sujet": "ACH-05",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Mehdi Guessous"
+    },
+    {
+      "sujet": "ACH-05",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Soukaina Bennani"
+    },
+    {
+      "sujet": "ACH-05",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Yasmine Tahiri"
+    },
+    {
+      "sujet": "ACH-05",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Ilham Tazi"
+    },
+    {
+      "sujet": "ACH-05",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Kenza Hajji"
+    },
+    {
+      "sujet": "ACH-05",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Laila Skalli"
+    },
+    {
+      "sujet": "ACH-05",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Kenza Hajji"
+    },
+    {
+      "sujet": "ACH-05",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Najat Belkadi"
+    },
+    {
+      "sujet": "ACH-05",
+      "relation": "RATTACHEE_A_DIRECTION",
+      "objet": "DAL"
+    },
+    {
+      "sujet": "ACH-05",
+      "relation": "APPARTIENT_AU_DOMAINE",
+      "objet": "ACH"
+    },
+    {
+      "sujet": "ACH-05",
+      "relation": "RATTACHEE_AU_PROJET",
+      "objet": "PRJ-P2P-2025"
+    },
+    {
+      "sujet": "ACH-05",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriAchats"
+    },
+    {
+      "sujet": "ACH-05",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriDoc"
+    },
+    {
+      "sujet": "ACH-05",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Achats"
+    },
+    {
+      "sujet": "ACH-05",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Juridique Contrats"
+    },
+    {
+      "sujet": "ACH-05",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable de la Sécurité des Systèmes d'Information"
+    },
+    {
+      "sujet": "ACH-05",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Conformité"
+    },
+    {
+      "sujet": "ACH-05",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Directeur Achats et Logistique"
+    },
+    {
+      "sujet": "ACH-05",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Directrice Financière"
+    },
+    {
+      "sujet": "ACH-05",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Gestionnaire du contrat"
+    },
+    {
+      "sujet": "ACH-05",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable Achats"
+    },
+    {
+      "sujet": "ACH-05",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable de la Sécurité des Systèmes d'Information"
+    },
+    {
+      "sujet": "ACH-05",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Contrôle Permanent"
+    },
+    {
+      "sujet": "ACH-05",
+      "relation": "COMPLETE",
+      "objet": "FIN-01"
+    },
+    {
+      "sujet": "ACH-05",
+      "relation": "DEPEND_DE",
+      "objet": "ACH-02"
+    },
+    {
+      "sujet": "ACH-05",
+      "relation": "ALIMENTE",
+      "objet": "SEC-06"
+    },
+    {
+      "sujet": "Mehdi Guessous",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directeur Achats et Logistique"
+    },
+    {
+      "sujet": "Sofia Mekouar",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Consultante Organisation"
+    },
+    {
+      "sujet": "Mehdi Guessous",
+      "relation": "MEMBRE_DE",
+      "objet": "DAL"
+    },
+    {
+      "sujet": "Sofia Mekouar",
+      "relation": "MEMBRE_DE",
+      "objet": "DTPO"
+    }
+  ],
+  "acteurs": [
+    {
+      "nom": "Mehdi Guessous",
+      "nature": "profil"
+    },
+    {
+      "nom": "Sofia Mekouar",
+      "nature": "profil"
+    },
+    {
+      "nom": "Soukaina Bennani",
+      "nature": "profil"
+    },
+    {
+      "nom": "Yasmine Tahiri",
+      "nature": "profil"
+    },
+    {
+      "nom": "Ilham Tazi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Kenza Hajji",
+      "nature": "profil"
+    },
+    {
+      "nom": "Laila Skalli",
+      "nature": "profil"
+    },
+    {
+      "nom": "Najat Belkadi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Responsable Achats",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Juridique Contrats",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable de la Sécurité des Systèmes d'Information",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Conformité",
+      "nature": "poste"
+    },
+    {
+      "nom": "Directeur Achats et Logistique",
+      "nature": "poste"
+    },
+    {
+      "nom": "Directrice Financière",
+      "nature": "poste"
+    },
+    {
+      "nom": "Gestionnaire du contrat",
+      "nature": "poste"
+    }
+  ],
+  "rejetees": []
+}

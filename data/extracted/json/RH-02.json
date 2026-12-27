@@ -1,0 +1,275 @@
+{
+  "reference": "RH-02",
+  "modele": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "relations": [
+    {
+      "sujet": "RH-02",
+      "relation": "A_POUR_PROPRIETAIRE",
+      "objet": "Tarik Bouazza"
+    },
+    {
+      "sujet": "RH-02",
+      "relation": "A_POUR_REDACTEUR",
+      "objet": "Ayoub Zerhouni"
+    },
+    {
+      "sujet": "RH-02",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Tarik Bouazza"
+    },
+    {
+      "sujet": "RH-02",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Zineb Ouazzani"
+    },
+    {
+      "sujet": "RH-02",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Salma El Fassi"
+    },
+    {
+      "sujet": "RH-02",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Meryem Alaoui"
+    },
+    {
+      "sujet": "RH-02",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Driss Lamrani"
+    },
+    {
+      "sujet": "RH-02",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Amina Chraibi"
+    },
+    {
+      "sujet": "RH-02",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Karim Benjelloun"
+    },
+    {
+      "sujet": "RH-02",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Najat Belkadi"
+    },
+    {
+      "sujet": "RH-02",
+      "relation": "RATTACHEE_A_DIRECTION",
+      "objet": "DRH"
+    },
+    {
+      "sujet": "RH-02",
+      "relation": "APPARTIENT_AU_DOMAINE",
+      "objet": "RH"
+    },
+    {
+      "sujet": "RH-02",
+      "relation": "RATTACHEE_AU_PROJET",
+      "objet": "PRJ-SIRH-2024"
+    },
+    {
+      "sujet": "RH-02",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriRH"
+    },
+    {
+      "sujet": "RH-02",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriDesk"
+    },
+    {
+      "sujet": "RH-02",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OrilAM"
+    },
+    {
+      "sujet": "RH-02",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriCMDB"
+    },
+    {
+      "sujet": "RH-02",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Recrutement et Mobilité"
+    },
+    {
+      "sujet": "RH-02",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Manager du nouvel arrivant"
+    },
+    {
+      "sujet": "RH-02",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Paie et Administration du Personnel"
+    },
+    {
+      "sujet": "RH-02",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Service Desk"
+    },
+    {
+      "sujet": "RH-02",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Gouvernance des Accès"
+    },
+    {
+      "sujet": "RH-02",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Formation et Développement"
+    },
+    {
+      "sujet": "RH-02",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable Recrutement"
+    },
+    {
+      "sujet": "RH-02",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable Paie et Administration du Personnel"
+    },
+    {
+      "sujet": "RH-02",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable Formation et Développement"
+    },
+    {
+      "sujet": "RH-02",
+      "relation": "ALIMENTE",
+      "objet": "IT-03"
+    },
+    {
+      "sujet": "RH-02",
+      "relation": "ALIMENTE",
+      "objet": "SEC-01"
+    },
+    {
+      "sujet": "RH-02",
+      "relation": "ALIMENTE",
+      "objet": "RH-05"
+    },
+    {
+      "sujet": "RH-02",
+      "relation": "DEPEND_DE",
+      "objet": "RH-01"
+    },
+    {
+      "sujet": "RH-02",
+      "relation": "COMPLETE",
+      "objet": "SEC-06"
+    },
+    {
+      "sujet": "Ayoub Zerhouni",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Consultant Organisation"
+    },
+    {
+      "sujet": "Tarik Bouazza",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Recrutement et Mobilité"
+    },
+    {
+      "sujet": "Zineb Ouazzani",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Paie et Administration du Personnel"
+    },
+    {
+      "sujet": "Salma El Fassi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Exploitation et Support"
+    },
+    {
+      "sujet": "Meryem Alaoui",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Gouvernance des DSSI"
+    },
+    {
+      "sujet": "Driss Lamrani",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Formation et Développement"
+    },
+    {
+      "sujet": "Amina Chraibi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directrice des Ressources Humaines"
+    },
+    {
+      "sujet": "Karim Benjelloun",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directeur des Systèmes d'Information"
+    },
+    {
+      "sujet": "Najat Belkadi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directrice Transformation, Processus et Organisation"
+    },
+    {
+      "sujet": "Tarik Bouazza",
+      "relation": "MEMBRE_DE",
+      "objet": "DRH"
+    },
+    {
+      "sujet": "Salma El Fassi",
+      "relation": "MEMBRE_DE",
+      "objet": "DSI"
+    },
+    {
+      "sujet": "Meryem Alaoui",
+      "relation": "MEMBRE_DE",
+      "objet": "DSSI"
+    },
+    {
+      "sujet": "Amina Chraibi",
+      "relation": "MEMBRE_DE",
+      "objet": "DRH"
+    },
+    {
+      "sujet": "Karim Benjelloun",
+      "relation": "MEMBRE_DE",
+      "objet": "DSI"
+    },
+    {
+      "sujet": "Najat Belkadi",
+      "relation": "MEMBRE_DE",
+      "objet": "DTPO"
+    }
+  ],
+  "acteurs": [
+    {
+      "nom": "Ayoub Zerhouni",
+      "nature": "profil"
+    },
+    {
+      "nom": "Tarik Bouazza",
+      "nature": "poste"
+    },
+    {
+      "nom": "Zineb Ouazzani",
+      "nature": "poste"
+    },
+    {
+      "nom": "Salma El Fassi",
+      "nature": "poste"
+    },
+    {
+      "nom": "Meryem Alaoui",
+      "nature": "poste"
+    },
+    {
+      "nom": "Driss Lamrani",
+      "nature": "poste"
+    },
+    {
+      "nom": "Amina Chraibi",
+      "nature": "poste"
+    },
+    {
+      "nom": "Karim Benjelloun",
+      "nature": "poste"
+    },
+    {
+      "nom": "Najat Belkadi",
+      "nature": "poste"
+    }
+  ],
+  "rejetees": []
+}

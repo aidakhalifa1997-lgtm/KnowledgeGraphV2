@@ -1,0 +1,217 @@
+{
+  "reference": "FIN-05",
+  "modele": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "relations": [
+    {
+      "sujet": "FIN-05",
+      "relation": "A_POUR_PROPRIETAIRE",
+      "objet": "Laila Skalli"
+    },
+    {
+      "sujet": "FIN-05",
+      "relation": "A_POUR_REDACTEUR",
+      "objet": "Sofia Mekouar"
+    },
+    {
+      "sujet": "FIN-05",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Laila Skalli"
+    },
+    {
+      "sujet": "FIN-05",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Hind Zniber"
+    },
+    {
+      "sujet": "FIN-05",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Rachid Mernissi"
+    },
+    {
+      "sujet": "FIN-05",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Omar Kettani"
+    },
+    {
+      "sujet": "FIN-05",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Laila Skalli"
+    },
+    {
+      "sujet": "FIN-05",
+      "relation": "RATTACHEE_A_DIRECTION",
+      "objet": "DF"
+    },
+    {
+      "sujet": "FIN-05",
+      "relation": "APPARTIENT_AU_DOMAINE",
+      "objet": "FIN"
+    },
+    {
+      "sujet": "FIN-05",
+      "relation": "RATTACHEE_AU_PROJET",
+      "objet": "PRJ-PILOTAGE-2026"
+    },
+    {
+      "sujet": "FIN-05",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriTreso"
+    },
+    {
+      "sujet": "FIN-05",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Trésorerie"
+    },
+    {
+      "sujet": "FIN-05",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Directrice Financière"
+    },
+    {
+      "sujet": "FIN-05",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Comptabilité Fournisseurs"
+    },
+    {
+      "sujet": "FIN-05",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Contrôle de Gestion"
+    },
+    {
+      "sujet": "FIN-05",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Risques Opérationnels"
+    },
+    {
+      "sujet": "FIN-05",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Contrôle Permanent"
+    },
+    {
+      "sujet": "FIN-05",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Directrice Financière"
+    },
+    {
+      "sujet": "FIN-05",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable Contrôle de Gestion"
+    },
+    {
+      "sujet": "FIN-05",
+      "relation": "ALIMENTE",
+      "objet": "FIN-01"
+    },
+    {
+      "sujet": "FIN-05",
+      "relation": "ALIMENTE",
+      "objet": "FIN-03"
+    },
+    {
+      "sujet": "FIN-05",
+      "relation": "ALIMENTE",
+      "objet": "FIN-04"
+    },
+    {
+      "sujet": "FIN-05",
+      "relation": "ALIMENTE",
+      "objet": "FIN-06"
+    },
+    {
+      "sujet": "FIN-05",
+      "relation": "DEPEND_DE",
+      "objet": "FIN-02"
+    },
+    {
+      "sujet": "Laila Skalli",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directrice Financière"
+    },
+    {
+      "sujet": "Hind Zniber",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Comptabilité Fournisseurs"
+    },
+    {
+      "sujet": "Rachid Mernissi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Contrôle de Gestion"
+    },
+    {
+      "sujet": "Omar Kettani",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Comptabilité Générale"
+    },
+    {
+      "sujet": "Laila Skalli",
+      "relation": "MEMBRE_DE",
+      "objet": "DF"
+    },
+    {
+      "sujet": "Jalil Benkirane",
+      "relation": "MEMBRE_DE",
+      "objet": "DR"
+    },
+    {
+      "sujet": "Najat Belkadi",
+      "relation": "MEMBRE_DE",
+      "objet": "DTPO"
+    },
+    {
+      "sujet": "FIN-05",
+      "relation": "COMPLETE",
+      "objet": "FIN-02"
+    }
+  ],
+  "acteurs": [
+    {
+      "nom": "Laila Skalli",
+      "nature": "profil"
+    },
+    {
+      "nom": "Sofia Mekouar",
+      "nature": "profil"
+    },
+    {
+      "nom": "Hind Zniber",
+      "nature": "profil"
+    },
+    {
+      "nom": "Rachid Mernissi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Omar Kettani",
+      "nature": "profil"
+    },
+    {
+      "nom": "Jalil Benkirane",
+      "nature": "profil"
+    },
+    {
+      "nom": "Najat Belkadi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Trésorerie",
+      "nature": "équipe"
+    },
+    {
+      "nom": "Directrice Financière",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Comptabilité Fournisseurs",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Contrôle de Gestion",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Risques Opérationnels",
+      "nature": "poste"
+    }
+  ],
+  "rejetees": []
+}

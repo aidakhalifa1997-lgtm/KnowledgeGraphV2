@@ -1,0 +1,232 @@
+{
+  "reference": "SEC-04",
+  "modele": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "relations": [
+    {
+      "sujet": "SEC-04",
+      "relation": "A_POUR_PROPRIETAIRE",
+      "objet": "Reda Cherkaoui"
+    },
+    {
+      "sujet": "SEC-04",
+      "relation": "A_POUR_REDACTEUR",
+      "objet": "Ayoub Zerhouni"
+    },
+    {
+      "sujet": "SEC-04",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Reda Cherkaoui"
+    },
+    {
+      "sujet": "SEC-04",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Ilham Tazi"
+    },
+    {
+      "sujet": "SEC-04",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Nadia Berrada"
+    },
+    {
+      "sujet": "SEC-04",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Youssef Amrani"
+    },
+    {
+      "sujet": "SEC-04",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Ilham Tazi"
+    },
+    {
+      "sujet": "SEC-04",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Karim Benjelloun"
+    },
+    {
+      "sujet": "SEC-04",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Najat Belkadi"
+    },
+    {
+      "sujet": "SEC-04",
+      "relation": "RATTACHEE_A_DIRECTION",
+      "objet": "DSSI"
+    },
+    {
+      "sujet": "SEC-04",
+      "relation": "RATTACHEE_A_DIRECTION",
+      "objet": "DSI"
+    },
+    {
+      "sujet": "SEC-04",
+      "relation": "RATTACHEE_A_DIRECTION",
+      "objet": "DTPO"
+    },
+    {
+      "sujet": "SEC-04",
+      "relation": "APPARTIENT_AU_DOMAINE",
+      "objet": "SEC"
+    },
+    {
+      "sujet": "SEC-04",
+      "relation": "RATTACHEE_AU_PROJET",
+      "objet": "PRJ-SOC-2025"
+    },
+    {
+      "sujet": "SEC-04",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriVuln"
+    },
+    {
+      "sujet": "SEC-04",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriCMDB"
+    },
+    {
+      "sujet": "SEC-04",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriDesk"
+    },
+    {
+      "sujet": "SEC-04",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable des Opérations de Sécurité"
+    },
+    {
+      "sujet": "SEC-04",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Propriétaire de l'actif"
+    },
+    {
+      "sujet": "SEC-04",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Infrastructures et Cloud"
+    },
+    {
+      "sujet": "SEC-04",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Études et Développement"
+    },
+    {
+      "sujet": "SEC-04",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable de la Sécurité des Systèmes d'Information"
+    },
+    {
+      "sujet": "Reda Cherkaoui",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable des Opérations de Sécurité"
+    },
+    {
+      "sujet": "Ayoub Zerhouni",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Consultant Organisation"
+    },
+    {
+      "sujet": "Ilham Tazi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable de la Sécurité des Systèmes d'Information"
+    },
+    {
+      "sujet": "Nadia Berrada",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Infrastructures et Cloud"
+    },
+    {
+      "sujet": "Youssef Amrani",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Études et Développement"
+    },
+    {
+      "sujet": "SEC-04",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable des Opérations de Sécurité"
+    },
+    {
+      "sujet": "SEC-04",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable de la Sécurité des Systèmes d'Information"
+    },
+    {
+      "sujet": "SEC-04",
+      "relation": "ALIMENTE",
+      "objet": "IT-02"
+    },
+    {
+      "sujet": "SEC-04",
+      "relation": "ALIMENTE",
+      "objet": "IT-05"
+    },
+    {
+      "sujet": "SEC-04",
+      "relation": "DEPEND_DE",
+      "objet": "SEC-03"
+    },
+    {
+      "sujet": "SEC-04",
+      "relation": "COMPLETE",
+      "objet": "SEC-03"
+    },
+    {
+      "sujet": "SEC-04",
+      "relation": "COMPLETE",
+      "objet": "IT-02"
+    },
+    {
+      "sujet": "SEC-04",
+      "relation": "COMPLETE",
+      "objet": "IT-05"
+    }
+  ],
+  "acteurs": [
+    {
+      "nom": "Reda Cherkaoui",
+      "nature": "profil"
+    },
+    {
+      "nom": "Ayoub Zerhouni",
+      "nature": "profil"
+    },
+    {
+      "nom": "Ilham Tazi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Nadia Berrada",
+      "nature": "profil"
+    },
+    {
+      "nom": "Youssef Amrani",
+      "nature": "profil"
+    },
+    {
+      "nom": "Karim Benjelloun",
+      "nature": "profil"
+    },
+    {
+      "nom": "Najat Belkadi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Responsable des Opérations de Sécurité",
+      "nature": "poste"
+    },
+    {
+      "nom": "Propriétaire de l'actif",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Infrastructures et Cloud",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Études et Développement",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable de la Sécurité des Systèmes d'Information",
+      "nature": "poste"
+    }
+  ],
+  "rejetees": []
+}

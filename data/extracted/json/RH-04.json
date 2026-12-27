@@ -1,0 +1,251 @@
+{
+  "reference": "RH-04",
+  "modele": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "relations": [
+    {
+      "sujet": "RH-04",
+      "relation": "A_POUR_PROPRIETAIRE",
+      "objet": "Zineb Ouazzani"
+    },
+    {
+      "sujet": "RH-04",
+      "relation": "A_POUR_REDACTEUR",
+      "objet": "Ayoub Zerhouni"
+    },
+    {
+      "sujet": "RH-04",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Zineb Ouazzani"
+    },
+    {
+      "sujet": "RH-04",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Amina Chraibi"
+    },
+    {
+      "sujet": "RH-04",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Meryem Alaoui"
+    },
+    {
+      "sujet": "RH-04",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Hamza Lahlou"
+    },
+    {
+      "sujet": "RH-04",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Hind Zniber"
+    },
+    {
+      "sujet": "RH-04",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Amina Chraibi"
+    },
+    {
+      "sujet": "RH-04",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Ilham Tazi"
+    },
+    {
+      "sujet": "RH-04",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Najat Belkadi"
+    },
+    {
+      "sujet": "RH-04",
+      "relation": "RATTACHEE_A_DIRECTION",
+      "objet": "DRH"
+    },
+    {
+      "sujet": "RH-04",
+      "relation": "APPARTIENT_AU_DOMAINE",
+      "objet": "RH"
+    },
+    {
+      "sujet": "RH-04",
+      "relation": "RATTACHEE_AU_PROJET",
+      "objet": "PRJ-SIRH-2024"
+    },
+    {
+      "sujet": "RH-04",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriRH"
+    },
+    {
+      "sujet": "RH-04",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriCMDB"
+    },
+    {
+      "sujet": "RH-04",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriIAM"
+    },
+    {
+      "sujet": "RH-04",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriPaie"
+    },
+    {
+      "sujet": "Zineb Ouazzani",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Paie et Administration du Personnel"
+    },
+    {
+      "sujet": "Amina Chraibi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directrice des Ressources Humaines"
+    },
+    {
+      "sujet": "Meryem Alaoui",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Gouvernance des Accès"
+    },
+    {
+      "sujet": "Hamza Lahlou",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Chef de service Parc et Poste de travail"
+    },
+    {
+      "sujet": "Hind Zniber",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Comptabilité Fournisseurs"
+    },
+    {
+      "sujet": "Ilham Tazi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable de la Sécurité des Systèmes d'Information (RSSI)"
+    },
+    {
+      "sujet": "Najat Belkadi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directrice Transformation, Processus et Organisation"
+    },
+    {
+      "sujet": "RH-04",
+      "relation": "ALIMENTE",
+      "objet": "SEC-01"
+    },
+    {
+      "sujet": "RH-04",
+      "relation": "ALIMENTE",
+      "objet": "IT-06"
+    },
+    {
+      "sujet": "RH-04",
+      "relation": "ALIMENTE",
+      "objet": "RH-05"
+    },
+    {
+      "sujet": "RH-04",
+      "relation": "COMPLETE",
+      "objet": "FIN-04"
+    },
+    {
+      "sujet": "RH-04",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Paie et Administration du Personnel"
+    },
+    {
+      "sujet": "RH-04",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Gouvernance des Accès"
+    },
+    {
+      "sujet": "RH-04",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Chef de service Parc et Poste de travail"
+    },
+    {
+      "sujet": "RH-04",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Comptabilité Fournisseurs"
+    },
+    {
+      "sujet": "RH-04",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable Gouvernance des Accès"
+    },
+    {
+      "sujet": "RH-04",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Chef de service Parc et Poste de travail"
+    },
+    {
+      "sujet": "RH-04",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Collaborateur sortant"
+    },
+    {
+      "sujet": "RH-04",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Manager du collaborateur"
+    }
+  ],
+  "acteurs": [
+    {
+      "nom": "Zineb Ouazzani",
+      "nature": "profil"
+    },
+    {
+      "nom": "Ayoub Zerhouni",
+      "nature": "profil"
+    },
+    {
+      "nom": "Amina Chraibi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Meryem Alaoui",
+      "nature": "profil"
+    },
+    {
+      "nom": "Hamza Lahlou",
+      "nature": "profil"
+    },
+    {
+      "nom": "Hind Zniber",
+      "nature": "profil"
+    },
+    {
+      "nom": "Ilham Tazi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Najat Belkadi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Responsable Paie et Administration du Personnel",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Gouvernance des Accès",
+      "nature": "poste"
+    },
+    {
+      "nom": "Chef de service Parc et Poste de travail",
+      "nature": "poste"
+    },
+    {
+      "nom": "Comptabilité Fournisseurs",
+      "nature": "équipe"
+    },
+    {
+      "nom": "Collaborateur sortant",
+      "nature": "profil"
+    },
+    {
+      "nom": "Manager du collaborateur",
+      "nature": "profil"
+    }
+  ],
+  "rejetees": [
+    {
+      "sujet": "RH-04",
+      "relation": "DEPEND_DE",
+      "objet": "PRJ-SIRH-2024"
+    }
+  ]
+}

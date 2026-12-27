@@ -1,0 +1,256 @@
+{
+  "reference": "SEC-06",
+  "modele": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "relations": [
+    {
+      "sujet": "SEC-06",
+      "relation": "A_POUR_PROPRIETAIRE",
+      "objet": "Ilham Tazi"
+    },
+    {
+      "sujet": "SEC-06",
+      "relation": "A_POUR_REDACTEUR",
+      "objet": "Ayoub Zerhouni"
+    },
+    {
+      "sujet": "SEC-06",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Ilham Tazi"
+    },
+    {
+      "sujet": "SEC-06",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Soukaina Bennani"
+    },
+    {
+      "sujet": "SEC-06",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Yasmine Tahiri"
+    },
+    {
+      "sujet": "SEC-06",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Kenza Hajji"
+    },
+    {
+      "sujet": "SEC-06",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Meryem Alaoui"
+    },
+    {
+      "sujet": "SEC-06",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Mehdi Guessous"
+    },
+    {
+      "sujet": "SEC-06",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Kenza Hajji"
+    },
+    {
+      "sujet": "SEC-06",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Najat Belkadi"
+    },
+    {
+      "sujet": "SEC-06",
+      "relation": "RATTACHEE_A_DIRECTION",
+      "objet": "DSSI"
+    },
+    {
+      "sujet": "SEC-06",
+      "relation": "APPARTIENT_AU_DOMAINE",
+      "objet": "SEC"
+    },
+    {
+      "sujet": "SEC-06",
+      "relation": "RATTACHEE_AU_PROJET",
+      "objet": "PRJ-P2P-2025"
+    },
+    {
+      "sujet": "SEC-06",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriAchats"
+    },
+    {
+      "sujet": "SEC-06",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Achats"
+    },
+    {
+      "sujet": "SEC-06",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable de la Sécurité des Systèmes d'Information"
+    },
+    {
+      "sujet": "SEC-06",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Juridique Contrats"
+    },
+    {
+      "sujet": "SEC-06",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Conformité"
+    },
+    {
+      "sujet": "SEC-06",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Prestataire"
+    },
+    {
+      "sujet": "SEC-06",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable de la Sécurité des Systèmes d'Information"
+    },
+    {
+      "sujet": "SEC-06",
+      "relation": "ALIMENTE",
+      "objet": "ACH-02"
+    },
+    {
+      "sujet": "SEC-06",
+      "relation": "DEPEND_DE",
+      "objet": "ACH-01"
+    },
+    {
+      "sujet": "SEC-06",
+      "relation": "COMPLETE",
+      "objet": "ACH-05"
+    },
+    {
+      "sujet": "SEC-06",
+      "relation": "COMPLETE",
+      "objet": "SEC-03"
+    },
+    {
+      "sujet": "SEC-06",
+      "relation": "COMPLETE",
+      "objet": "SEC-01"
+    },
+    {
+      "sujet": "Ilham Tazi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "RSSI"
+    },
+    {
+      "sujet": "Ayoub Zerhouni",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Consultant Organisation"
+    },
+    {
+      "sujet": "Soukaina Bennani",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Achats"
+    },
+    {
+      "sujet": "Yasmine Tahiri",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Juridique Contrats"
+    },
+    {
+      "sujet": "Kenza Hajji",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Conformité"
+    },
+    {
+      "sujet": "Meryem Alaoui",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Gouvernance des Accès"
+    },
+    {
+      "sujet": "Mehdi Guessous",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directeur Achats et Logistique"
+    },
+    {
+      "sujet": "Najat Belkadi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directrice Transformation, Processus et Organisation"
+    },
+    {
+      "sujet": "Ilham Tazi",
+      "relation": "MEMBRE_DE",
+      "objet": "DSSI"
+    },
+    {
+      "sujet": "Ayoub Zerhouni",
+      "relation": "MEMBRE_DE",
+      "objet": "DTPO"
+    },
+    {
+      "sujet": "Soukaina Bennani",
+      "relation": "MEMBRE_DE",
+      "objet": "DAL"
+    },
+    {
+      "sujet": "Yasmine Tahiri",
+      "relation": "MEMBRE_DE",
+      "objet": "DJ"
+    },
+    {
+      "sujet": "Kenza Hajji",
+      "relation": "MEMBRE_DE",
+      "objet": "CONF"
+    },
+    {
+      "sujet": "Meryem Alaoui",
+      "relation": "MEMBRE_DE",
+      "objet": "DSSI"
+    }
+  ],
+  "acteurs": [
+    {
+      "nom": "Ayoub Zerhouni",
+      "nature": "profil"
+    },
+    {
+      "nom": "Ilham Tazi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Soukaina Bennani",
+      "nature": "profil"
+    },
+    {
+      "nom": "Yasmine Tahiri",
+      "nature": "profil"
+    },
+    {
+      "nom": "Kenza Hajji",
+      "nature": "profil"
+    },
+    {
+      "nom": "Meryem Alaoui",
+      "nature": "profil"
+    },
+    {
+      "nom": "Mehdi Guessous",
+      "nature": "profil"
+    },
+    {
+      "nom": "Najat Belkadi",
+      "nature": "profil"
+    },
+    {
+      "nom": "Responsable Achats",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable de la Sécurité des Systèmes d'Information",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Juridique Contrats",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Conformité",
+      "nature": "poste"
+    },
+    {
+      "nom": "Prestataire",
+      "nature": "profil"
+    }
+  ],
+  "rejetees": []
+}

@@ -1,0 +1,231 @@
+{
+  "reference": "ACH-01",
+  "modele": "nvidia/nemotron-3-ultra-550b-a55b",
+  "relations": [
+    {
+      "sujet": "ACH-01",
+      "relation": "A_POUR_PROPRIETAIRE",
+      "objet": "Nadia Berrada"
+    },
+    {
+      "sujet": "ACH-01",
+      "relation": "A_POUR_REDACTEUR",
+      "objet": "Sofia Menouar"
+    },
+    {
+      "sujet": "ACH-01",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "El Mehdi Gannoun"
+    },
+    {
+      "sujet": "ACH-01",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Karim Fassi"
+    },
+    {
+      "sujet": "ACH-01",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Rachid Mensour"
+    },
+    {
+      "sujet": "ACH-01",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Najat Berrada"
+    },
+    {
+      "sujet": "ACH-01",
+      "relation": "RATTACHEE_A_DIRECTION",
+      "objet": "DTPO"
+    },
+    {
+      "sujet": "ACH-01",
+      "relation": "APPARTIENT_AU_DOMAINE",
+      "objet": "ACH"
+    },
+    {
+      "sujet": "ACH-01",
+      "relation": "RATTACHEE_AU_PROJET",
+      "objet": "PRJ-P2P-2025"
+    },
+    {
+      "sujet": "ACH-01",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriAchats"
+    },
+    {
+      "sujet": "ACH-01",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriBudget"
+    },
+    {
+      "sujet": "ACH-01",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Demandeur"
+    },
+    {
+      "sujet": "ACH-01",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable hiérarchique"
+    },
+    {
+      "sujet": "ACH-01",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Contrôle de Gestion"
+    },
+    {
+      "sujet": "ACH-01",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Achats"
+    },
+    {
+      "sujet": "ACH-01",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Directeur Achats et Logistique"
+    },
+    {
+      "sujet": "ACH-01",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Directrice Financière"
+    },
+    {
+      "sujet": "ACH-01",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Comité de Direction"
+    },
+    {
+      "sujet": "ACH-01",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable Achats"
+    },
+    {
+      "sujet": "ACH-01",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Contrôle Permanent"
+    },
+    {
+      "sujet": "ACH-01",
+      "relation": "ALIMENTE",
+      "objet": "ACH-02"
+    },
+    {
+      "sujet": "ACH-01",
+      "relation": "ALIMENTE",
+      "objet": "ACH-03"
+    },
+    {
+      "sujet": "ACH-01",
+      "relation": "ALIMENTE",
+      "objet": "IT-06"
+    },
+    {
+      "sujet": "ACH-01",
+      "relation": "DEPEND_DE",
+      "objet": "FIN-03"
+    },
+    {
+      "sujet": "ACH-01",
+      "relation": "DEPEND_DE",
+      "objet": "IT-03"
+    },
+    {
+      "sujet": "ACH-01",
+      "relation": "COMPLETE",
+      "objet": "FIN-04"
+    },
+    {
+      "sujet": "Sofia Menouar",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Contrôleur Processus"
+    },
+    {
+      "sujet": "Sofia Menouar",
+      "relation": "MEMBRE_DE",
+      "objet": "DTPO"
+    },
+    {
+      "sujet": "El Mehdi Gannoun",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Achats"
+    },
+    {
+      "sujet": "El Mehdi Gannoun",
+      "relation": "MEMBRE_DE",
+      "objet": "DTPO"
+    },
+    {
+      "sujet": "Karim Fassi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Sous-directeur Achats et Logistique"
+    },
+    {
+      "sujet": "Karim Fassi",
+      "relation": "MEMBRE_DE",
+      "objet": "DTPO"
+    },
+    {
+      "sujet": "Rachid Mensour",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Contrôle de Gestion"
+    },
+    {
+      "sujet": "Rachid Mensour",
+      "relation": "MEMBRE_DE",
+      "objet": "DF"
+    },
+    {
+      "sujet": "Najat Berrada",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directrice Transformation, Processus et Organisation"
+    },
+    {
+      "sujet": "Najat Berrada",
+      "relation": "MEMBRE_DE",
+      "objet": "DTPO"
+    },
+    {
+      "sujet": "Nadia Berrada",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Achats"
+    },
+    {
+      "sujet": "Nadia Berrada",
+      "relation": "MEMBRE_DE",
+      "objet": "DTPO"
+    }
+  ],
+  "acteurs": [
+    {
+      "nom": "Demandeur",
+      "nature": "profil"
+    },
+    {
+      "nom": "Responsable hiérarchique",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Contrôle de Gestion",
+      "nature": "poste"
+    },
+    {
+      "nom": "Responsable Achats",
+      "nature": "poste"
+    },
+    {
+      "nom": "Directeur Achats et Logistique",
+      "nature": "poste"
+    },
+    {
+      "nom": "Directrice Financière",
+      "nature": "poste"
+    },
+    {
+      "nom": "Comité de Direction",
+      "nature": "comité"
+    },
+    {
+      "nom": "Contrôle Permanent",
+      "nature": "équipe"
+    }
+  ],
+  "rejetees": []
+}

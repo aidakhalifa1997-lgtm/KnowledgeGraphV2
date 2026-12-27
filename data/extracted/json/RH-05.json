@@ -1,0 +1,278 @@
+{
+  "reference": "RH-05",
+  "modele": "nvidia/nemotron-3-ultra-550b-a55b",
+  "relations": [
+    {
+      "sujet": "RH-05",
+      "relation": "A_POUR_PROPRIETAIRE",
+      "objet": "Zineb Ouzzani"
+    },
+    {
+      "sujet": "RH-05",
+      "relation": "A_POUR_REDACTEUR",
+      "objet": "Sofia Mennous"
+    },
+    {
+      "sujet": "RH-05",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Hicham Ouahrane"
+    },
+    {
+      "sujet": "RH-05",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Fatima Chraibi"
+    },
+    {
+      "sujet": "RH-05",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Omar Kettani"
+    },
+    {
+      "sujet": "RH-05",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "Rachid Benhaddou"
+    },
+    {
+      "sujet": "RH-05",
+      "relation": "A_POUR_CONTRIBUTEUR",
+      "objet": "RSSI"
+    },
+    {
+      "sujet": "RH-05",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Fatima Chraibi"
+    },
+    {
+      "sujet": "RH-05",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Nadia Berrada"
+    },
+    {
+      "sujet": "RH-05",
+      "relation": "A_POUR_VALIDEUR",
+      "objet": "Nadia Benmoud"
+    },
+    {
+      "sujet": "RH-05",
+      "relation": "RATTACHEE_A_DIRECTION",
+      "objet": "DRH"
+    },
+    {
+      "sujet": "RH-05",
+      "relation": "APPARTIENT_AU_DOMAINE",
+      "objet": "RH"
+    },
+    {
+      "sujet": "RH-05",
+      "relation": "RATTACHEE_AU_PROJET",
+      "objet": "PRJ-SIRH-2024"
+    },
+    {
+      "sujet": "RH-05",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriPaie"
+    },
+    {
+      "sujet": "RH-05",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriRH"
+    },
+    {
+      "sujet": "RH-05",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriTreso"
+    },
+    {
+      "sujet": "RH-05",
+      "relation": "UTILISE_OUTIL",
+      "objet": "OriCompta"
+    },
+    {
+      "sujet": "RH-05",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Paie et Administration du Personnel"
+    },
+    {
+      "sujet": "RH-05",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Managers"
+    },
+    {
+      "sujet": "RH-05",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Directrice des Ressources Humaines"
+    },
+    {
+      "sujet": "RH-05",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Trésorerie"
+    },
+    {
+      "sujet": "RH-05",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Responsable Conformité"
+    },
+    {
+      "sujet": "RH-05",
+      "relation": "IMPLIQUE_ACTEUR",
+      "objet": "Comptabilité Générale"
+    },
+    {
+      "sujet": "RH-05",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable Paie et Administration du Personnel"
+    },
+    {
+      "sujet": "RH-05",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Directrice des Ressources Humaines"
+    },
+    {
+      "sujet": "RH-05",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Responsable Conformité"
+    },
+    {
+      "sujet": "RH-05",
+      "relation": "PREVOIT_CONTROLE_PAR",
+      "objet": "Comptabilité Générale"
+    },
+    {
+      "sujet": "RH-05",
+      "relation": "ALIMENTE",
+      "objet": "FIN-02"
+    },
+    {
+      "sujet": "RH-05",
+      "relation": "ALIMENTE",
+      "objet": "FIN-05"
+    },
+    {
+      "sujet": "RH-05",
+      "relation": "DEPEND_DE",
+      "objet": "RH-02"
+    },
+    {
+      "sujet": "RH-05",
+      "relation": "DEPEND_DE",
+      "objet": "RH-04"
+    },
+    {
+      "sujet": "RH-05",
+      "relation": "COMPLETE",
+      "objet": "SEC-05"
+    },
+    {
+      "sujet": "RH-05",
+      "relation": "COMPLETE",
+      "objet": "FIN-04"
+    },
+    {
+      "sujet": "Sofia Mennous",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Consultante Organisation"
+    },
+    {
+      "sujet": "Sofia Mennous",
+      "relation": "MEMBRE_DE",
+      "objet": "DTPO"
+    },
+    {
+      "sujet": "Hicham Ouahrane",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Paie et Administration du Personnel"
+    },
+    {
+      "sujet": "Hicham Ouahrane",
+      "relation": "MEMBRE_DE",
+      "objet": "DRH"
+    },
+    {
+      "sujet": "Fatima Chraibi",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directrice des Ressources Humaines"
+    },
+    {
+      "sujet": "Fatima Chraibi",
+      "relation": "MEMBRE_DE",
+      "objet": "DRH"
+    },
+    {
+      "sujet": "Omar Kettani",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Comptabilité Générale"
+    },
+    {
+      "sujet": "Omar Kettani",
+      "relation": "MEMBRE_DE",
+      "objet": "DF"
+    },
+    {
+      "sujet": "Rachid Benhaddou",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable Conformité"
+    },
+    {
+      "sujet": "Rachid Benhaddou",
+      "relation": "MEMBRE_DE",
+      "objet": "CONF"
+    },
+    {
+      "sujet": "RSSI",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Responsable de la Sécurité des Systèmes d'Information"
+    },
+    {
+      "sujet": "RSSI",
+      "relation": "MEMBRE_DE",
+      "objet": "DSSI"
+    },
+    {
+      "sujet": "Nadia Berrada",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directrice Financière"
+    },
+    {
+      "sujet": "Nadia Berrada",
+      "relation": "MEMBRE_DE",
+      "objet": "DF"
+    },
+    {
+      "sujet": "Nadia Benmoud",
+      "relation": "OCCUPE_FONCTION",
+      "objet": "Directrice Transformation, Processus et Organisation"
+    },
+    {
+      "sujet": "Nadia Benmoud",
+      "relation": "MEMBRE_DE",
+      "objet": "DTPO"
+    }
+  ],
+  "acteurs": [
+    {
+      "nom": "Responsable Paie et Administration du Personnel",
+      "nature": "poste"
+    },
+    {
+      "nom": "Managers",
+      "nature": "poste"
+    },
+    {
+      "nom": "Directrice des Ressources Humaines",
+      "nature": "poste"
+    },
+    {
+      "nom": "Trésorerie",
+      "nature": "équipe"
+    },
+    {
+      "nom": "Responsable Conformité",
+      "nature": "poste"
+    },
+    {
+      "nom": "Comptabilité Générale",
+      "nature": "équipe"
+    }
+  ],
+  "rejetees": []
+}
