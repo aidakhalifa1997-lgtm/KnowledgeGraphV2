@@ -17,5 +17,9 @@ pymupdf4llm==2.1
 pytesseract==0.3.13
 pillow==13.0.0
 
+# API
+fastapi==0.169.0
+uvicorn==0.54.0
+
 # Tests
 pytest==9.2.0
